@@ -1,0 +1,541 @@
+{
+  "date": "2026-10-04T21:14:25.877Z",
+  "origin": {
+    "PHONE": {
+      "noData": true,
+      "message": "chrome ux report data not found"
+    },
+    "DESKTOP": {
+      "noData": true,
+      "message": "chrome ux report data not found"
+    }
+  },
+  "urls": {
+    "home": {
+      "PHONE": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      },
+      "DESKTOP": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      }
+    },
+    "news-list": {
+      "PHONE": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      },
+      "DESKTOP": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      }
+    },
+    "news-post": {
+      "PHONE": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      },
+      "DESKTOP": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      }
+    },
+    "success-list": {
+      "PHONE": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      },
+      "DESKTOP": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      }
+    },
+    "success-item": {
+      "PHONE": {
+        "period": {
+          "firstDate": {
+            "year": 2026,
+            "month": 9,
+            "day": 5
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 10,
+            "day": 2
+          }
+        },
+        "metrics": {
+          "cumulative_layout_shift": {
+            "p75": "0.02",
+            "good": 0.816,
+            "needsImprovement": 0,
+            "poor": 0.184
+          },
+          "experimental_time_to_first_byte": {
+            "p75": 462,
+            "good": 0.8745,
+            "needsImprovement": 0.0976,
+            "poor": 0.0279
+          },
+          "first_contentful_paint": {
+            "p75": 1245,
+            "good": 0.8698,
+            "needsImprovement": 0.0911,
+            "poor": 0.0391
+          },
+          "largest_contentful_paint": {
+            "p75": 1297,
+            "good": 0.9615,
+            "needsImprovement": 0.0385,
+            "poor": 0
+          }
+        }
+      },
+      "DESKTOP": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      }
+    },
+    "discounts": {
+      "PHONE": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      },
+      "DESKTOP": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      }
+    },
+    "gallery": {
+      "PHONE": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      },
+      "DESKTOP": {
+        "noData": true,
+        "message": "chrome ux report data not found"
+      }
+    }
+  },
+  "history": {
+    "PHONE": {
+      "periods": [
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 3,
+            "day": 15
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 4,
+            "day": 11
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 3,
+            "day": 22
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 4,
+            "day": 18
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 3,
+            "day": 29
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 4,
+            "day": 25
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 4,
+            "day": 5
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 2
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 4,
+            "day": 12
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 9
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 4,
+            "day": 19
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 16
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 4,
+            "day": 26
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 23
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 3
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 30
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 10
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 6
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 17
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 13
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 24
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 20
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 5,
+            "day": 31
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 27
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 7
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 4
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 14
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 11
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 21
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 18
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 6,
+            "day": 28
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 25
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 5
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 1
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 12
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 8
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 19
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 15
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 7,
+            "day": 26
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 22
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 2
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 29
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 9
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 9,
+            "day": 5
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 16
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 9,
+            "day": 12
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 23
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 9,
+            "day": 19
+          }
+        },
+        {
+          "firstDate": {
+            "year": 2026,
+            "month": 8,
+            "day": 30
+          },
+          "lastDate": {
+            "year": 2026,
+            "month": 9,
+            "day": 26
+          }
+        }
+      ],
+      "series": {
+        "cumulative_layout_shift": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          "0.00",
+          "0.00",
+          null,
+          "0.01",
+          null,
+          "0.00",
+          "0.00",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "experimental_time_to_first_byte": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1276,
+          null,
+          null,
+          1501,
+          null,
+          1607,
+          1567,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "first_contentful_paint": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          1988,
+          1986,
+          null,
+          2233,
+          null,
+          2519,
+          2442,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "largest_contentful_paint": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          2013,
+          1992,
+          null,
+          2276,
+          null,
+          2531,
+          2455,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    },
+    "DESKTOP": {
+      "noData": true,
+      "message": "chrome ux report data not found"
+    }
+  }
+}

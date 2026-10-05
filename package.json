@@ -1,0 +1,28 @@
+{
+  "name": "absolwent-wsiz-perf-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testy wydajnościowe frontendu absolwent.wsiz.edu.pl",
+  "type": "module",
+  "packageManager": "pnpm@10.14.0",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test:lh": "node scripts/lighthouse-matrix.js",
+    "test:lh:quick": "node scripts/lighthouse-matrix.js --quick",
+    "test:flows": "node scripts/user-flows.js",
+    "test:server": "node scripts/server-timing.js",
+    "test:http": "node scripts/http-audit.js",
+    "test:crux": "node scripts/crux.js",
+    "test:budget": "node scripts/budget.js",
+    "summarize": "node scripts/summarize.js",
+    "test:all": "pnpm test:crux && pnpm test:server && pnpm test:http && pnpm test:lh && pnpm test:flows && pnpm test:budget && pnpm summarize"
+  },
+  "dependencies": {
+    "@lhci/cli": "^0.15.0",
+    "chrome-har": "^1.0.1",
+    "chrome-launcher": "^1.2.0",
+    "dotenv": "^16.4.5",
+    "lighthouse": "^12.8.0",
+    "puppeteer-core": "^24.0.0"
+  }
+}

@@ -1,0 +1,197 @@
+profile,page,metric,auditId,unit,expectedMax,actualMedian,status
+mobile-4g,home,LCP,largest-contentful-paint,ms,2500,16415.7,ERROR
+mobile-4g,home,FCP,first-contentful-paint,ms,1800,1588.1,PASS
+mobile-4g,home,TBT,total-blocking-time,ms,200,0,PASS
+mobile-4g,home,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+mobile-4g,home,Speed Index,speed-index,ms,3400,2444.7,PASS
+mobile-4g,home,TTFB,server-response-time,ms,600,51.6,PASS
+mobile-4g,home,Performance Score,categories:performance,score (0-1),≥ 0.9,0.74,ERROR
+mobile-4g,home,Rozmiar total,resource-summary:total,KB,1600,3079,WARN
+mobile-4g,home,Rozmiar script,resource-summary:script,KB,350,153,PASS
+mobile-4g,home,Rozmiar image,resource-summary:image,KB,800,2532,WARN
+mobile-4g,home,Rozmiar font,resource-summary:font,KB,150,331,WARN
+mobile-4g,home,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+mobile-4g,home,Liczba żądań,resource-summary:requests,reqs,70,35,PASS
+mobile-4g,home,Third-party domeny,third-party-summary,domains,10,2,PASS
+mobile-4g,news-list,LCP,largest-contentful-paint,ms,2500,12684.5,ERROR
+mobile-4g,news-list,FCP,first-contentful-paint,ms,1800,1509.5,PASS
+mobile-4g,news-list,TBT,total-blocking-time,ms,200,0,PASS
+mobile-4g,news-list,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+mobile-4g,news-list,Speed Index,speed-index,ms,3400,1687.4,PASS
+mobile-4g,news-list,TTFB,server-response-time,ms,600,53.5,PASS
+mobile-4g,news-list,Performance Score,categories:performance,score (0-1),≥ 0.9,0.75,WARN
+mobile-4g,news-list,Rozmiar total,resource-summary:total,KB,1600,2124,WARN
+mobile-4g,news-list,Rozmiar script,resource-summary:script,KB,350,141,PASS
+mobile-4g,news-list,Rozmiar image,resource-summary:image,KB,800,1732,WARN
+mobile-4g,news-list,Rozmiar font,resource-summary:font,KB,150,195,WARN
+mobile-4g,news-list,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+mobile-4g,news-list,Liczba żądań,resource-summary:requests,reqs,70,29,PASS
+mobile-4g,news-list,Third-party domeny,third-party-summary,domains,10,1,PASS
+mobile-4g,news-post,LCP,largest-contentful-paint,ms,2500,2127.2,PASS
+mobile-4g,news-post,FCP,first-contentful-paint,ms,1800,1527.2,PASS
+mobile-4g,news-post,TBT,total-blocking-time,ms,200,0,PASS
+mobile-4g,news-post,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+mobile-4g,news-post,Speed Index,speed-index,ms,3400,1527.2,PASS
+mobile-4g,news-post,TTFB,server-response-time,ms,600,53.3,PASS
+mobile-4g,news-post,Performance Score,categories:performance,score (0-1),≥ 0.9,0.99,PASS
+mobile-4g,news-post,Rozmiar total,resource-summary:total,KB,1600,416,PASS
+mobile-4g,news-post,Rozmiar script,resource-summary:script,KB,350,141,PASS
+mobile-4g,news-post,Rozmiar image,resource-summary:image,KB,800,21,PASS
+mobile-4g,news-post,Rozmiar font,resource-summary:font,KB,150,195,WARN
+mobile-4g,news-post,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+mobile-4g,news-post,Liczba żądań,resource-summary:requests,reqs,70,30,PASS
+mobile-4g,news-post,Third-party domeny,third-party-summary,domains,10,1,PASS
+mobile-4g,success-list,LCP,largest-contentful-paint,ms,2500,13594.4,ERROR
+mobile-4g,success-list,FCP,first-contentful-paint,ms,1800,1513,PASS
+mobile-4g,success-list,TBT,total-blocking-time,ms,200,0,PASS
+mobile-4g,success-list,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+mobile-4g,success-list,Speed Index,speed-index,ms,3400,1735,PASS
+mobile-4g,success-list,TTFB,server-response-time,ms,600,47.6,PASS
+mobile-4g,success-list,Performance Score,categories:performance,score (0-1),≥ 0.9,0.75,WARN
+mobile-4g,success-list,Rozmiar total,resource-summary:total,KB,1600,2321,WARN
+mobile-4g,success-list,Rozmiar script,resource-summary:script,KB,350,141,PASS
+mobile-4g,success-list,Rozmiar image,resource-summary:image,KB,800,1930,WARN
+mobile-4g,success-list,Rozmiar font,resource-summary:font,KB,150,195,WARN
+mobile-4g,success-list,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+mobile-4g,success-list,Liczba żądań,resource-summary:requests,reqs,70,29,PASS
+mobile-4g,success-list,Third-party domeny,third-party-summary,domains,10,1,PASS
+mobile-4g,success-item,LCP,largest-contentful-paint,ms,2500,3761.4,WARN
+mobile-4g,success-item,FCP,first-contentful-paint,ms,1800,1519.3,PASS
+mobile-4g,success-item,TBT,total-blocking-time,ms,200,0,PASS
+mobile-4g,success-item,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+mobile-4g,success-item,Speed Index,speed-index,ms,3400,1519.3,PASS
+mobile-4g,success-item,TTFB,server-response-time,ms,600,48.4,PASS
+mobile-4g,success-item,Performance Score,categories:performance,score (0-1),≥ 0.9,0.88,WARN
+mobile-4g,success-item,Rozmiar total,resource-summary:total,KB,1600,426,PASS
+mobile-4g,success-item,Rozmiar script,resource-summary:script,KB,350,141,PASS
+mobile-4g,success-item,Rozmiar image,resource-summary:image,KB,800,39,PASS
+mobile-4g,success-item,Rozmiar font,resource-summary:font,KB,150,195,WARN
+mobile-4g,success-item,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+mobile-4g,success-item,Liczba żądań,resource-summary:requests,reqs,70,29,PASS
+mobile-4g,success-item,Third-party domeny,third-party-summary,domains,10,1,PASS
+mobile-4g,discounts,LCP,largest-contentful-paint,ms,2500,13661.3,ERROR
+mobile-4g,discounts,FCP,first-contentful-paint,ms,1800,1513.2,PASS
+mobile-4g,discounts,TBT,total-blocking-time,ms,200,0,PASS
+mobile-4g,discounts,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+mobile-4g,discounts,Speed Index,speed-index,ms,3400,1825.6,PASS
+mobile-4g,discounts,TTFB,server-response-time,ms,600,58.2,PASS
+mobile-4g,discounts,Performance Score,categories:performance,score (0-1),≥ 0.9,0.75,WARN
+mobile-4g,discounts,Rozmiar total,resource-summary:total,KB,1600,2291,WARN
+mobile-4g,discounts,Rozmiar script,resource-summary:script,KB,350,141,PASS
+mobile-4g,discounts,Rozmiar image,resource-summary:image,KB,800,1801,WARN
+mobile-4g,discounts,Rozmiar font,resource-summary:font,KB,150,296,WARN
+mobile-4g,discounts,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+mobile-4g,discounts,Liczba żądań,resource-summary:requests,reqs,70,32,PASS
+mobile-4g,discounts,Third-party domeny,third-party-summary,domains,10,1,PASS
+mobile-4g,gallery,LCP,largest-contentful-paint,ms,2500,11783,ERROR
+mobile-4g,gallery,FCP,first-contentful-paint,ms,1800,1508.4,PASS
+mobile-4g,gallery,TBT,total-blocking-time,ms,200,0,PASS
+mobile-4g,gallery,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+mobile-4g,gallery,Speed Index,speed-index,ms,3400,1681.1,PASS
+mobile-4g,gallery,TTFB,server-response-time,ms,600,56.1,PASS
+mobile-4g,gallery,Performance Score,categories:performance,score (0-1),≥ 0.9,0.75,WARN
+mobile-4g,gallery,Rozmiar total,resource-summary:total,KB,1600,1940,WARN
+mobile-4g,gallery,Rozmiar script,resource-summary:script,KB,350,141,PASS
+mobile-4g,gallery,Rozmiar image,resource-summary:image,KB,800,1557,WARN
+mobile-4g,gallery,Rozmiar font,resource-summary:font,KB,150,195,WARN
+mobile-4g,gallery,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+mobile-4g,gallery,Liczba żądań,resource-summary:requests,reqs,70,29,PASS
+mobile-4g,gallery,Third-party domeny,third-party-summary,domains,10,1,PASS
+desktop,home,LCP,largest-contentful-paint,ms,2500,3790.3,WARN
+desktop,home,FCP,first-contentful-paint,ms,1800,1662,PASS
+desktop,home,TBT,total-blocking-time,ms,200,0,PASS
+desktop,home,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+desktop,home,Speed Index,speed-index,ms,3400,2042.1,PASS
+desktop,home,TTFB,server-response-time,ms,600,1564.3,ERROR
+desktop,home,Performance Score,categories:performance,score (0-1),≥ 0.9,0.71,ERROR
+desktop,home,Rozmiar total,resource-summary:total,KB,1600,2923,WARN
+desktop,home,Rozmiar script,resource-summary:script,KB,350,153,PASS
+desktop,home,Rozmiar image,resource-summary:image,KB,800,2371,WARN
+desktop,home,Rozmiar font,resource-summary:font,KB,150,336,WARN
+desktop,home,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+desktop,home,Liczba żądań,resource-summary:requests,reqs,70,35,PASS
+desktop,home,Third-party domeny,third-party-summary,domains,10,2,PASS
+desktop,news-list,LCP,largest-contentful-paint,ms,2500,2371.1,PASS
+desktop,news-list,FCP,first-contentful-paint,ms,1800,408.3,PASS
+desktop,news-list,TBT,total-blocking-time,ms,200,0,PASS
+desktop,news-list,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+desktop,news-list,Speed Index,speed-index,ms,3400,510.6,PASS
+desktop,news-list,TTFB,server-response-time,ms,600,45.8,PASS
+desktop,news-list,Performance Score,categories:performance,score (0-1),≥ 0.9,0.88,WARN
+desktop,news-list,Rozmiar total,resource-summary:total,KB,1600,2240,WARN
+desktop,news-list,Rozmiar script,resource-summary:script,KB,350,141,PASS
+desktop,news-list,Rozmiar image,resource-summary:image,KB,800,1848,WARN
+desktop,news-list,Rozmiar font,resource-summary:font,KB,150,194,WARN
+desktop,news-list,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+desktop,news-list,Liczba żądań,resource-summary:requests,reqs,70,30,PASS
+desktop,news-list,Third-party domeny,third-party-summary,domains,10,1,PASS
+desktop,news-post,LCP,largest-contentful-paint,ms,2500,537.1,PASS
+desktop,news-post,FCP,first-contentful-paint,ms,1800,413.7,PASS
+desktop,news-post,TBT,total-blocking-time,ms,200,0,PASS
+desktop,news-post,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+desktop,news-post,Speed Index,speed-index,ms,3400,413.7,PASS
+desktop,news-post,TTFB,server-response-time,ms,600,46.6,PASS
+desktop,news-post,Performance Score,categories:performance,score (0-1),≥ 0.9,1,PASS
+desktop,news-post,Rozmiar total,resource-summary:total,KB,1600,417,PASS
+desktop,news-post,Rozmiar script,resource-summary:script,KB,350,141,PASS
+desktop,news-post,Rozmiar image,resource-summary:image,KB,800,22,PASS
+desktop,news-post,Rozmiar font,resource-summary:font,KB,150,194,WARN
+desktop,news-post,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+desktop,news-post,Liczba żądań,resource-summary:requests,reqs,70,30,PASS
+desktop,news-post,Third-party domeny,third-party-summary,domains,10,1,PASS
+desktop,success-list,LCP,largest-contentful-paint,ms,2500,2540.2,WARN
+desktop,success-list,FCP,first-contentful-paint,ms,1800,412.3,PASS
+desktop,success-list,TBT,total-blocking-time,ms,200,0,PASS
+desktop,success-list,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+desktop,success-list,Speed Index,speed-index,ms,3400,567.7,PASS
+desktop,success-list,TTFB,server-response-time,ms,600,50,PASS
+desktop,success-list,Performance Score,categories:performance,score (0-1),≥ 0.9,0.86,WARN
+desktop,success-list,Rozmiar total,resource-summary:total,KB,1600,2409,WARN
+desktop,success-list,Rozmiar script,resource-summary:script,KB,350,141,PASS
+desktop,success-list,Rozmiar image,resource-summary:image,KB,800,2018,WARN
+desktop,success-list,Rozmiar font,resource-summary:font,KB,150,194,WARN
+desktop,success-list,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+desktop,success-list,Liczba żądań,resource-summary:requests,reqs,70,32,PASS
+desktop,success-list,Third-party domeny,third-party-summary,domains,10,1,PASS
+desktop,success-item,LCP,largest-contentful-paint,ms,2500,786.3,PASS
+desktop,success-item,FCP,first-contentful-paint,ms,1800,412,PASS
+desktop,success-item,TBT,total-blocking-time,ms,200,0,PASS
+desktop,success-item,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+desktop,success-item,Speed Index,speed-index,ms,3400,412,PASS
+desktop,success-item,TTFB,server-response-time,ms,600,49.9,PASS
+desktop,success-item,Performance Score,categories:performance,score (0-1),≥ 0.9,1,PASS
+desktop,success-item,Rozmiar total,resource-summary:total,KB,1600,426,PASS
+desktop,success-item,Rozmiar script,resource-summary:script,KB,350,141,PASS
+desktop,success-item,Rozmiar image,resource-summary:image,KB,800,39,PASS
+desktop,success-item,Rozmiar font,resource-summary:font,KB,150,194,WARN
+desktop,success-item,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+desktop,success-item,Liczba żądań,resource-summary:requests,reqs,70,29,PASS
+desktop,success-item,Third-party domeny,third-party-summary,domains,10,1,PASS
+desktop,discounts,LCP,largest-contentful-paint,ms,2500,2747.6,WARN
+desktop,discounts,FCP,first-contentful-paint,ms,1800,407.6,PASS
+desktop,discounts,TBT,total-blocking-time,ms,200,0,PASS
+desktop,discounts,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+desktop,discounts,Speed Index,speed-index,ms,3400,530.6,PASS
+desktop,discounts,TTFB,server-response-time,ms,600,47.7,PASS
+desktop,discounts,Performance Score,categories:performance,score (0-1),≥ 0.9,0.85,WARN
+desktop,discounts,Rozmiar total,resource-summary:total,KB,1600,2558,WARN
+desktop,discounts,Rozmiar script,resource-summary:script,KB,350,141,PASS
+desktop,discounts,Rozmiar image,resource-summary:image,KB,800,2063,WARN
+desktop,discounts,Rozmiar font,resource-summary:font,KB,150,301,WARN
+desktop,discounts,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+desktop,discounts,Liczba żądań,resource-summary:requests,reqs,70,34,PASS
+desktop,discounts,Third-party domeny,third-party-summary,domains,10,1,PASS
+desktop,gallery,LCP,largest-contentful-paint,ms,2500,2148.1,PASS
+desktop,gallery,FCP,first-contentful-paint,ms,1800,411.3,PASS
+desktop,gallery,TBT,total-blocking-time,ms,200,0,PASS
+desktop,gallery,CLS,cumulative-layout-shift,ms,0.1,0,PASS
+desktop,gallery,Speed Index,speed-index,ms,3400,488,PASS
+desktop,gallery,TTFB,server-response-time,ms,600,47,PASS
+desktop,gallery,Performance Score,categories:performance,score (0-1),≥ 0.9,0.9,PASS
+desktop,gallery,Rozmiar total,resource-summary:total,KB,1600,1966,WARN
+desktop,gallery,Rozmiar script,resource-summary:script,KB,350,141,PASS
+desktop,gallery,Rozmiar image,resource-summary:image,KB,800,1583,WARN
+desktop,gallery,Rozmiar font,resource-summary:font,KB,150,194,WARN
+desktop,gallery,Rozmiar stylesheet,resource-summary:stylesheet,KB,200,0,PASS
+desktop,gallery,Liczba żądań,resource-summary:requests,reqs,70,30,PASS
+desktop,gallery,Third-party domeny,third-party-summary,domains,10,1,PASS

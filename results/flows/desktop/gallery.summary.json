@@ -1,0 +1,26 @@
+{
+  "flow": "gallery",
+  "name": "Przeglądanie galerii zdjęć",
+  "profile": "desktop",
+  "date": "2026-10-04T22:08:28.095Z",
+  "steps": [
+    {
+      "stepName": "Navigation report (absolwent.wsiz.edu.pl/galeria-zdjec/)",
+      "mode": "navigation",
+      "score": 0.75,
+      "lcp": 11632.524,
+      "cls": 0,
+      "tbt": 0,
+      "inp": null
+    },
+    {
+      "stepName": "Timespan report (absolwent.wsiz.edu.pl/galeria-zdjec/)",
+      "mode": "timespan",
+      "score": 1,
+      "lcp": null,
+      "cls": 0,
+      "tbt": 0,
+      "inp": null
+    }
+  ]
+}

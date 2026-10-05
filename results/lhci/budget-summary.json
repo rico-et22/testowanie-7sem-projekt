@@ -1,0 +1,1969 @@
+{
+  "date": "2026-10-04T22:08:43.097Z",
+  "totalAssertions": 196,
+  "passed": 142,
+  "warnings": 46,
+  "errors": 8,
+  "results": [
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 16415.7,
+      "status": "ERROR"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1588.1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 2444.7,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 51.6,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.74,
+      "status": "ERROR"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 3079,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 153,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 2532,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 331,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 35,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 2,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 12684.5,
+      "status": "ERROR"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1509.5,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 1687.4,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 53.5,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.75,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 2124,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 1732,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 195,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 29,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 2127.2,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1527.2,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 1527.2,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 53.3,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.99,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 416,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 21,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 195,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 30,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 13594.4,
+      "status": "ERROR"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1513,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 1735,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 47.6,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.75,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 2321,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 1930,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 195,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 29,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 3761.4,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1519.3,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 1519.3,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 48.4,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.88,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 426,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 39,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 195,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 29,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 13661.3,
+      "status": "ERROR"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1513.2,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 1825.6,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 58.2,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.75,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 2291,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 1801,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 296,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 32,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 11783,
+      "status": "ERROR"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1508.4,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 1681.1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 56.1,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.75,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 1940,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 1557,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 195,
+      "status": "WARN"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 29,
+      "status": "PASS"
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 3790.3,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 1662,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 2042.1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 1564.3,
+      "status": "ERROR"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.71,
+      "status": "ERROR"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 2923,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 153,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 2371,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 336,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 35,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 2,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 2371.1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 408.3,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 510.6,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 45.8,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.88,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 2240,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 1848,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 194,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 30,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 537.1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 413.7,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 413.7,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 46.6,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 417,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 22,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 194,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 30,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 2540.2,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 412.3,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 567.7,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 50,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.86,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 2409,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 2018,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 194,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 32,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 786.3,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 412,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 412,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 49.9,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 426,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 39,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 194,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 29,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 2747.6,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 407.6,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 530.6,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 47.7,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.85,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 2558,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 2063,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 301,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 34,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "LCP",
+      "auditId": "largest-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 2500,
+      "actualMedian": 2148.1,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "FCP",
+      "auditId": "first-contentful-paint",
+      "unit": "ms",
+      "expectedMax": 1800,
+      "actualMedian": 411.3,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "TBT",
+      "auditId": "total-blocking-time",
+      "unit": "ms",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "CLS",
+      "auditId": "cumulative-layout-shift",
+      "unit": "ms",
+      "expectedMax": 0.1,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Speed Index",
+      "auditId": "speed-index",
+      "unit": "ms",
+      "expectedMax": 3400,
+      "actualMedian": 488,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "TTFB",
+      "auditId": "server-response-time",
+      "unit": "ms",
+      "expectedMax": 600,
+      "actualMedian": 47,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Performance Score",
+      "auditId": "categories:performance",
+      "unit": "score (0-1)",
+      "expectedMax": "≥ 0.9",
+      "actualMedian": 0.9,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Rozmiar total",
+      "auditId": "resource-summary:total",
+      "unit": "KB",
+      "expectedMax": 1600,
+      "actualMedian": 1966,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Rozmiar script",
+      "auditId": "resource-summary:script",
+      "unit": "KB",
+      "expectedMax": 350,
+      "actualMedian": 141,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Rozmiar image",
+      "auditId": "resource-summary:image",
+      "unit": "KB",
+      "expectedMax": 800,
+      "actualMedian": 1583,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Rozmiar font",
+      "auditId": "resource-summary:font",
+      "unit": "KB",
+      "expectedMax": 150,
+      "actualMedian": 194,
+      "status": "WARN"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Rozmiar stylesheet",
+      "auditId": "resource-summary:stylesheet",
+      "unit": "KB",
+      "expectedMax": 200,
+      "actualMedian": 0,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Liczba żądań",
+      "auditId": "resource-summary:requests",
+      "unit": "reqs",
+      "expectedMax": 70,
+      "actualMedian": 30,
+      "status": "PASS"
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "metric": "Third-party domeny",
+      "auditId": "third-party-summary",
+      "unit": "domains",
+      "expectedMax": 10,
+      "actualMedian": 1,
+      "status": "PASS"
+    }
+  ]
+}

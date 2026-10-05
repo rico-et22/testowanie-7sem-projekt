@@ -1,0 +1,146 @@
+# Podsumowanie wyników testów wydajnościowych: absolwent.wsiz.edu.pl
+
+Data wygenerowania: **5.10.2026, 00:08:43**
+
+## 1. Środowisko testowe
+- **Lighthouse**: v12.8.2
+- **Silnik przeglądarki**: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36
+- **Środowisko uruchomieniowe**: Node v22.18.0 (darwin)
+- **Wskaźnik wydajności procesora (BenchmarkIndex)**: 3263.5
+
+## 2. Wyniki macierzy Lighthouse (Score i Core Web Vitals)
+
+| Profil | Strona | Score | LCP (ms) | TBT (ms) | CLS | TTFB (ms) | Rozmiar (KB) | Żądania |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| `mobile-4g` | **home** | 74 | 16416 | 0 | 0 | 52 | 3058 KB | 35 |
+| `mobile-4g` | **news-list** | 75 | 12685 | 0 | 0 | 53 | 2124 KB | 29 |
+| `mobile-4g` | **news-post** | 99 | 2127 | 0 | 0.006 | 53 | 431 KB | 30 |
+| `mobile-4g` | **success-list** | 75 | 13594 | 0 | 0 | 48 | 2322 KB | 29 |
+| `mobile-4g` | **success-item** | 88 | 3761 | 0 | 0 | 48 | 426 KB | 29 |
+| `mobile-4g` | **discounts** | 75 | 13661 | 0 | 0 | 58 | 2291 KB | 32 |
+| `mobile-4g` | **gallery** | 75 | 11783 | 0 | 0 | 56 | 1940 KB | 29 |
+| `mobile-3g` | **home** | 62 | 39396 | 0 | 0 | 1451 | 2919 KB | 35 |
+| `mobile-3g` | **news-list** | 69 | 30607 | 0 | 0 | 50 | 2124 KB | 29 |
+| `mobile-3g` | **news-post** | 79 | 4356 | 0 | 0.006 | 51 | 417 KB | 30 |
+| `mobile-3g` | **success-list** | 69 | 33311 | 0 | 0 | 48 | 2322 KB | 29 |
+| `mobile-3g` | **success-item** | 69 | 9972 | 0 | 0 | 49 | 426 KB | 29 |
+| `mobile-3g` | **discounts** | 69 | 34210 | 0 | 0 | 45 | 2291 KB | 32 |
+| `mobile-3g` | **gallery** | 69 | 28809 | 0 | 0 | 50 | 1940 KB | 29 |
+| `desktop` | **home** | 71 | 3790 | 0 | 0 | 1564 | 2923 KB | 35 |
+| `desktop` | **news-list** | 88 | 2371 | 0 | 0 | 46 | 2240 KB | 30 |
+| `desktop` | **news-post** | 100 | 537 | 0 | 0 | 47 | 417 KB | 30 |
+| `desktop` | **success-list** | 86 | 2540 | 0 | 0 | 50 | 2409 KB | 32 |
+| `desktop` | **success-item** | 100 | 786 | 0 | 0 | 50 | 426 KB | 29 |
+| `desktop` | **discounts** | 85 | 2748 | 0 | 0 | 48 | 2558 KB | 34 |
+| `desktop` | **gallery** | 90 | 2148 | 0 | 0 | 47 | 1952 KB | 30 |
+| `desktop-nothrottle` | **home** | 100 | 703 | 0 | 0 | 46 | 3121 KB | 35 |
+| `desktop-nothrottle` | **news-list** | 100 | 803 | 0 | 0 | 50 | 2254 KB | 30 |
+| `desktop-nothrottle` | **news-post** | 100 | 320 | 0 | 0 | 47 | 417 KB | 30 |
+| `desktop-nothrottle` | **success-list** | 99 | 840 | 0 | 0 | 51 | 2409 KB | 32 |
+| `desktop-nothrottle` | **success-item** | 100 | 351 | 0 | 0 | 59 | 426 KB | 29 |
+| `desktop-nothrottle` | **discounts** | 100 | 765 | 0 | 0 | 51 | 2558 KB | 34 |
+| `desktop-nothrottle` | **gallery** | 100 | 723 | 0 | 0 | 44 | 1952 KB | 30 |
+| `mobile-4g-warm` | **home** | 93 | 3252 | 0 | 0 | 125 | 323 KB | 34 |
+| `mobile-4g-warm` | **news-list** | 98 | 2294 | 0 | 0 | 0 | 177 KB | 28 |
+| `mobile-4g-warm` | **news-post** | 100 | 120 | 0 | 0.006 | 0 | 16 KB | 29 |
+| `mobile-4g-warm` | **success-list** | 100 | 1543 | 0 | 0 | 0 | 24 KB | 28 |
+| `mobile-4g-warm` | **success-item** | 99 | 1992 | 0 | 0 | 0 | 119 KB | 28 |
+| `mobile-4g-warm` | **discounts** | 99 | 2143 | 13 | 0 | 0 | 137 KB | 31 |
+| `mobile-4g-warm` | **gallery** | 100 | 116 | 0 | 0 | 0 | 10 KB | 28 |
+| `desktop-warm` | **home** | 100 | 371 | 0 | 0 | 54 | 124 KB | 34 |
+| `desktop-warm` | **news-list** | 100 | 55 | 0 | 0 | 0 | 10 KB | 29 |
+| `desktop-warm` | **news-post** | 100 | 46 | 0 | 0 | 0 | 16 KB | 29 |
+| `desktop-warm` | **success-list** | 100 | 59 | 0 | 0 | 0 | 10 KB | 31 |
+| `desktop-warm` | **success-item** | 100 | 482 | 0 | 0 | 0 | 137 KB | 28 |
+| `desktop-warm` | **discounts** | 100 | 55 | 0 | 0 | 0 | 10 KB | 33 |
+| `desktop-warm` | **gallery** | 100 | 50 | 0 | 0 | 0 | 10 KB | 29 |
+| `mobile-4g-nocache` | **home** | 67 | 32824 | 0 | 0 | 1539 | 8603 KB | 92 |
+| `mobile-4g-nocache` | **news-list** | 67 | 26631 | 0 | 0.018 | 1305 | 6397 KB | 101 |
+| `mobile-4g-nocache` | **news-post** | 80 | 3770 | 0 | 0.079 | 1204 | 665 KB | 76 |
+| `mobile-4g-nocache` | **success-list** | 64 | 18603 | 0 | 0.018 | 1733 | 3304 KB | 126 |
+| `mobile-4g-nocache` | **success-item** | 79 | 4227 | 0 | 0.019 | 1247 | 722 KB | 79 |
+| `mobile-4g-nocache` | **discounts** | 67 | 17052 | 0 | 0.018 | 1234 | 2727 KB | 83 |
+| `mobile-4g-nocache` | **gallery** | 67 | 13821 | 0 | 0.018 | 1294 | 2189 KB | 75 |
+| `desktop-nocache` | **home** | 74 | 5590 | 0 | 0 | 1309 | 8603 KB | 92 |
+| `desktop-nocache` | **news-list** | 77 | 3524 | 0 | 0.067 | 1326 | 3392 KB | 101 |
+| `desktop-nocache` | **news-post** | 96 | 1058 | 0 | 0.067 | 1073 | 665 KB | 76 |
+| `desktop-nocache` | **success-list** | 74 | 3500 | 0 | 0.067 | 1698 | 3304 KB | 126 |
+| `desktop-nocache` | **success-item** | 96 | 991 | 0 | 0.067 | 1166 | 722 KB | 79 |
+| `desktop-nocache` | **discounts** | 78 | 3486 | 0 | 0.067 | 1144 | 2964 KB | 83 |
+| `desktop-nocache` | **gallery** | 82 | 2684 | 0 | 0.067 | 1168 | 2189 KB | 75 |
+
+## 3. Porównania kluczowych wariantów
+
+| Strona | Porównanie | Δ Score | Δ LCP (ms) | Δ TBT / TTFB | Δ CLS |
+| --- | --- | ---: | ---: | ---: | ---: |
+| **home** | Mobile 4G vs Desktop | +3 | +12626 ms | TBT: 0 ms | 0 |
+| **home** | Cache WP Rocket vs Nocache (Mobile) | -7 | +16408 ms | TTFB: +1487 ms | 0 |
+| **home** | Zimny vs Ciepły cache (Mobile) | +19 | -13164 ms | TTFB: undefined ms | 0 |
+| **news-list** | Mobile 4G vs Desktop | -13 | +10314 ms | TBT: 0 ms | 0 |
+| **news-list** | Cache WP Rocket vs Nocache (Mobile) | -8 | +13946 ms | TTFB: +1252 ms | 0.018 |
+| **news-list** | Zimny vs Ciepły cache (Mobile) | +23 | -10391 ms | TTFB: undefined ms | 0 |
+| **news-post** | Mobile 4G vs Desktop | -1 | +1590 ms | TBT: 0 ms | 0.006 |
+| **news-post** | Cache WP Rocket vs Nocache (Mobile) | -19 | +1643 ms | TTFB: +1151 ms | 0.073 |
+| **news-post** | Zimny vs Ciepły cache (Mobile) | +1 | -2007 ms | TTFB: undefined ms | 0 |
+| **success-list** | Mobile 4G vs Desktop | -11 | +11054 ms | TBT: 0 ms | 0 |
+| **success-list** | Cache WP Rocket vs Nocache (Mobile) | -11 | +5009 ms | TTFB: +1685 ms | 0.018 |
+| **success-list** | Zimny vs Ciepły cache (Mobile) | +25 | -12051 ms | TTFB: undefined ms | 0 |
+| **success-item** | Mobile 4G vs Desktop | -12 | +2975 ms | TBT: 0 ms | 0 |
+| **success-item** | Cache WP Rocket vs Nocache (Mobile) | -9 | +466 ms | TTFB: +1199 ms | 0.019 |
+| **success-item** | Zimny vs Ciepły cache (Mobile) | +11 | -1769 ms | TTFB: undefined ms | 0 |
+| **discounts** | Mobile 4G vs Desktop | -10 | +10913 ms | TBT: 0 ms | 0 |
+| **discounts** | Cache WP Rocket vs Nocache (Mobile) | -8 | +3391 ms | TTFB: +1176 ms | 0.018 |
+| **discounts** | Zimny vs Ciepły cache (Mobile) | +24 | -11518 ms | TTFB: undefined ms | 0 |
+| **gallery** | Mobile 4G vs Desktop | -15 | +9635 ms | TBT: 0 ms | 0 |
+| **gallery** | Cache WP Rocket vs Nocache (Mobile) | -8 | +2038 ms | TTFB: +1238 ms | 0.018 |
+| **gallery** | Zimny vs Ciepły cache (Mobile) | +25 | -11667 ms | TTFB: undefined ms | 0 |
+
+## 4. Czas odpowiedzi serwera: WP Rocket Cache vs Backend PHP
+
+| Ścieżka / Funkcja | Stan Cache | Mediana Cache | p95 Cache | Mediana Bypass (PHP) | p95 Bypass | Narzut braku cache |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| `/` | HIT (WP Rocket) | 131.9 ms | 1657 ms | 1516.7 ms | 1658.8 ms | **x11.5** |
+| `/aktualnosci/` | HIT (WP Rocket) | 104.9 ms | 165.6 ms | 1291.6 ms | 1413.9 ms | **x12.3** |
+| `/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/` | HIT (WP Rocket) | 101.6 ms | 142.9 ms | 1089.2 ms | 1227.8 ms | **x10.7** |
+| `/sukcesy-absolwentow/` | HIT (WP Rocket) | 100.6 ms | 177.7 ms | 1681.7 ms | 1815.1 ms | **x16.7** |
+| `/sukcesy-absolwentow/aleksander-sliwka/` | HIT (WP Rocket) | 107.5 ms | 172.5 ms | 1247.1 ms | 1550.1 ms | **x11.6** |
+| `/programy-rabatowe/` | HIT (WP Rocket) | 104.4 ms | 172.8 ms | 1303 ms | 2260.2 ms | **x12.5** |
+| `/galeria-zdjec/` | HIT (WP Rocket) | 104.1 ms | 179.2 ms | 1341.7 ms | 1495.6 ms | **x12.9** |
+| `/?s=absolwent` | - | - ms | - ms | 1122.8 ms | 1221.7 ms | **-** |
+| `/wp-json/wp/v2/posts` | - | - ms | - ms | 1148.8 ms | 1187.6 ms | **-** |
+
+## 5. Audyt HTTP i struktury zasobów
+
+| Podstrona | Protokół | Rozmiar całkowity | Liczba żądań | Brak kompresji | Krótki cache | Starsze formaty obrazów |
+| --- | --- | ---: | ---: | ---: | ---: | ---: |
+| **home** | `http/1.1` | 6759 KB | 55 | 0 | 12 | 6197 KB |
+| **news-list** | `http/1.1` | 3180 KB | 73 | 0 | 67 | 2763 KB |
+| **news-post** | `http/1.1` | 451 KB | 34 | 0 | 27 | 32 KB |
+| **success-list** | `http/1.1` | 3077 KB | 85 | 0 | 80 | 2677 KB |
+| **success-item** | `http/1.1` | 493 KB | 40 | 0 | 35 | 97 KB |
+| **discounts** | `http/1.1` | 2741 KB | 45 | 0 | 38 | 2237 KB |
+| **gallery** | `http/1.1` | 1960 KB | 33 | 0 | 28 | 1568 KB |
+
+## 6. Asercje Budżetów Wydajności (Lighthouse CI)
+
+- **Liczba asercji**: 196
+- **PASS (zaliczone)**: 142
+- **WARN (ostrzeżenie)**: 46
+- **ERROR (naruszenie budżetu krytycznego)**: 8
+
+Szczegółowy wykaz naruszeń znajduje się w pliku: `results/lhci/budget-assertions.csv`.
+
+## 7. Dane terenowe (Chrome UX Report - CrUX)
+
+- **Origin (telefon)**: Brak danych (za mały ruch na domenie)
+- **Origin (desktop)**: Brak danych
+- **Podstrony z zarejestrowanymi danymi CrUX**:
+  - `success-item`: dane p75 dostępne w `results/crux/crux.json`
+
+## 8. Kluczowe obserwacje techniczne (do wykorzystania w raporcie PDF i rekomendacjach)
+
+1. **Ograniczenie protokołu serwera do HTTP/1.1**: Serwer WWW uczelni nie negocjuje protokołu HTTP/2 w handshake ALPN. Wszystkie zasoby pobierane są po pojedynczych połączeniach TCP z ograniczeniem do 6 równoległych połączeń w przeglądarce, co powoduje zjawisko Head-of-Line blocking.
+2. **Wydajność wtyczki WP Rocket vs PHP Backend**: Strony serwowane z pamięci podręcznej serwera (statyczny plik HTML w cache) odpowiadają z medianą TTFB poniżej 150 ms. W przypadku ominięcia cache (np. wyszukiwanie `?s=`, dynamiczne filtry, żądania bez cache), czas TTFB drastycznie rośnie do ponad 1200–1300 ms (narzut ponad 8–10x).
+3. **Mechanizm Delay JS w WP Rocket**: Witryna stosuje skrypt `RocketLazyLoadScripts`, który opóźnia wykonywanie całego kodu JavaScript do pierwszego fizycznego zdarzenia użytkownika (scroll, touch, click). Zwykły pomiar Lighthouse wykazuje niski TBT (Total Blocking Time = 0 ms na zimnym starcie), lecz realny koszt wykonania skryptów i blokowania wątku głównego ujawnia się dopiero w teście interaktywności (User Flows / INP).
+4. **Waga zasobów graficznych i LCP**: Na stronie głównej elementem determinującym LCP jest wielki plik graficzny tła hero (`Tlo_1.png`, ~2.2 MB pobierany z RocketCDN w formacie PNG bez kompresji nowoczesnej WebP/AVIF). Na łączu mobilnym 4G skutkuje to opóźnieniem LCP przekraczającym kilkanaście sekund.
+5. **Zasoby Third-Party**: Odwołania do zewnętrznych fontów Google Fonts (Inter, Cormorant, Montserrat), skryptów społecznościowych i osadzeń YouTube bez pełnego odroczenia obciążają transfer i wątek renderowania.

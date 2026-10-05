@@ -1,0 +1,2905 @@
+{
+  "date": "2026-10-04T21:23:12.322Z",
+  "pages": [
+    {
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "documentProtocol": "http/1.1",
+      "totals": {
+        "atLoad": {
+          "requests": 44,
+          "bytes": 2937970
+        },
+        "afterScroll": {
+          "requests": 55,
+          "bytes": 6921212
+        },
+        "requests": 55,
+        "bytes": 6921212
+      },
+      "byType": {
+        "Document": {
+          "count": 1,
+          "bytes": 55902
+        },
+        "Script": {
+          "count": 18,
+          "bytes": 156913
+        },
+        "Font": {
+          "count": 7,
+          "bytes": 343553
+        },
+        "Image": {
+          "count": 26,
+          "bytes": 6356552
+        },
+        "Other": {
+          "count": 1,
+          "bytes": 2044
+        },
+        "XHR": {
+          "count": 2,
+          "bytes": 6248
+        }
+      },
+      "protocols": {
+        "absolwent.wsiz.edu.pl": {
+          "http/1.1": 6
+        },
+        "fonts.gstatic.com": {
+          "h3": 7
+        },
+        "": {
+          "data": 9
+        },
+        "fba2e216.delivery.rocketcdn.me": {
+          "h2": 33
+        }
+      },
+      "domains": {
+        "absolwent.wsiz.edu.pl": {
+          "class": "first-party",
+          "count": 6,
+          "bytes": 108860
+        },
+        "fonts.gstatic.com": {
+          "class": "third-party",
+          "count": 7,
+          "bytes": 343553
+        },
+        "": {
+          "class": "third-party",
+          "count": 9,
+          "bytes": 0
+        },
+        "fba2e216.delivery.rocketcdn.me": {
+          "class": "cdn",
+          "count": 33,
+          "bytes": 6468799
+        }
+      },
+      "imageFormats": {
+        "svg+xml": {
+          "count": 10,
+          "bytes": 883
+        },
+        "png": {
+          "count": 11,
+          "bytes": 6301759
+        },
+        "text/html": {
+          "count": 1,
+          "bytes": 10350
+        },
+        "jpeg": {
+          "count": 4,
+          "bytes": 43560
+        }
+      },
+      "legacyImageBytes": 6345319,
+      "topHeaviest": [
+        {
+          "url": "https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Tlo_2.png",
+          "type": "Image",
+          "bytes": 2504652,
+          "protocol": "h2"
+        },
+        {
+          "url": "https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Tlo_1.png",
+          "type": "Image",
+          "bytes": 2341052,
+          "protocol": "h2"
+        },
+        {
+          "url": "https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-1.png",
+          "type": "Image",
+          "bytes": 612291,
+          "protocol": "h2"
+        },
+        {
+          "url": "https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-2.png",
+          "type": "Image",
+          "bytes": 374555,
+          "protocol": "h2"
+        },
+        {
+          "url": "https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-5.png",
+          "type": "Image",
+          "bytes": 229622,
+          "protocol": "h2"
+        },
+        {
+          "url": "https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-6.png",
+          "type": "Image",
+          "bytes": 196219,
+          "protocol": "h2"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "type": "Font",
+          "bytes": 85107,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2",
+          "type": "Font",
+          "bytes": 70725,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Document",
+          "bytes": 55902,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "bytes": 48288,
+          "protocol": "h3"
+        }
+      ],
+      "uncompressedText": [],
+      "weakCache": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 5420
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 30940
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201079%20461'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20525%20385'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20636%20462'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20416%20462'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20306%20385'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10350
+        }
+      ],
+      "oversizedImages": [],
+      "documentHeaders": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "cache-control": null,
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "documentProtocol": "http/1.1",
+      "totals": {
+        "atLoad": {
+          "requests": 46,
+          "bytes": 2308360
+        },
+        "afterScroll": {
+          "requests": 73,
+          "bytes": 3256468
+        },
+        "requests": 73,
+        "bytes": 3256468
+      },
+      "byType": {
+        "Document": {
+          "count": 1,
+          "bytes": 56028
+        },
+        "Font": {
+          "count": 4,
+          "bytes": 199140
+        },
+        "Image": {
+          "count": 49,
+          "bytes": 2854856
+        },
+        "Script": {
+          "count": 18,
+          "bytes": 144559
+        },
+        "Other": {
+          "count": 1,
+          "bytes": 1885
+        }
+      },
+      "protocols": {
+        "absolwent.wsiz.edu.pl": {
+          "http/1.1": 53
+        },
+        "fonts.gstatic.com": {
+          "h3": 4
+        },
+        "": {
+          "data": 16
+        }
+      },
+      "domains": {
+        "absolwent.wsiz.edu.pl": {
+          "class": "first-party",
+          "count": 53,
+          "bytes": 3057328
+        },
+        "fonts.gstatic.com": {
+          "class": "third-party",
+          "count": 4,
+          "bytes": 199140
+        },
+        "": {
+          "class": "third-party",
+          "count": 16,
+          "bytes": 0
+        }
+      },
+      "imageFormats": {
+        "png": {
+          "count": 10,
+          "bytes": 2462691
+        },
+        "svg+xml": {
+          "count": 17,
+          "bytes": 747
+        },
+        "text/html": {
+          "count": 1,
+          "bytes": 24838
+        },
+        "jpeg": {
+          "count": 21,
+          "bytes": 366580
+        }
+      },
+      "legacyImageBytes": 2829271,
+      "topHeaviest": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_4.png",
+          "type": "Image",
+          "bytes": 1751090,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/11/kawa-wyr1-300x300.png",
+          "type": "Image",
+          "bytes": 159087,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/01/ob-wyr-1-300x300.png",
+          "type": "Image",
+          "bytes": 156706,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/04/obr-wyr-300x300.png",
+          "type": "Image",
+          "bytes": 153134,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/09/spotkanie_klubu__1200_1200_6-1-1-300x300.png",
+          "type": "Image",
+          "bytes": 119098,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/09/mentorzy-17-287x300.png",
+          "type": "Image",
+          "bytes": 90592,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "type": "Font",
+          "bytes": 85107,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+          "type": "Document",
+          "bytes": 56028,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "bytes": 48288,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "bytes": 39361,
+          "protocol": "http/1.1"
+        }
+      ],
+      "uncompressedText": [],
+      "weakCache": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_4.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 1751090
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 5443
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 30917
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20140%20140'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20287%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20279%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20200'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20282%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20286%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20298'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20289%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20290'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%2071'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20297%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20290%20300'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 2351
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7060
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7920
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1888
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 11469
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1600
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3686
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1126
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1085
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1301
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 8572
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1110
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1683
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 786
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3601
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 14386
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 747
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10189
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 39361
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 24838
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/09/spotkanie_klubu__1200_1200_6-1-1-300x300.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 119098
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/09/mentorzy-17-287x300.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 90592
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/07/publikacja-279x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9627
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/04/IMGL3488-1-300x200.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 15001
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/02/MG_7891-1-scaled-PSURMACZ-OBRAZEK-WYROZNIAJACY-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 21664
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/02/Marcin-Deregowski-wiceprezydent-Rzeszowa-kopia-282x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 18613
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/10/Jamroz-kulig-286x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 16193
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/08/IMGL9406-mateusz-Nowak-new-300x298.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 18837
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/05/obr-wyr-289x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 18330
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/04/obr-wyr-300x300.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 153134
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/04/ob-wyr-300x290.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 18842
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/02/obrwyr-300x290.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 17999
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/01/ob-wyr-1-300x300.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 156706
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/12/IMGL3560-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 19295
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/01/cc-300x71.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 8420
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/11/kawa-wyr1-300x300.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 159087
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/10/ob-wyr-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 14957
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/MGL0264-e1719570257250-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 19537
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/05/MG_7552-2-e1716373290440-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 15846
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/MGL3087-e1712748473972-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 15003
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/03/MGL5518-e1711524254453-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 16772
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/02/DSCF0106-2-e1708950037518-297x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 23479
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/01/MG_4686-7-e1706103593658-290x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 23130
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGL7603-1-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 19266
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGL4711-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 19696
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGL1693-1-300x300.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 16073
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12298
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9711
+        }
+      ],
+      "oversizedImages": [],
+      "documentHeaders": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "cache-control": null,
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "documentProtocol": "http/1.1",
+      "totals": {
+        "atLoad": {
+          "requests": 32,
+          "bytes": 439396
+        },
+        "afterScroll": {
+          "requests": 34,
+          "bytes": 461405
+        },
+        "requests": 34,
+        "bytes": 461405
+      },
+      "byType": {
+        "Document": {
+          "count": 1,
+          "bytes": 52773
+        },
+        "Script": {
+          "count": 18,
+          "bytes": 144559
+        },
+        "Image": {
+          "count": 9,
+          "bytes": 58592
+        },
+        "Font": {
+          "count": 4,
+          "bytes": 199140
+        },
+        "XHR": {
+          "count": 2,
+          "bytes": 6341
+        }
+      },
+      "protocols": {
+        "absolwent.wsiz.edu.pl": {
+          "http/1.1": 27
+        },
+        "": {
+          "data": 3
+        },
+        "fonts.gstatic.com": {
+          "h3": 4
+        }
+      },
+      "domains": {
+        "absolwent.wsiz.edu.pl": {
+          "class": "first-party",
+          "count": 27,
+          "bytes": 262265
+        },
+        "": {
+          "class": "third-party",
+          "count": 3,
+          "bytes": 0
+        },
+        "fonts.gstatic.com": {
+          "class": "third-party",
+          "count": 4,
+          "bytes": 199140
+        }
+      },
+      "imageFormats": {
+        "svg+xml": {
+          "count": 4,
+          "bytes": 747
+        },
+        "png": {
+          "count": 4,
+          "bytes": 33007
+        },
+        "text/html": {
+          "count": 1,
+          "bytes": 24838
+        }
+      },
+      "legacyImageBytes": 33007,
+      "topHeaviest": [
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "type": "Font",
+          "bytes": 85107,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+          "type": "Document",
+          "bytes": 52773,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "bytes": 48288,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "bytes": 39338,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2",
+          "type": "Font",
+          "bytes": 35372,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "bytes": 30917,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2",
+          "type": "Font",
+          "bytes": 30373,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "bytes": 24838,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "bytes": 14386,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "bytes": 12298,
+          "protocol": "http/1.1"
+        }
+      ],
+      "uncompressedText": [],
+      "weakCache": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 30917
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 5420
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10212
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 2351
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7083
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7920
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1888
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 11469
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3686
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1126
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1600
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1108
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1110
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1301
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 8572
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1683
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 786
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3601
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 39338
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 14386
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 24838
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 747
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12298
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9711
+        }
+      ],
+      "oversizedImages": [],
+      "documentHeaders": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "cache-control": null,
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "documentProtocol": "http/1.1",
+      "totals": {
+        "atLoad": {
+          "requests": 35,
+          "bytes": 2464529
+        },
+        "afterScroll": {
+          "requests": 85,
+          "bytes": 3150409
+        },
+        "requests": 85,
+        "bytes": 3150409
+      },
+      "byType": {
+        "Document": {
+          "count": 1,
+          "bytes": 54363
+        },
+        "Font": {
+          "count": 4,
+          "bytes": 199140
+        },
+        "Image": {
+          "count": 62,
+          "bytes": 2752370
+        },
+        "Script": {
+          "count": 18,
+          "bytes": 144536
+        }
+      },
+      "protocols": {
+        "absolwent.wsiz.edu.pl": {
+          "http/1.1": 77
+        },
+        "fonts.gstatic.com": {
+          "h3": 4
+        },
+        "": {
+          "data": 4
+        }
+      },
+      "domains": {
+        "absolwent.wsiz.edu.pl": {
+          "class": "first-party",
+          "count": 77,
+          "bytes": 2951269
+        },
+        "fonts.gstatic.com": {
+          "class": "third-party",
+          "count": 4,
+          "bytes": 199140
+        },
+        "": {
+          "class": "third-party",
+          "count": 4,
+          "bytes": 0
+        }
+      },
+      "imageFormats": {
+        "png": {
+          "count": 10,
+          "bytes": 2162346
+        },
+        "svg+xml": {
+          "count": 5,
+          "bytes": 747
+        },
+        "jpeg": {
+          "count": 46,
+          "bytes": 578927
+        },
+        "text/html": {
+          "count": 1,
+          "bytes": 10350
+        }
+      },
+      "legacyImageBytes": 2741273,
+      "topHeaviest": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_3.png",
+          "type": "Image",
+          "bytes": 1955102,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "type": "Font",
+          "bytes": 85107,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MAndreasik-e1702901931241-wpv_180x180.png",
+          "type": "Image",
+          "bytes": 67726,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/B_Bilska_www-e1702989546340-wpv_180x180.png",
+          "type": "Image",
+          "bytes": 58950,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+          "type": "Document",
+          "bytes": 54363,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "bytes": 48288,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "bytes": 39338,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2",
+          "type": "Font",
+          "bytes": 35372,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "bytes": 30917,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2",
+          "type": "Font",
+          "bytes": 30373,
+          "protocol": "h3"
+        }
+      ],
+      "uncompressedText": [],
+      "weakCache": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_3.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 1955102
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 30917
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10189
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/cropped-Klub_Absolwenta_2-wpv_180x180.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11502
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 5443
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MAndreasik-e1702901931241-wpv_180x180.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 67726
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MKurcz-e1702983990846-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10088
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 2351
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1888
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7920
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 11469
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7083
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1600
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1126
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3686
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1087
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1085
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1301
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1683
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 8572
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 39338
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3601
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 786
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 14386
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 747
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10350
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/B_Bilska_www-e1702989546340-wpv_180x180.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 58950
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/SCzupryniak-e1702888157498-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 16884
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/PBogaczewicz1-e1702642458241-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10356
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/dziedzic-e1702988958791-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 6611
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/D.-Dluzen-e1702988463820-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9645
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MG_7833-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 17861
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/nspqisXC-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 14093
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2013/10/Vahid-Ghafori-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 14061
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGronkowski-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11312
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Karolina-Jankiewicz-e1702975734637-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 14413
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/PJaneczko-e1702889085849-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11919
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/P_Kordys-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11220
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/0-1-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 14114
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/rosol-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12961
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/20953211_1687249827986581_5433947830403394065_n-e1702990064509-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 13247
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/foto_Lesniak-_Grzegorz-%E2%80%946-e1702988310685-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 15568
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Taras-Lewicki2-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11880
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/0-6-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 7480
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/imatysik-e1702901765279-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 16878
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Dorota-Mastalska-e1702900838118-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 13064
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Img_Absolwent_1-wpv_180x180.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10956
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Magdalena-Nowak-Kurzeja-e1713515772712-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 6524
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/1661279767957-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 13022
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Jakub-Ochnio-e1702901569660-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12167
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Olejarka-zm-e1702983181412-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10259
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tomasz-Pasko-2-e1702990476748-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11180
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/0-2-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12326
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Monika-Przydzial2-e1702990849825-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9262
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/krog-e1702888817660-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 7642
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MRarus-e1702887427919-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 13098
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/rudzik-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9248
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/KRuszala-e1702990188439-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 13050
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/esas-e1702906180352-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9908
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/ssheremet2-e1702979846990-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 16353
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka-3-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11429
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/ishara-e1702904194794-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 14448
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/bsorokhman-e1702905713579-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 13902
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/LStarakiewicz-e1702892981741-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10813
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/msyrotiuk-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10553
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Pawel-e1702991429746-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 17096
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/aszczypek-e1702903990977-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 15811
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/kszczepanski-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 19654
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2012/12/wszymanski-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12598
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MG_0296.CR2-002-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 8822
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/M-Trybus-1-e1702900540785-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 14108
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/E_Wawro_3_jpg-e1702988622679-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11966
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/woloszyn1-e1702903770997-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 20033
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/mikolaj_zdzislowicz-e1702901050638-wpv_180x180.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 25126
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12298
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9711
+        }
+      ],
+      "oversizedImages": [],
+      "documentHeaders": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "cache-control": null,
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "documentProtocol": "http/1.1",
+      "totals": {
+        "atLoad": {
+          "requests": 34,
+          "bytes": 434267
+        },
+        "afterScroll": {
+          "requests": 40,
+          "bytes": 504798
+        },
+        "requests": 40,
+        "bytes": 504798
+      },
+      "byType": {
+        "Document": {
+          "count": 1,
+          "bytes": 50596
+        },
+        "Font": {
+          "count": 4,
+          "bytes": 199140
+        },
+        "Image": {
+          "count": 17,
+          "bytes": 110480
+        },
+        "Script": {
+          "count": 18,
+          "bytes": 144582
+        }
+      },
+      "protocols": {
+        "absolwent.wsiz.edu.pl": {
+          "http/1.1": 30
+        },
+        "fonts.gstatic.com": {
+          "h3": 4
+        },
+        "": {
+          "data": 6
+        }
+      },
+      "domains": {
+        "absolwent.wsiz.edu.pl": {
+          "class": "first-party",
+          "count": 30,
+          "bytes": 305658
+        },
+        "fonts.gstatic.com": {
+          "class": "third-party",
+          "count": 4,
+          "bytes": 199140
+        },
+        "": {
+          "class": "third-party",
+          "count": 6,
+          "bytes": 0
+        }
+      },
+      "imageFormats": {
+        "text/html": {
+          "count": 1,
+          "bytes": 10275
+        },
+        "svg+xml": {
+          "count": 7,
+          "bytes": 747
+        },
+        "png": {
+          "count": 4,
+          "bytes": 32984
+        },
+        "jpeg": {
+          "count": 5,
+          "bytes": 66474
+        }
+      },
+      "legacyImageBytes": 99458,
+      "topHeaviest": [
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "type": "Font",
+          "bytes": 85107,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+          "type": "Document",
+          "bytes": 50596,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "bytes": 48288,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "bytes": 39338,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2",
+          "type": "Font",
+          "bytes": 35372,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "bytes": 30917,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2",
+          "type": "Font",
+          "bytes": 30373,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka-3.jpg",
+          "type": "Image",
+          "bytes": 17952,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Pawel-e1702991429746-wpv_180x180.jpg",
+          "type": "Image",
+          "bytes": 17096,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "bytes": 14386,
+          "protocol": "http/1.1"
+        }
+      ],
+      "uncompressedText": [],
+      "weakCache": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10275
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 30917
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 2351
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 5443
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20140%20140'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20284%20284'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7060
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 11446
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1888
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1600
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7943
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3686
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1126
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1301
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1683
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1108
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1110
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 8595
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 14386
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 786
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3601
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 39338
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 747
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka-3.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 17952
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10189
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Magdalena-Nowak-Kurzeja-e1713515772712-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 6524
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Taras-Lewicki2-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11880
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Pawel-e1702991429746-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 17096
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12298
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/1661279767957-wpv_180x180.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 13022
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9711
+        }
+      ],
+      "oversizedImages": [],
+      "documentHeaders": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "cache-control": null,
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "documentProtocol": "http/1.1",
+      "totals": {
+        "atLoad": {
+          "requests": 40,
+          "bytes": 2617743
+        },
+        "afterScroll": {
+          "requests": 45,
+          "bytes": 2806879
+        },
+        "requests": 45,
+        "bytes": 2806879
+      },
+      "byType": {
+        "Document": {
+          "count": 1,
+          "bytes": 52943
+        },
+        "Font": {
+          "count": 6,
+          "bytes": 307856
+        },
+        "Image": {
+          "count": 20,
+          "bytes": 2301544
+        },
+        "Script": {
+          "count": 18,
+          "bytes": 144536
+        }
+      },
+      "protocols": {
+        "absolwent.wsiz.edu.pl": {
+          "http/1.1": 32
+        },
+        "fonts.gstatic.com": {
+          "h3": 6
+        },
+        "": {
+          "data": 7
+        }
+      },
+      "domains": {
+        "absolwent.wsiz.edu.pl": {
+          "class": "first-party",
+          "count": 32,
+          "bytes": 2499023
+        },
+        "fonts.gstatic.com": {
+          "class": "third-party",
+          "count": 6,
+          "bytes": 307856
+        },
+        "": {
+          "class": "third-party",
+          "count": 7,
+          "bytes": 0
+        }
+      },
+      "imageFormats": {
+        "png": {
+          "count": 8,
+          "bytes": 1999950
+        },
+        "svg+xml": {
+          "count": 8,
+          "bytes": 747
+        },
+        "jpeg": {
+          "count": 3,
+          "bytes": 290497
+        },
+        "text/html": {
+          "count": 1,
+          "bytes": 10350
+        }
+      },
+      "legacyImageBytes": 2290447,
+      "topHeaviest": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_5.png",
+          "type": "Image",
+          "bytes": 1791462,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/BK_-WSIiZ.jpg",
+          "type": "Image",
+          "bytes": 196473,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "type": "Font",
+          "bytes": 85107,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/PL_center-1536x970.jpg",
+          "type": "Image",
+          "bytes": 82207,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/CSP.png",
+          "type": "Image",
+          "bytes": 73103,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2",
+          "type": "Font",
+          "bytes": 70727,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/ClickMagic_Logo-4-1536x667.png",
+          "type": "Image",
+          "bytes": 64665,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+          "type": "Document",
+          "bytes": 52943,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "bytes": 48288,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "bytes": 39338,
+          "protocol": "http/1.1"
+        }
+      ],
+      "uncompressedText": [],
+      "weakCache": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_5.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 1791462
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 30917
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/acroip.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 37736
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 5443
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20140%20140'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202500%201578'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20268%20187'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 2374
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 11446
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7083
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1888
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7920
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1600
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3686
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1126
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/ClickMagic_Logo-4-1536x667.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 64665
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/BK_-WSIiZ.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 196473
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1087
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1085
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10350
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 39338
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1301
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1683
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 8572
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 786
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3601
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 14386
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 747
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10189
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/CSP.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 73103
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/PL_center-1536x970.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 82207
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/01/logo-SEM-DR-do-klubu-absolwenta.jpg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 11817
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12298
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9711
+        }
+      ],
+      "oversizedImages": [
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/ClickMagic_Logo-4-1536x667.png",
+          "natural": "1350x586",
+          "shown": "296x129",
+          "ratio": 4.6
+        },
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/acroip.png",
+          "natural": "960x960",
+          "shown": "296x296",
+          "ratio": 3.2
+        },
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/BK_-WSIiZ.jpg",
+          "natural": "1349x294",
+          "shown": "296x65",
+          "ratio": 4.6
+        },
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/PL_center-1536x970.jpg",
+          "natural": "1350x852",
+          "shown": "296x187",
+          "ratio": 4.6
+        },
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/CSP.png",
+          "natural": "900x600",
+          "shown": "296x197",
+          "ratio": 3
+        },
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/PL_center-1536x970.jpg",
+          "natural": "1350x852",
+          "shown": "296x187",
+          "ratio": 4.6
+        },
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/PL_center-1536x970.jpg",
+          "natural": "1350x852",
+          "shown": "296x187",
+          "ratio": 4.6
+        },
+        {
+          "src": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/PL_center-1536x970.jpg",
+          "natural": "1350x852",
+          "shown": "296x187",
+          "ratio": 4.6
+        }
+      ],
+      "documentHeaders": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "cache-control": null,
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding"
+      }
+    },
+    {
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "documentProtocol": "http/1.1",
+      "totals": {
+        "atLoad": {
+          "requests": 32,
+          "bytes": 1997138
+        },
+        "afterScroll": {
+          "requests": 33,
+          "bytes": 2006849
+        },
+        "requests": 33,
+        "bytes": 2006849
+      },
+      "byType": {
+        "Document": {
+          "count": 1,
+          "bytes": 46642
+        },
+        "Font": {
+          "count": 4,
+          "bytes": 199156
+        },
+        "Image": {
+          "count": 10,
+          "bytes": 1616492
+        },
+        "Script": {
+          "count": 18,
+          "bytes": 144559
+        }
+      },
+      "protocols": {
+        "absolwent.wsiz.edu.pl": {
+          "http/1.1": 26
+        },
+        "fonts.gstatic.com": {
+          "h3": 4
+        },
+        "": {
+          "data": 3
+        }
+      },
+      "domains": {
+        "absolwent.wsiz.edu.pl": {
+          "class": "first-party",
+          "count": 26,
+          "bytes": 1807693
+        },
+        "fonts.gstatic.com": {
+          "class": "third-party",
+          "count": 4,
+          "bytes": 199156
+        },
+        "": {
+          "class": "third-party",
+          "count": 3,
+          "bytes": 0
+        }
+      },
+      "imageFormats": {
+        "png": {
+          "count": 5,
+          "bytes": 1605395
+        },
+        "svg+xml": {
+          "count": 4,
+          "bytes": 747
+        },
+        "text/html": {
+          "count": 1,
+          "bytes": 10350
+        }
+      },
+      "legacyImageBytes": 1605395,
+      "topHeaviest": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_6.png",
+          "type": "Image",
+          "bytes": 1572388,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2",
+          "type": "Font",
+          "bytes": 85110,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+          "type": "Font",
+          "bytes": 48292,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+          "type": "Document",
+          "bytes": 46642,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "bytes": 39338,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2",
+          "type": "Font",
+          "bytes": 35377,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "bytes": 30940,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2",
+          "type": "Font",
+          "bytes": 30377,
+          "protocol": "h3"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "bytes": 14386,
+          "protocol": "http/1.1"
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "bytes": 12298,
+          "protocol": "http/1.1"
+        }
+      ],
+      "uncompressedText": [],
+      "weakCache": [
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_6.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 1572388
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 5443
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10212
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 30940
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 0
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 2351
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7060
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 11446
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1888
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3686
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1600
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1126
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 7943
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1087
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1301
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1085
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 1683
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 8595
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 3601
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 10350
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 14386
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 786
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17",
+          "type": "Script",
+          "ttlDays": null,
+          "bytes": 39338
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 747
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 12298
+        },
+        {
+          "url": "https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png",
+          "type": "Image",
+          "ttlDays": null,
+          "bytes": 9711
+        }
+      ],
+      "oversizedImages": [],
+      "documentHeaders": {
+        "strict-transport-security": null,
+        "content-security-policy": null,
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "SAMEORIGIN",
+        "referrer-policy": "strict-origin-when-cross-origin",
+        "permissions-policy": "geolocation=(), microphone=(), camera=()",
+        "cache-control": null,
+        "content-encoding": "gzip",
+        "vary": "Accept-Encoding"
+      }
+    }
+  ]
+}

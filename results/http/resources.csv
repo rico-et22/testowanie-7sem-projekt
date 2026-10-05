@@ -1,0 +1,366 @@
+page,url,host,type,status,mime,protocol,encodedBytes,decodedBytes,contentEncoding,cacheControl
+home,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Document,200,text/html,http/1.1,55902,268633,gzip,
+home,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,5420,13577,gzip,public
+home,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,30940,87553,gzip,public
+home,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,30373,30344,,"public, max-age=31536000"
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,66,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%201079%20461'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,69,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20525%20385'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20636%20462'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20416%20462'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20306%20385'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+home,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+home,https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,70725,70688,,"public, max-age=31536000"
+home,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,85107,85068,,"public, max-age=31536000"
+home,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35372,35340,,"public, max-age=31536000"
+home,https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,37988,37956,,"public, max-age=31536000"
+home,https://fonts.gstatic.com/s/cormorantinfant/v22/HhyPU44g9vKiM1sORYSiWeAsLN997_cV2Q.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35700,35668,,"public, max-age=31536000"
+home,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,48288,48256,,"public, max-age=31536000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,13005,36740,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Logo_WSIZ_Szare.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,9732,9063,,"public, max-age=31919000"
+home,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Image,200,text/html,http/1.1,10350,10350,gzip,
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,8032,18674,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/imagesloaded.min.js?ver=5.0.0,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,2708,5520,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Tlo_1.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,2341052,2337697,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Klub_Absolwenta_2.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,10356,9686,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/underscore.min.js?ver=1.13.8,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,8825,19012,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,2090,2993,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,1859,3297,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,4248,10759,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,1327,1152,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Punktor.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,937,284,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,42522,158005,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,1255,1191,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,1228,1107,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/wp-util.min.js?ver=7.1.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,1465,1431,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/backbone.min.js?ver=1.6.1,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,9703,24314,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,1994,3445,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,16256,78543,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js,fba2e216.delivery.rocketcdn.me,Script,200,text/javascript,h2,4036,8892,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg,fba2e216.delivery.rocketcdn.me,Image,200,image/svg+xml,h2,883,310,zstd,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/cropped-favicon-32x32.png,fba2e216.delivery.rocketcdn.me,Other,200,image/png,h2,2044,1382,,"public, max-age=31919000"
+home,https://absolwent.wsiz.edu.pl/wp-admin/admin-ajax.php,absolwent.wsiz.edu.pl,XHR,200,application/json,http/1.1,3208,9910,gzip,"no-cache, must-revalidate, max-age=0, no-store, private"
+home,https://absolwent.wsiz.edu.pl/wp-admin/admin-ajax.php,absolwent.wsiz.edu.pl,XHR,200,application/json,http/1.1,3040,10022,gzip,"no-cache, must-revalidate, max-age=0, no-store, private"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-2.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,374555,373469,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-1.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,612291,610954,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-6.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,196219,195350,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/02/20191116_121844-5.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,229622,228708,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/04/1661279767957-wpv_180x180.jpg,fba2e216.delivery.rocketcdn.me,Image,200,image/jpeg,h2,13195,12517,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Aleksander-Sliwka-3-wpv_180x180.jpg,fba2e216.delivery.rocketcdn.me,Image,200,image/jpeg,h2,11606,10924,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/04/Taras-Lewicki2-wpv_180x180.jpg,fba2e216.delivery.rocketcdn.me,Image,200,image/jpeg,h2,12053,11375,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Tlo_2.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,2504652,2501243,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2024/04/Magdalena-Nowak-Kurzeja-e1713515772712-wpv_180x180.jpg,fba2e216.delivery.rocketcdn.me,Image,200,image/jpeg,h2,6706,6020,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Klub_Absolwenta.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,12463,11794,,"public, max-age=31919000"
+home,https://fba2e216.delivery.rocketcdn.me/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png,fba2e216.delivery.rocketcdn.me,Image,200,image/png,h2,9880,9208,,"public, max-age=31919000"
+news-list,https://absolwent.wsiz.edu.pl/aktualnosci/,absolwent.wsiz.edu.pl,Document,200,text/html,http/1.1,56028,300284,gzip,
+news-list,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,30373,30344,,"public, max-age=31536000"
+news-list,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,85107,85068,,"public, max-age=31536000"
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_4.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,1751090,1750561,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,5443,13577,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,30917,87553,gzip,public
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,66,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20140%20140'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20287%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20279%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20200'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20282%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20286%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20298'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20289%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%20290'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20300%2071'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20297%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20290%20300'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+news-list,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35372,35340,,"public, max-age=31536000"
+news-list,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,48288,48256,,"public, max-age=31536000"
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,2351,5520,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7060,18674,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7920,19012,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1888,2993,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,11469,36740,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1600,3297,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3686,10759,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1126,1152,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1085,1107,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1301,1431,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,8572,24314,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1110,1191,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1683,3445,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,786,284,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3601,8892,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,14386,78543,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg,absolwent.wsiz.edu.pl,Image,200,image/svg+xml,http/1.1,747,310,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,10189,9686,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,39361,158005,gzip,public
+news-list,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Image,200,text/html,http/1.1,24838,24838,gzip,
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/09/spotkanie_klubu__1200_1200_6-1-1-300x300.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,119098,118593,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/cropped-favicon-32x32.png,absolwent.wsiz.edu.pl,Other,200,image/png,http/1.1,1885,1382,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/09/mentorzy-17-287x300.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,90592,90088,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/07/publikacja-279x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,9627,9123,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/04/IMGL3488-1-300x200.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,15001,14496,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/02/MG_7891-1-scaled-PSURMACZ-OBRAZEK-WYROZNIAJACY-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,21664,21159,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2026/02/Marcin-Deregowski-wiceprezydent-Rzeszowa-kopia-282x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,18613,18108,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/10/Jamroz-kulig-286x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,16193,15688,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/08/IMGL9406-mateusz-Nowak-new-300x298.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,18837,18332,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/05/obr-wyr-289x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,18330,17825,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/04/obr-wyr-300x300.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,153134,152629,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/04/ob-wyr-300x290.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,18842,18337,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/02/obrwyr-300x290.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,17999,17494,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/01/ob-wyr-1-300x300.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,156706,156201,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/12/IMGL3560-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,19295,18790,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2025/01/cc-300x71.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,8420,7916,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/11/kawa-wyr1-300x300.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,159087,158582,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/10/ob-wyr-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,14957,14452,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/MGL0264-e1719570257250-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,19537,19032,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/05/MG_7552-2-e1716373290440-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,15846,15341,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/MGL3087-e1712748473972-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,15003,14498,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/03/MGL5518-e1711524254453-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,16772,16267,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/02/DSCF0106-2-e1708950037518-297x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,23479,22974,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/01/MG_4686-7-e1706103593658-290x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,23130,22625,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGL7603-1-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,19266,18761,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGL4711-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,19696,19191,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGL1693-1-300x300.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,16073,15568,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,12298,11794,,public
+news-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,9711,9208,,public
+news-post,https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/,absolwent.wsiz.edu.pl,Document,200,text/html,http/1.1,52773,227646,gzip,
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,30917,87553,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,5420,13577,gzip,public
+news-post,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,66,,
+news-post,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+news-post,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+news-post,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,10212,9686,,public
+news-post,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,48288,48256,,"public, max-age=31536000"
+news-post,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35372,35340,,"public, max-age=31536000"
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,2351,5520,gzip,public
+news-post,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,30373,30344,,"public, max-age=31536000"
+news-post,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,85107,85068,,"public, max-age=31536000"
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7083,18674,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7920,19012,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1888,2993,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,11469,36740,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3686,10759,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1126,1152,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1600,3297,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1108,1107,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1110,1191,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1301,1431,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,8572,24314,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1683,3445,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,786,284,,public
+news-post,https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3601,8892,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,39338,158005,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,14386,78543,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Image,200,text/html,http/1.1,24838,24838,gzip,
+news-post,https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg,absolwent.wsiz.edu.pl,Image,200,image/svg+xml,http/1.1,747,310,gzip,public
+news-post,https://absolwent.wsiz.edu.pl/wp-admin/admin-ajax.php,absolwent.wsiz.edu.pl,XHR,200,application/json,http/1.1,3397,11131,gzip,"no-cache, must-revalidate, max-age=0, no-store, private"
+news-post,https://absolwent.wsiz.edu.pl/wp-admin/admin-ajax.php,absolwent.wsiz.edu.pl,XHR,200,application/json,http/1.1,2944,9123,gzip,"no-cache, must-revalidate, max-age=0, no-store, private"
+news-post,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,12298,11794,,public
+news-post,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,9711,9208,,public
+success-list,https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/,absolwent.wsiz.edu.pl,Document,200,text/html,http/1.1,54363,279332,gzip,
+success-list,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,30373,30344,,"public, max-age=31536000"
+success-list,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,85107,85068,,"public, max-age=31536000"
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_3.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,1955102,1954573,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,30917,87553,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,10189,9686,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/cropped-Klub_Absolwenta_2-wpv_180x180.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,11502,10975,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,5443,13577,gzip,public
+success-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,66,,
+success-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+success-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+success-list,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MAndreasik-e1702901931241-wpv_180x180.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,67726,67222,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MKurcz-e1702983990846-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,10088,9584,,public
+success-list,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,48288,48256,,"public, max-age=31536000"
+success-list,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35372,35340,,"public, max-age=31536000"
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,2351,5520,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1888,2993,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7920,19012,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,11469,36740,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7083,18674,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1600,3297,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1126,1152,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3686,10759,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1087,1191,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1085,1107,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1301,1431,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1683,3445,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,8572,24314,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,39338,158005,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3601,8892,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,786,284,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,14386,78543,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg,absolwent.wsiz.edu.pl,Image,200,image/svg+xml,http/1.1,747,310,gzip,public
+success-list,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Image,200,text/html,http/1.1,10350,10350,gzip,
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/B_Bilska_www-e1702989546340-wpv_180x180.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,58950,58446,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/SCzupryniak-e1702888157498-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,16884,16379,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/PBogaczewicz1-e1702642458241-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,10356,9852,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/dziedzic-e1702988958791-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,6611,6107,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/D.-Dluzen-e1702988463820-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,9645,9141,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MG_7833-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,17861,17356,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/nspqisXC-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,14093,13588,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2013/10/Vahid-Ghafori-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,14061,13556,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MGronkowski-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11312,10807,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Karolina-Jankiewicz-e1702975734637-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,14413,13908,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/PJaneczko-e1702889085849-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11919,11414,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/P_Kordys-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11220,10715,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/0-1-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,14114,13609,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/rosol-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,12961,12456,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/20953211_1687249827986581_5433947830403394065_n-e1702990064509-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,13247,12742,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/foto_Lesniak-_Grzegorz-%E2%80%946-e1702988310685-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,15568,15063,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Taras-Lewicki2-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11880,11375,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/0-6-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,7480,6976,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/imatysik-e1702901765279-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,16878,16373,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Dorota-Mastalska-e1702900838118-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,13064,12559,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Img_Absolwent_1-wpv_180x180.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,10956,10452,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Magdalena-Nowak-Kurzeja-e1713515772712-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,6524,6020,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/1661279767957-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,13022,12517,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Jakub-Ochnio-e1702901569660-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,12167,11639,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Olejarka-zm-e1702983181412-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,10259,9755,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tomasz-Pasko-2-e1702990476748-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11180,10675,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/0-2-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,12326,11821,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Monika-Przydzial2-e1702990849825-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,9262,8758,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/krog-e1702888817660-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,7642,7138,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MRarus-e1702887427919-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,13098,12593,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/rudzik-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,9248,8744,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/KRuszala-e1702990188439-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,13050,12545,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/esas-e1702906180352-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,9908,9404,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/ssheremet2-e1702979846990-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,16353,15848,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka-3-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11429,10924,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/ishara-e1702904194794-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,14448,13943,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/bsorokhman-e1702905713579-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,13902,13397,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/LStarakiewicz-e1702892981741-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,10813,10308,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/msyrotiuk-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,10553,10048,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Pawel-e1702991429746-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,17096,16591,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/aszczypek-e1702903990977-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,15811,15306,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/kszczepanski-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,19654,19149,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2012/12/wszymanski-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,12598,12093,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/MG_0296.CR2-002-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,8822,8318,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/M-Trybus-1-e1702900540785-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,14108,13603,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/E_Wawro_3_jpg-e1702988622679-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11966,11461,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/woloszyn1-e1702903770997-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,20033,19528,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/mikolaj_zdzislowicz-e1702901050638-wpv_180x180.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,25126,24622,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,12298,11794,,public
+success-list,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,9711,9208,,public
+success-item,https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/,absolwent.wsiz.edu.pl,Document,200,text/html,http/1.1,50596,222738,gzip,
+success-item,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,85107,85068,,"public, max-age=31536000"
+success-item,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,30373,30344,,"public, max-age=31536000"
+success-item,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Image,200,text/html,http/1.1,10275,10275,gzip,
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,30917,87553,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,2351,5520,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,5443,13577,gzip,public
+success-item,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,66,,
+success-item,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20140%20140'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+success-item,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20284%20284'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+success-item,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20180%20180'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+success-item,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+success-item,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+success-item,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,48288,48256,,"public, max-age=31536000"
+success-item,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35372,35340,,"public, max-age=31536000"
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7060,18674,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,11446,36740,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1888,2993,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1600,3297,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7943,19012,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3686,10759,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1126,1152,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1301,1431,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1683,3445,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1108,1107,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1110,1191,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,8595,24314,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,14386,78543,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,786,284,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3601,8892,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,39338,158005,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg,absolwent.wsiz.edu.pl,Image,200,image/svg+xml,http/1.1,747,310,gzip,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka-3.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,17952,17447,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,10189,9686,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Magdalena-Nowak-Kurzeja-e1713515772712-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,6524,6020,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/Taras-Lewicki2-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11880,11375,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Pawel-e1702991429746-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,17096,16591,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,12298,11794,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/04/1661279767957-wpv_180x180.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,13022,12517,,public
+success-item,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,9711,9208,,public
+discounts,https://absolwent.wsiz.edu.pl/programy-rabatowe/,absolwent.wsiz.edu.pl,Document,200,text/html,http/1.1,52943,254641,gzip,
+discounts,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,85107,85068,,"public, max-age=31536000"
+discounts,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,30373,30344,,"public, max-age=31536000"
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_5.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,1791462,1790933,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,30917,87553,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/acroip.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,37736,37232,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,5443,13577,gzip,public
+discounts,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,66,,
+discounts,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20140%20140'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+discounts,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%202500%201578'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,70,,
+discounts,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20900%20600'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+discounts,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20268%20187'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+discounts,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+discounts,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+discounts,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,48288,48256,,"public, max-age=31536000"
+discounts,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35372,35340,,"public, max-age=31536000"
+discounts,https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wlhyw.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,37989,37956,,"public, max-age=31536000"
+discounts,https://fonts.gstatic.com/s/montserrat/v31/JTUSjIg1_i6t8kCHKm459Wdhyzbi.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,70727,70688,,"public, max-age=31536000"
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,2374,5520,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,11446,36740,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7083,18674,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1888,2993,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7920,19012,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1600,3297,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3686,10759,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1126,1152,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/ClickMagic_Logo-4-1536x667.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,64665,64138,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/BK_-WSIiZ.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,196473,195967,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1087,1191,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1085,1107,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Image,200,text/html,http/1.1,10350,10350,gzip,
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,39338,158005,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1301,1431,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1683,3445,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,8572,24314,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,786,284,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3601,8892,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,14386,78543,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg,absolwent.wsiz.edu.pl,Image,200,image/svg+xml,http/1.1,747,310,gzip,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,10189,9686,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/CSP.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,73103,72599,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/06/PL_center-1536x970.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,82207,81702,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2024/01/logo-SEM-DR-do-klubu-absolwenta.jpg,absolwent.wsiz.edu.pl,Image,200,image/jpeg,http/1.1,11817,11312,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,12298,11794,,public
+discounts,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,9711,9208,,public
+gallery,https://absolwent.wsiz.edu.pl/galeria-zdjec/,absolwent.wsiz.edu.pl,Document,200,text/html,http/1.1,46642,207791,gzip,
+gallery,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq4Zu9uqc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,30377,30344,,"public, max-age=31536000"
+gallery,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa25L7SUc.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,85110,85068,,"public, max-age=31536000"
+gallery,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Tlo_6.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,1572388,1571882,,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,5443,13577,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta_2.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,10212,9686,,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/jquery.min.js?ver=3.7.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,30940,87553,gzip,public
+gallery,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2018%2012'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,66,,
+gallery,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20173%20173'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,68,,
+gallery,"data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20278%2056'%3E%3C/svg%3E",,Image,200,image/svg+xml,data,0,67,,
+gallery,https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,48292,48256,,"public, max-age=31536000"
+gallery,https://fonts.gstatic.com/s/cormorant/v24/H4clBXOCl9bbnla_nHIq75u9.woff2,fonts.gstatic.com,Font,200,font/woff2,h3,35377,35340,,"public, max-age=31536000"
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/imagesloaded.min.js?ver=5.0.0,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,2351,5520,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7060,18674,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,11446,36740,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/suggest.min.js?ver=1.1-20110113,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1888,2993,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/slider.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3686,10759,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1600,3297,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-includes/js/jquery/jquery.ui.touch-punch.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1126,1152,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/underscore.min.js?ver=1.13.8,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,7943,19012,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-migrate.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1087,1191,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/wp-util.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1301,1431,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-mediaelement.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1085,1107,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/wp-playlist.min.js?ver=7.1.2,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,1683,3445,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/backbone.min.js?ver=1.6.1,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,8595,24314,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-content/plugins/wp-rocket/assets/js/lazyload/17.8.3/lazyload.min.js,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,3601,8892,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/,absolwent.wsiz.edu.pl,Image,200,text/html,http/1.1,10350,10350,gzip,
+gallery,https://absolwent.wsiz.edu.pl/wp-content/cache/min/1/wp-content/plugins/wp-views/public/js/views-frontend.js?ver=1790850928,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,14386,78543,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Punktor.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,786,284,,public
+gallery,https://absolwent.wsiz.edu.pl/wp-includes/js/mediaelement/mediaelement-and-player.min.js?ver=4.2.17,absolwent.wsiz.edu.pl,Script,200,text/javascript,http/1.1,39338,158005,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-content/plugins/sitepress-multilingual-cms/res/flags/pl.svg,absolwent.wsiz.edu.pl,Image,200,image/svg+xml,http/1.1,747,310,gzip,public
+gallery,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Klub_Absolwenta.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,12298,11794,,public
+gallery,https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Logo_WSIZ_Niebieskie.png,absolwent.wsiz.edu.pl,Image,200,image/png,http/1.1,9711,9208,,public

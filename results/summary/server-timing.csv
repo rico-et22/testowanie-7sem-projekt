@@ -1,0 +1,10 @@
+page,path,cache_marker,cached_median_ms,cached_p95_ms,bypass_median_ms,bypass_p95_ms,slowdown_factor
+home,/,HIT (WP Rocket),131.9,1657,1516.7,1658.8,x11.5
+news-list,/aktualnosci/,HIT (WP Rocket),104.9,165.6,1291.6,1413.9,x12.3
+news-post,/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/,HIT (WP Rocket),101.6,142.9,1089.2,1227.8,x10.7
+success-list,/sukcesy-absolwentow/,HIT (WP Rocket),100.6,177.7,1681.7,1815.1,x16.7
+success-item,/sukcesy-absolwentow/aleksander-sliwka/,HIT (WP Rocket),107.5,172.5,1247.1,1550.1,x11.6
+discounts,/programy-rabatowe/,HIT (WP Rocket),104.4,172.8,1303,2260.2,x12.5
+gallery,/galeria-zdjec/,HIT (WP Rocket),104.1,179.2,1341.7,1495.6,x12.9
+search,/?s=absolwent,,-,-,1122.8,1221.7,-
+wp-json-posts,/wp-json/wp/v2/posts,,-,-,1148.8,1187.6,-

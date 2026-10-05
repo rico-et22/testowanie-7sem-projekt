@@ -1,0 +1,26 @@
+{
+  "flow": "search",
+  "name": "Wyszukiwarka",
+  "profile": "desktop",
+  "date": "2026-10-04T22:08:00.233Z",
+  "steps": [
+    {
+      "stepName": "Navigation report (absolwent.wsiz.edu.pl/)",
+      "mode": "navigation",
+      "score": 0.74,
+      "lcp": 15982.648000000005,
+      "cls": 0.00005471950380998969,
+      "tbt": 0,
+      "inp": null
+    },
+    {
+      "stepName": "Timespan report (absolwent.wsiz.edu.pl/)",
+      "mode": "timespan",
+      "score": 1,
+      "lcp": null,
+      "cls": 0,
+      "tbt": 0,
+      "inp": 24.095
+    }
+  ]
+}

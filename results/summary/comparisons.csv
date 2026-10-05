@@ -1,0 +1,22 @@
+page,comparison,base,variant,score_diff,lcp_diff_ms,tbt_diff_ms,cls_diff,ttfb_diff_ms,size_diff_kb
+home,Mobile 4G vs Desktop,desktop,mobile-4g,3,12626,0,0,,
+home,Cache WP Rocket vs Nocache (Mobile),mobile-4g (cached),mobile-4g-nocache,-7,16408,,0,1487,
+home,Zimny vs Ciepły cache (Mobile),mobile-4g (cold),mobile-4g-warm,19,-13164,,0,,-2735
+news-list,Mobile 4G vs Desktop,desktop,mobile-4g,-13,10314,0,0,,
+news-list,Cache WP Rocket vs Nocache (Mobile),mobile-4g (cached),mobile-4g-nocache,-8,13946,,0.018,1252,
+news-list,Zimny vs Ciepły cache (Mobile),mobile-4g (cold),mobile-4g-warm,23,-10391,,0,,-1947
+news-post,Mobile 4G vs Desktop,desktop,mobile-4g,-1,1590,0,0.006,,
+news-post,Cache WP Rocket vs Nocache (Mobile),mobile-4g (cached),mobile-4g-nocache,-19,1643,,0.073,1151,
+news-post,Zimny vs Ciepły cache (Mobile),mobile-4g (cold),mobile-4g-warm,1,-2007,,0,,-415
+success-list,Mobile 4G vs Desktop,desktop,mobile-4g,-11,11054,0,0,,
+success-list,Cache WP Rocket vs Nocache (Mobile),mobile-4g (cached),mobile-4g-nocache,-11,5009,,0.018,1685,
+success-list,Zimny vs Ciepły cache (Mobile),mobile-4g (cold),mobile-4g-warm,25,-12051,,0,,-2298
+success-item,Mobile 4G vs Desktop,desktop,mobile-4g,-12,2975,0,0,,
+success-item,Cache WP Rocket vs Nocache (Mobile),mobile-4g (cached),mobile-4g-nocache,-9,466,,0.019,1199,
+success-item,Zimny vs Ciepły cache (Mobile),mobile-4g (cold),mobile-4g-warm,11,-1769,,0,,-307
+discounts,Mobile 4G vs Desktop,desktop,mobile-4g,-10,10913,0,0,,
+discounts,Cache WP Rocket vs Nocache (Mobile),mobile-4g (cached),mobile-4g-nocache,-8,3391,,0.018,1176,
+discounts,Zimny vs Ciepły cache (Mobile),mobile-4g (cold),mobile-4g-warm,24,-11518,,0,,-2154
+gallery,Mobile 4G vs Desktop,desktop,mobile-4g,-15,9635,0,0,,
+gallery,Cache WP Rocket vs Nocache (Mobile),mobile-4g (cached),mobile-4g-nocache,-8,2038,,0.018,1238,
+gallery,Zimny vs Ciepły cache (Mobile),mobile-4g (cold),mobile-4g-warm,25,-11667,,0,,-1930

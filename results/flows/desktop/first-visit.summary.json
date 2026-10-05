@@ -1,0 +1,26 @@
+{
+  "flow": "first-visit",
+  "name": "Pierwsza wizyta i interakcja",
+  "profile": "desktop",
+  "date": "2026-10-04T22:07:14.164Z",
+  "steps": [
+    {
+      "stepName": "Navigation report (absolwent.wsiz.edu.pl/)",
+      "mode": "navigation",
+      "score": 0.72,
+      "lcp": 16043.595000000001,
+      "cls": 0.00005471950380998969,
+      "tbt": 0,
+      "inp": null
+    },
+    {
+      "stepName": "Timespan report (absolwent.wsiz.edu.pl/)",
+      "mode": "timespan",
+      "score": 1,
+      "lcp": null,
+      "cls": 0,
+      "tbt": 0,
+      "inp": null
+    }
+  ]
+}

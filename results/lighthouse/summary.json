@@ -1,0 +1,8021 @@
+{
+  "environment": {
+    "lighthouse": "12.8.2",
+    "chrome": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36",
+    "benchmarkIndex": 3263.5,
+    "platform": "darwin",
+    "node": "v22.18.0",
+    "date": "2026-10-04T21:23:22.226Z"
+  },
+  "runsPerCombo": 3,
+  "rows": [
+    {
+      "profile": "mobile-4g",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\" data-rocket-lazy-bg-f174aba1-1f1f-4943-a93b-4301b879accc=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.74,
+          "min": 0.72,
+          "max": 0.74,
+          "stdev": 0.011547005383792525
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1588.1260000000002,
+          "min": 1585.253,
+          "max": 2196.53586,
+          "stdev": 352.09789046135046
+        },
+        "lcp": {
+          "n": 3,
+          "median": 16415.65400000001,
+          "min": 16279.038999999993,
+          "max": 16973.11806,
+          "stdev": 367.6899912397154
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00005471950380998969,
+          "min": 0.00005471950380998969,
+          "max": 0.00005471950380998969,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 2444.740667620943,
+          "min": 1588.1260000000002,
+          "max": 3002.8616737150696,
+          "stdev": 712.5967504730954
+        },
+        "tti": {
+          "n": 3,
+          "median": 16424.29960000001,
+          "min": 16287.612049999994,
+          "max": 16980.61806,
+          "stdev": 367.06744274903525
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 51.564,
+          "min": 51.278,
+          "max": 52.440999999999995,
+          "stdev": 0.6060107259776822
+        },
+        "requests": {
+          "n": 3,
+          "median": 35,
+          "min": 35,
+          "max": 35,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 3131049,
+          "min": 2988249,
+          "max": 3152606,
+          "stdev": 89321.29990284139
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 156909,
+          "min": 156886,
+          "max": 156911,
+          "stdev": 13.892443989449804
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2571176,
+          "min": 2428398,
+          "max": 2592730,
+          "stdev": 89307.65031059769
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 338961,
+          "min": 338961,
+          "max": 338961,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 2824416,
+          "min": 2824389,
+          "max": 2824433,
+          "stdev": 22.188585654190156
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 34358,
+          "min": 34358,
+          "max": 34358,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 95259,
+          "min": 94495,
+          "max": 95259,
+          "stdev": 441.09560566087407
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 425,
+          "min": 414,
+          "max": 485,
+          "stdev": 38.214307966170644
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2092627,
+          "min": 2092627,
+          "max": 2092627,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\" data-rocket-lazy-bg-94b8bedd-f119-478d-8815-340fa265a50f=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.75,
+          "min": 0.75,
+          "max": 0.75,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1509.518,
+          "min": 1504.8940000000002,
+          "max": 1524.7780000000002,
+          "stdev": 10.405306594874283
+        },
+        "lcp": {
+          "n": 3,
+          "median": 12684.518,
+          "min": 12679.894,
+          "max": 12849.778000000002,
+          "stdev": 96.77536052804737
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1687.367303388264,
+          "min": 1599.3646433530744,
+          "max": 1742.8694901509414,
+          "stdev": 72.36320653848377
+        },
+        "tti": {
+          "n": 3,
+          "median": 12692.018,
+          "min": 12687.394,
+          "max": 12857.278000000002,
+          "stdev": 96.77536052804737
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 53.47200000000001,
+          "min": 41.913000000000004,
+          "max": 103.017,
+          "stdev": 32.460273982207845
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2175131,
+          "min": 2175131,
+          "max": 2175131,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144559,
+          "min": 144559,
+          "max": 144559,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1773087,
+          "min": 1773087,
+          "max": 1773087,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16010,
+          "min": 16010,
+          "max": 16010,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 373,
+          "min": 370,
+          "max": 383,
+          "stdev": 6.8068592855540455
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1623285.15,
+          "min": 1623285.15,
+          "max": 1623285.15,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.99,
+          "min": 0.98,
+          "max": 0.99,
+          "stdev": 0.005773502691896262
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1527.2129999999997,
+          "min": 1512.7939999999999,
+          "max": 1530.272,
+          "stdev": 9.33403740796732
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2127.2129999999997,
+          "min": 1962.7939999999999,
+          "max": 2259.272,
+          "stdev": 148.53304431786665
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00570648096943094,
+          "min": 0.00570648096943094,
+          "max": 0.00570648096943094,
+          "stdev": 1.0622968402425924e-18
+        },
+        "si": {
+          "n": 3,
+          "median": 1527.2129999999997,
+          "min": 1512.7939999999999,
+          "max": 1530.272,
+          "stdev": 9.33403740796732
+        },
+        "tti": {
+          "n": 3,
+          "median": 2127.2129999999997,
+          "min": 1962.794,
+          "max": 2259.272,
+          "stdev": 148.53304431786654
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 53.285000000000004,
+          "min": 47.148999999999994,
+          "max": 57.388000000000005,
+          "stdev": 5.153028656366409
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 441657,
+          "min": 426383,
+          "max": 461442,
+          "stdev": 17577.802204295433
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144582,
+          "min": 144559,
+          "max": 144582,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 36518,
+          "min": 21221,
+          "max": 56280,
+          "stdev": 17576.823442628458
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19820,
+          "min": 19820,
+          "max": 19820,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 408,
+          "min": 398,
+          "max": 412,
+          "stdev": 7.211102550927978
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\" data-rocket-lazy-bg-e0098610-d633-4e91-9b7e-92a3f29439a3=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.75,
+          "min": 0.72,
+          "max": 0.75,
+          "stdev": 0.01732050807568879
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1513.002,
+          "min": 1505.496,
+          "max": 2406.1780000000003,
+          "stdev": 517.8557991268743
+        },
+        "lcp": {
+          "n": 3,
+          "median": 13594.412,
+          "min": 13580.496000000001,
+          "max": 13888.002,
+          "stdev": 173.66091634369917
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1734.9685345447133,
+          "min": 1660.6468035525063,
+          "max": 2406.1780000000003,
+          "stdev": 410.6626009858706
+        },
+        "tti": {
+          "n": 3,
+          "median": 13601.912,
+          "min": 13587.996000000003,
+          "max": 13895.502,
+          "stdev": 173.6609163436986
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 47.586000000000006,
+          "min": 40.376000000000005,
+          "max": 49.30199999999999,
+          "stdev": 4.736423263743781
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2377532,
+          "min": 2376650,
+          "max": 2411810,
+          "stdev": 20049.87451332302
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144536,
+          "min": 144536,
+          "max": 144559,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1977122,
+          "min": 1976240,
+          "max": 2011377,
+          "stdev": 20036.59867176396
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16407,
+          "min": 16407,
+          "max": 16407,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 366,
+          "min": 169,
+          "max": 372,
+          "stdev": 115.50901840693363
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1841572.05,
+          "min": 1841572.05,
+          "max": 1841572.05,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<img fetchpriority=\"high\" decoding=\"async\" width=\"284\" height=\"284\" src=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" class=\"attachment-full size-full wp-post-image\" alt=\"\" srcset=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" sizes=\"(max-width: 284px) 100vw, 284px\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.88,
+          "min": 0.87,
+          "max": 0.95,
+          "stdev": 0.04358898943540671
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1519.2820000000002,
+          "min": 1511.1440000000002,
+          "max": 2234,
+          "stdev": 415.0118157562905
+        },
+        "lcp": {
+          "n": 3,
+          "median": 3761.4169999999995,
+          "min": 2848.7085,
+          "max": 3849.508,
+          "stdev": 554.1354331228509
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.0003257906803461174,
+          "min": 0.0003257906803461174,
+          "max": 0.0003257906803461174,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1519.2820000000002,
+          "min": 1511.1440000000002,
+          "max": 2234,
+          "stdev": 415.0118157562905
+        },
+        "tti": {
+          "n": 3,
+          "median": 3761.4170000000004,
+          "min": 2857.3341500000006,
+          "max": 3857.9903000000004,
+          "stdev": 551.9669272202569
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 48.397,
+          "min": 47.943999999999996,
+          "max": 54.075,
+          "stdev": 3.416480986824507
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 436542,
+          "min": 436542,
+          "max": 451064,
+          "stdev": 8384.280609171745
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144559,
+          "min": 144559,
+          "max": 144582,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 39972,
+          "min": 39949,
+          "max": 54494,
+          "stdev": 8390.928017805896
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19551,
+          "min": 19551,
+          "max": 19551,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 381,
+          "min": 0,
+          "max": 384,
+          "stdev": 220.8415721733569
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 10134.5,
+          "min": 10134.5,
+          "max": 10134.5,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\" data-rocket-lazy-bg-d60b7d7a-7778-4047-8291-40dc33c258ef=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.75,
+          "min": 0.73,
+          "max": 0.75,
+          "stdev": 0.011547005383792525
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1513.158,
+          "min": 1507.5320000000002,
+          "max": 2233.225,
+          "stdev": 417.36444238698624
+        },
+        "lcp": {
+          "n": 3,
+          "median": 13661.298,
+          "min": 13658.45,
+          "max": 13663.158,
+          "stdev": 2.3712151596450535
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1825.6375189649157,
+          "min": 1821.2271987831725,
+          "max": 2233.225,
+          "stdev": 236.6041679782681
+        },
+        "tti": {
+          "n": 3,
+          "median": 13676.298,
+          "min": 13673.45,
+          "max": 13678.158,
+          "stdev": 2.3712151596450535
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 58.248,
+          "min": 51.74400000000001,
+          "max": 59.45100000000002,
+          "stdev": 4.146224668297658
+        },
+        "requests": {
+          "n": 3,
+          "median": 32,
+          "min": 32,
+          "max": 32,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2346484,
+          "min": 2346484,
+          "max": 2346484,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144536,
+          "min": 144536,
+          "max": 144536,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1843733,
+          "min": 1843733,
+          "max": 1843733,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 303221,
+          "min": 303221,
+          "max": 303221,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 303221,
+          "min": 303221,
+          "max": 303221,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 18913,
+          "min": 18913,
+          "max": 18913,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 372,
+          "min": 0,
+          "max": 385,
+          "stdev": 218.6237254584537
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1687778.7,
+          "min": 1687778.7,
+          "max": 1687778.7,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\" data-rocket-lazy-bg-1d0ceaf4-4117-4213-b020-05420cacc204=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.75,
+          "min": 0.73,
+          "max": 0.75,
+          "stdev": 0.011547005383792525
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1508.3580000000002,
+          "min": 1507.734,
+          "max": 2222.167,
+          "stdev": 412.2980696344979
+        },
+        "lcp": {
+          "n": 3,
+          "median": 11782.984,
+          "min": 11782.734,
+          "max": 11858.358,
+          "stdev": 43.589547202664576
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1681.138489025109,
+          "min": 1627.0880436448142,
+          "max": 2222.167,
+          "stdev": 329.0775654842621
+        },
+        "tti": {
+          "n": 3,
+          "median": 11790.484,
+          "min": 11790.234,
+          "max": 11858.358,
+          "stdev": 39.2594399518552
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 56.133,
+          "min": 48.37500000000001,
+          "max": 63.388999999999996,
+          "stdev": 7.508398586471902
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 1987063,
+          "min": 1987063,
+          "max": 2001585,
+          "stdev": 8384.280609171747
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144559,
+          "min": 144559,
+          "max": 144559,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1594408,
+          "min": 1594408,
+          "max": 1608930,
+          "stdev": 8384.280609171747
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19275,
+          "min": 19275,
+          "max": 19275,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 387,
+          "min": 0,
+          "max": 389,
+          "stdev": 224.01413645869167
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-3g",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-3.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\" data-rocket-lazy-bg-a13939db-0abc-4618-9679-7941ca2c3632=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.62,
+          "min": 0.61,
+          "max": 0.69,
+          "stdev": 0.04358898943540671
+        },
+        "fcp": {
+          "n": 3,
+          "median": 4119.022,
+          "min": 3080.7870000000003,
+          "max": 4132.412,
+          "stdev": 603.3277644241145
+        },
+        "lcp": {
+          "n": 3,
+          "median": 39395.56150000003,
+          "min": 38046.383499999945,
+          "max": 39587.76650000004,
+          "stdev": 839.9489657511476
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00005471950380998969,
+          "min": 0.00005471950380998969,
+          "max": 0.00005471950380998969,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 5989.785418507756,
+          "min": 3080.7870000000003,
+          "max": 6253.896403032679,
+          "stdev": 1760.7124360440837
+        },
+        "tti": {
+          "n": 3,
+          "median": 39395.56150000003,
+          "min": 38046.38349999995,
+          "max": 39587.76650000004,
+          "stdev": 839.9489657511434
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1451.4340000000002,
+          "min": 47.427,
+          "max": 1466.249,
+          "stdev": 814.9142089772396
+        },
+        "requests": {
+          "n": 3,
+          "median": 35,
+          "min": 35,
+          "max": 35,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2989026,
+          "min": 2988535,
+          "max": 3131033,
+          "stdev": 82129.886089048
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 156924,
+          "min": 156908,
+          "max": 156925,
+          "stdev": 9.539392014169456
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2428924,
+          "min": 2428412,
+          "max": 2571148,
+          "stdev": 82261.26469568367
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 338961,
+          "min": 338961,
+          "max": 338961,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 2824446,
+          "min": 2824421,
+          "max": 2824965,
+          "stdev": 307.11615609298923
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 34358,
+          "min": 34358,
+          "max": 34358,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 94495,
+          "min": 94495,
+          "max": 95259,
+          "stdev": 441.09560566087407
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 1382,
+          "min": 874,
+          "max": 1416,
+          "stdev": 303.5852433831394
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2092627,
+          "min": 2092627,
+          "max": 2092627,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-3g",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\" data-rocket-lazy-bg-94b8bedd-f119-478d-8815-340fa265a50f=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.69,
+          "min": 0.69,
+          "max": 0.69,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3011.396,
+          "min": 3007.4040000000005,
+          "max": 3024.6139999999996,
+          "stdev": 9.007734528355357
+        },
+        "lcp": {
+          "n": 3,
+          "median": 30607.404,
+          "min": 29724.614,
+          "max": 31211.396,
+          "stdev": 747.7349391872314
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 3011.396,
+          "min": 3007.4040000000005,
+          "max": 3024.6139999999996,
+          "stdev": 9.007734528355357
+        },
+        "tti": {
+          "n": 3,
+          "median": 30637.404000000002,
+          "min": 29754.614,
+          "max": 31241.396,
+          "stdev": 747.7349391872316
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 49.641000000000005,
+          "min": 46.576,
+          "max": 134.182,
+          "stdev": 49.718182693390276
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2175131,
+          "min": 2175131,
+          "max": 2189653,
+          "stdev": 8384.280609171745
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144582,
+          "min": 144559,
+          "max": 144582,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1773087,
+          "min": 1773064,
+          "max": 1787586,
+          "stdev": 8377.648974105643
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16010,
+          "min": 16010,
+          "max": 16010,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 825,
+          "min": 811,
+          "max": 830,
+          "stdev": 9.848857801796104
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1623285.15,
+          "min": 1623285.15,
+          "max": 1623285.15,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "mobile-3g",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.79,
+          "min": 0.79,
+          "max": 0.8,
+          "stdev": 0.005773502691896262
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3007.196,
+          "min": 3006.419,
+          "max": 3008.174,
+          "stdev": 0.879416283679178
+        },
+        "lcp": {
+          "n": 3,
+          "median": 4356.419,
+          "min": 4207.196,
+          "max": 4358.174,
+          "stdev": 86.66500662320405
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00570648096943094,
+          "min": 0.00570648096943094,
+          "max": 0.00570648096943094,
+          "stdev": 1.0622968402425924e-18
+        },
+        "si": {
+          "n": 3,
+          "median": 3007.196,
+          "min": 3006.419,
+          "max": 3008.174,
+          "stdev": 0.879416283679178
+        },
+        "tti": {
+          "n": 3,
+          "median": 4371.419,
+          "min": 4207.196,
+          "max": 4373.174000000001,
+          "stdev": 95.3248570573282
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 50.812,
+          "min": 49.53299999999999,
+          "max": 53.56699999999999,
+          "stdev": 2.0615132791228894
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 427234,
+          "min": 426377,
+          "max": 427234,
+          "stdev": 494.78918069550934
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144582,
+          "min": 144582,
+          "max": 144582,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 22072,
+          "min": 21215,
+          "max": 22072,
+          "stdev": 494.7891806955093
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19820,
+          "min": 19820,
+          "max": 19820,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 841,
+          "min": 827,
+          "max": 851,
+          "stdev": 12.055427546683417
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-3g",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\" data-rocket-lazy-bg-e0098610-d633-4e91-9b7e-92a3f29439a3=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.69,
+          "min": 0.69,
+          "max": 0.69,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3011.3639999999996,
+          "min": 3010.7479999999996,
+          "max": 3017.1679999999997,
+          "stdev": 3.542180872475833
+        },
+        "lcp": {
+          "n": 3,
+          "median": 33310.748,
+          "min": 33167.168,
+          "max": 34061.364,
+          "stdev": 480.212814328538
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 3017.1679999999997,
+          "min": 3011.3639999999996,
+          "max": 3170.8774671514657,
+          "stdev": 90.46623026546928
+        },
+        "tti": {
+          "n": 3,
+          "median": 33310.748,
+          "min": 33182.168,
+          "max": 34076.364,
+          "stdev": 483.4403034970656
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 48.486000000000004,
+          "min": 47.61800000000001,
+          "max": 51.364000000000004,
+          "stdev": 1.9608171765873514
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2377532,
+          "min": 2377532,
+          "max": 2411810,
+          "stdev": 19790.41252728199
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144536,
+          "min": 144536,
+          "max": 144536,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1977122,
+          "min": 1977122,
+          "max": 2011400,
+          "stdev": 19790.41252728199
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16407,
+          "min": 16407,
+          "max": 16407,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 826,
+          "min": 810,
+          "max": 827,
+          "stdev": 9.539392014169456
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1841572.05,
+          "min": 1841572.05,
+          "max": 1841572.05,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-3g",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<img fetchpriority=\"high\" decoding=\"async\" width=\"284\" height=\"284\" src=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" class=\"attachment-full size-full wp-post-image\" alt=\"\" srcset=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" sizes=\"(max-width: 284px) 100vw, 284px\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.69,
+          "min": 0.62,
+          "max": 0.69,
+          "stdev": 0.040414518843273774
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3010.2080000000005,
+          "min": 3009.1980000000003,
+          "max": 4986.0019999999995,
+          "stdev": 1141.0168714025801
+        },
+        "lcp": {
+          "n": 3,
+          "median": 9972.491499999998,
+          "min": 9455.188000000002,
+          "max": 10018.439000000002,
+          "stdev": 312.7740859016022
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.0003257906803461174,
+          "min": 0.0003257906803461174,
+          "max": 0.0003257906803461174,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 3010.2080000000005,
+          "min": 3009.1980000000003,
+          "max": 4986.0019999999995,
+          "stdev": 1141.0168714025801
+        },
+        "tti": {
+          "n": 3,
+          "median": 9988.576949999999,
+          "min": 9455.188000000002,
+          "max": 10018.439000000002,
+          "stdev": 316.9245975026505
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 48.870999999999995,
+          "min": 45.07,
+          "max": 49.976,
+          "stdev": 2.5735015704936584
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 436542,
+          "min": 436542,
+          "max": 451064,
+          "stdev": 8384.280609171745
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144559,
+          "min": 144559,
+          "max": 144559,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 39972,
+          "min": 39972,
+          "max": 54494,
+          "stdev": 8384.280609171747
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19551,
+          "min": 19551,
+          "max": 19551,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 816,
+          "min": 322,
+          "max": 832,
+          "stdev": 289.9402237243624
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 10134.5,
+          "min": 10134.5,
+          "max": 10134.5,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-3g",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\" data-rocket-lazy-bg-d60b7d7a-7778-4047-8291-40dc33c258ef=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.69,
+          "min": 0.69,
+          "max": 0.69,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3010.001,
+          "min": 3006.486,
+          "max": 3010.883,
+          "stdev": 2.3261827815830607
+        },
+        "lcp": {
+          "n": 3,
+          "median": 34210.001000000004,
+          "min": 32406.485999999997,
+          "max": 34510.883,
+          "stdev": 1138.1039105135965
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 3046.9168208345163,
+          "min": 3010.883,
+          "max": 3093.9046686155984,
+          "stdev": 41.631101240039385
+        },
+        "tti": {
+          "n": 3,
+          "median": 34240.001000000004,
+          "min": 32436.485999999997,
+          "max": 34540.883,
+          "stdev": 1138.1039105135965
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 45.226,
+          "min": 42.859,
+          "max": 121.937,
+          "stdev": 44.98798042070052
+        },
+        "requests": {
+          "n": 3,
+          "median": 32,
+          "min": 32,
+          "max": 32,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2346484,
+          "min": 2345602,
+          "max": 2361006,
+          "stdev": 8650.140885172526
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144559,
+          "min": 144513,
+          "max": 144559,
+          "stdev": 26.558112382722783
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1843710,
+          "min": 1842874,
+          "max": 1858232,
+          "stdev": 8635.735290060713
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 303221,
+          "min": 303221,
+          "max": 303221,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 303221,
+          "min": 303221,
+          "max": 303221,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 18913,
+          "min": 18913,
+          "max": 18913,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 821,
+          "min": 814,
+          "max": 828,
+          "stdev": 7
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1687778.7,
+          "min": 1687778.7,
+          "max": 1687778.7,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-3g",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\" data-rocket-lazy-bg-1d0ceaf4-4117-4213-b020-05420cacc204=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.69,
+          "min": 0.69,
+          "max": 0.69,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3011.0020000000004,
+          "min": 3009.312,
+          "max": 3011.376,
+          "stdev": 1.099702383981141
+        },
+        "lcp": {
+          "n": 3,
+          "median": 28809.311999999998,
+          "min": 28361.002,
+          "max": 28961.376000000004,
+          "stdev": 312.1309169969133
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 3011.0020000000004,
+          "min": 3009.312,
+          "max": 3261.9436549458796,
+          "stdev": 145.37154889435942
+        },
+        "tti": {
+          "n": 3,
+          "median": 28809.311999999998,
+          "min": 28376.002,
+          "max": 28976.376000000004,
+          "stdev": 309.8701007605187
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 50.041999999999994,
+          "min": 48.84100000000001,
+          "max": 52.165,
+          "stdev": 1.683176857413778
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 1987063,
+          "min": 1986181,
+          "max": 1987063,
+          "stdev": 509.22293742524994
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144536,
+          "min": 144536,
+          "max": 144559,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1594408,
+          "min": 1593549,
+          "max": 1594431,
+          "stdev": 502.7149623129725
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19275,
+          "min": 19275,
+          "max": 19275,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 839,
+          "min": 838,
+          "max": 840,
+          "stdev": 1
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-3.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\" data-rocket-lazy-bg-06a35bee-22aa-43eb-a723-2a77e4107bbe=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.71,
+          "min": 0.7,
+          "max": 0.72,
+          "stdev": 0.010000000000000009
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1661.9970000000003,
+          "min": 1531.918,
+          "max": 1704.495,
+          "stdev": 89.91611569865185
+        },
+        "lcp": {
+          "n": 3,
+          "median": 3790.2834999999995,
+          "min": 3664.3104999999987,
+          "max": 3983.0975000000008,
+          "stdev": 160.55714802628273
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.000008913405130899222,
+          "min": 0.000008913405130899222,
+          "max": 0.000008913405130899222,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 2042.1164156392588,
+          "min": 1853.2736867743174,
+          "max": 2072.9690896683223,
+          "stdev": 118.93943402187278
+        },
+        "tti": {
+          "n": 3,
+          "median": 3790.2834999999995,
+          "min": 3667.334199999999,
+          "max": 3986.150150000001,
+          "stdev": 160.79173119655798
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1564.251,
+          "min": 1458.0469999999998,
+          "max": 1759.185,
+          "stdev": 152.7321451736122
+        },
+        "requests": {
+          "n": 3,
+          "median": 35,
+          "min": 35,
+          "max": 35,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2993033,
+          "min": 2993020,
+          "max": 3196169,
+          "stdev": 117284.37723897131
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 156929,
+          "min": 156928,
+          "max": 156930,
+          "stdev": 1
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2428384,
+          "min": 2428375,
+          "max": 2631518,
+          "stdev": 117282.06774410712
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 343553,
+          "min": 343553,
+          "max": 343553,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 2829015,
+          "min": 2829005,
+          "max": 2829052,
+          "stdev": 24.758836806279895
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 34358,
+          "min": 34358,
+          "max": 34358,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 96171,
+          "min": 96171,
+          "max": 96734,
+          "stdev": 325.0482015537593
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 729,
+          "min": 668,
+          "max": 760,
+          "stdev": 46.8081189538738
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2092627,
+          "min": 2092627,
+          "max": 2092627,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\" data-rocket-lazy-bg-e5352c84-0604-4ca3-a1fd-034af988f7df=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.88,
+          "min": 0.87,
+          "max": 0.88,
+          "stdev": 0.005773502691896263
+        },
+        "fcp": {
+          "n": 3,
+          "median": 408.33899999999994,
+          "min": 407.61799999999994,
+          "max": 411.09899999999993,
+          "stdev": 1.8373351173189172
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2371.099,
+          "min": 2368.339,
+          "max": 2427.618,
+          "stdev": 33.45647620914865
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 510.64193333059154,
+          "min": 510.2796012371957,
+          "max": 522.9368002425313,
+          "stdev": 7.205318910232008
+        },
+        "tti": {
+          "n": 3,
+          "median": 2375.099,
+          "min": 2372.339,
+          "max": 2429.6180000000004,
+          "stdev": 32.302793486013144
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 45.83800000000001,
+          "min": 43.716,
+          "max": 50.938,
+          "stdev": 3.7119215149748697
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2293988,
+          "min": 2293988,
+          "max": 2328259,
+          "stdev": 19786.371075397663
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144559,
+          "min": 144559,
+          "max": 144559,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1892261,
+          "min": 1892261,
+          "max": 1926532,
+          "stdev": 19786.371075397663
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16180,
+          "min": 16180,
+          "max": 16180,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 105,
+          "min": 105,
+          "max": 107,
+          "stdev": 1.1547005383792517
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1728304.15,
+          "min": 1728304.15,
+          "max": 1728304.15,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 413.6569999999999,
+          "min": 409.999,
+          "max": 414.79999999999995,
+          "stdev": 2.5078880224868723
+        },
+        "lcp": {
+          "n": 3,
+          "median": 537.1499999999999,
+          "min": 516.89975,
+          "max": 539.998,
+          "stdev": 12.594396122383124
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.0000409333683565362,
+          "min": 0.0000409333683565362,
+          "max": 0.0000409333683565362,
+          "stdev": 8.299194064395253e-21
+        },
+        "si": {
+          "n": 3,
+          "median": 413.6569999999999,
+          "min": 409.999,
+          "max": 414.79999999999995,
+          "stdev": 2.5078880224868723
+        },
+        "tti": {
+          "n": 3,
+          "median": 537.395,
+          "min": 518.6583250000001,
+          "max": 539.998,
+          "stdev": 11.64202393745208
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 46.643,
+          "min": 40.178999999999995,
+          "max": 121.197,
+          "stdev": 45.025915752301295
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 426932,
+          "min": 426932,
+          "max": 439773,
+          "stdev": 7413.754806663984
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144582,
+          "min": 144559,
+          "max": 144582,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 22073,
+          "min": 22073,
+          "max": 34937,
+          "stdev": 7427.033862855345
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 20086,
+          "min": 20086,
+          "max": 20086,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 113,
+          "min": 113,
+          "max": 117,
+          "stdev": 2.3094010767585034
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-3.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\" data-rocket-lazy-bg-f5317b7a-412c-4f10-9b71-f7fe79c42a31=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.86,
+          "min": 0.85,
+          "max": 0.87,
+          "stdev": 0.010000000000000009
+        },
+        "fcp": {
+          "n": 3,
+          "median": 412.27199999999993,
+          "min": 409.53,
+          "max": 420.226,
+          "stdev": 5.555614217468089
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2540.2259999999997,
+          "min": 2529.5299999999997,
+          "max": 2692.272,
+          "stdev": 91.02870343651698
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 567.6717849505967,
+          "min": 525.2371172724664,
+          "max": 572.057307991588,
+          "stdev": 25.858796350795014
+        },
+        "tti": {
+          "n": 3,
+          "median": 2544.2259999999997,
+          "min": 2533.5299999999997,
+          "max": 2692.272,
+          "stdev": 88.7233951634706
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 49.991,
+          "min": 47.078,
+          "max": 54.19799999999999,
+          "stdev": 3.5795441516111093
+        },
+        "requests": {
+          "n": 3,
+          "median": 32,
+          "min": 32,
+          "max": 32,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2466529,
+          "min": 2466529,
+          "max": 2466529,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144536,
+          "min": 144490,
+          "max": 144536,
+          "stdev": 26.558112382722783
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2066490,
+          "min": 2066490,
+          "max": 2066536,
+          "stdev": 26.558112382722783
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16923,
+          "min": 16923,
+          "max": 16923,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 106,
+          "min": 104,
+          "max": 111,
+          "stdev": 3.605551275463989
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1902140.35,
+          "min": 1902140.35,
+          "max": 1902140.35,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p style=\"font-weight: 200;\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 0.99,
+          "max": 1,
+          "stdev": 0.005773502691896262
+        },
+        "fcp": {
+          "n": 3,
+          "median": 412.00600000000003,
+          "min": 409.602,
+          "max": 688.3610000000001,
+          "stdev": 160.2521166381275
+        },
+        "lcp": {
+          "n": 3,
+          "median": 786.3165,
+          "min": 778.9895000000001,
+          "max": 836.1310000000001,
+          "stdev": 31.092122157388996
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00005848601260835304,
+          "min": 0.00005848601260835304,
+          "max": 0.00005848601260835304,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 412.00600000000003,
+          "min": 409.602,
+          "max": 688.3610000000001,
+          "stdev": 160.2521166381275
+        },
+        "tti": {
+          "n": 3,
+          "median": 789.3135500000001,
+          "min": 781.9355500000001,
+          "max": 839.0864000000001,
+          "stdev": 31.085878725569813
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 49.947,
+          "min": 42.126,
+          "max": 50.178,
+          "stdev": 4.5835958591481445
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 436267,
+          "min": 436267,
+          "max": 436267,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144582,
+          "min": 144582,
+          "max": 144582,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 39949,
+          "min": 39949,
+          "max": 39949,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19824,
+          "min": 19824,
+          "max": 19824,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 105,
+          "min": 0,
+          "max": 107,
+          "stdev": 61.2072980398035
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 10134.5,
+          "min": 10134.5,
+          "max": 10134.5,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\" data-rocket-lazy-bg-492bc042-3878-42f9-896a-5bb64108e55c=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.85,
+          "min": 0.85,
+          "max": 0.85,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 407.649,
+          "min": 407.197,
+          "max": 409.64599999999996,
+          "stdev": 1.3031956875312067
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2747.649,
+          "min": 2747.197,
+          "max": 2749.6459999999997,
+          "stdev": 1.3031956875310577
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 530.5857894836396,
+          "min": 514.2733670938482,
+          "max": 568.1473639106046,
+          "stdev": 27.62660110191889
+        },
+        "tti": {
+          "n": 3,
+          "median": 2749.6490000000003,
+          "min": 2749.197,
+          "max": 2751.646,
+          "stdev": 1.3031956875312265
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 47.720000000000006,
+          "min": 47.171,
+          "max": 54.82400000000001,
+          "stdev": 4.268813769655459
+        },
+        "requests": {
+          "n": 3,
+          "median": 34,
+          "min": 34,
+          "max": 34,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2619740,
+          "min": 2619740,
+          "max": 2619740,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144513,
+          "min": 144513,
+          "max": 144513,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2112431,
+          "min": 2112431,
+          "max": 2112431,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 307853,
+          "min": 307853,
+          "max": 307853,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 307853,
+          "min": 307853,
+          "max": 307853,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19335,
+          "min": 19335,
+          "max": 19335,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 105,
+          "min": 102,
+          "max": 107,
+          "stdev": 2.516611478423583
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2277454.4,
+          "min": 2277454.4,
+          "max": 2277454.4,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\" data-rocket-lazy-bg-9adb69e2-e82c-40ea-94ba-126cd80f8940=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.9,
+          "min": 0.89,
+          "max": 0.9,
+          "stdev": 0.005773502691896263
+        },
+        "fcp": {
+          "n": 3,
+          "median": 411.30500000000006,
+          "min": 408.086,
+          "max": 684.3575,
+          "stdev": 158.58434739358734
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2148.0860000000002,
+          "min": 2147.145,
+          "max": 2151.3050000000003,
+          "stdev": 2.1814766405657195
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00006758383679187461,
+          "min": 0.00006758383679187461,
+          "max": 0.00006758383679187461,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 487.96388857132695,
+          "min": 480.07298635831677,
+          "max": 684.3575,
+          "stdev": 115.73308332937974
+        },
+        "tti": {
+          "n": 3,
+          "median": 2150.0860000000002,
+          "min": 2149.145,
+          "max": 2153.3050000000003,
+          "stdev": 2.1814766405657195
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 47.032000000000004,
+          "min": 45.099999999999994,
+          "max": 47.18999999999998,
+          "stdev": 1.1637359379744747
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 1999122,
+          "min": 1999122,
+          "max": 2013610,
+          "stdev": 8364.650700019298
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144536,
+          "min": 144536,
+          "max": 144559,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1606804,
+          "min": 1606781,
+          "max": 1621292,
+          "stdev": 8371.298127132573
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19457,
+          "min": 19457,
+          "max": 19457,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 107,
+          "min": 0,
+          "max": 109,
+          "stdev": 62.36184731067546
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nothrottle",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\" data-rocket-lazy-bg-788e4bb3-6ac6-48ea-a0b1-6ffd25066695=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 0.82,
+          "max": 1,
+          "stdev": 0.10392304845413267
+        },
+        "fcp": {
+          "n": 3,
+          "median": 337.144,
+          "min": 309.231,
+          "max": 1706.58,
+          "stdev": 798.8239607349877
+        },
+        "lcp": {
+          "n": 3,
+          "median": 702.945,
+          "min": 677.087,
+          "max": 2013.931,
+          "stdev": 764.4720191844826
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.000008913405130899222,
+          "min": 0.000008913405130899222,
+          "max": 0.000008922160931617196,
+          "stdev": 5.055163901493204e-9
+        },
+        "si": {
+          "n": 3,
+          "median": 482,
+          "min": 453,
+          "max": 1829,
+          "stdev": 786.1961163306096
+        },
+        "tti": {
+          "n": 3,
+          "median": 513.312,
+          "min": 468.06,
+          "max": 1892.427,
+          "stdev": 809.6117667765211
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 45.980999999999995,
+          "min": 43.15700000000001,
+          "max": 1386.804,
+          "stdev": 774.9410249511465
+        },
+        "requests": {
+          "n": 3,
+          "median": 35,
+          "min": 35,
+          "max": 35,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 3196135,
+          "min": 2992790,
+          "max": 3197526,
+          "stdev": 117804.89067521773
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 156926,
+          "min": 156923,
+          "max": 156929,
+          "stdev": 3
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2631489,
+          "min": 2428384,
+          "max": 2633119,
+          "stdev": 117736.08774854605
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 343553,
+          "min": 343553,
+          "max": 343553,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 2829023,
+          "min": 2829012,
+          "max": 2830620,
+          "stdev": 925.2201539813826
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 34358,
+          "min": 34358,
+          "max": 34358,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 96915,
+          "min": 96734,
+          "max": 96915,
+          "stdev": 104.50039872332226
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 40,
+          "min": 0,
+          "max": 648,
+          "stdev": 363.12715862812206
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2092627,
+          "min": 2092627,
+          "max": 2092627,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nothrottle",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\" data-rocket-lazy-bg-e5352c84-0604-4ca3-a1fd-034af988f7df=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 0.99,
+          "max": 1,
+          "stdev": 0.005773502691896262
+        },
+        "fcp": {
+          "n": 3,
+          "median": 325.693,
+          "min": 293.576,
+          "max": 350.233,
+          "stdev": 28.412816761689307
+        },
+        "lcp": {
+          "n": 3,
+          "median": 803.317,
+          "min": 737.685,
+          "max": 825.286,
+          "stdev": 45.57801294849671
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 605,
+          "min": 553,
+          "max": 628,
+          "stdev": 38.42308333974947
+        },
+        "tti": {
+          "n": 3,
+          "median": 390.903,
+          "min": 331.122,
+          "max": 416.813,
+          "stdev": 43.947020266831885
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 49.995000000000005,
+          "min": 48.331,
+          "max": 50.298,
+          "stdev": 1.059071448644204
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2308475,
+          "min": 2293987,
+          "max": 2308475,
+          "stdev": 8364.650700019298
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144559,
+          "min": 144559,
+          "max": 144559,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1906748,
+          "min": 1892260,
+          "max": 1906748,
+          "stdev": 8364.650700019298
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16180,
+          "min": 16180,
+          "max": 16180,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 2,
+          "stdev": 1.1547005383792517
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1728304.15,
+          "min": 1728304.15,
+          "max": 1728304.15,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "desktop-nothrottle",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 320.279,
+          "min": 248.874,
+          "max": 334.077,
+          "stdev": 45.732209725021306
+        },
+        "lcp": {
+          "n": 3,
+          "median": 320.279,
+          "min": 248.874,
+          "max": 334.077,
+          "stdev": 45.732209725021306
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00003863497066806759,
+          "min": 0.00003863497066806759,
+          "max": 0.0000409333683565362,
+          "stdev": 0.0000013269805241421675
+        },
+        "si": {
+          "n": 3,
+          "median": 323,
+          "min": 251,
+          "max": 337,
+          "stdev": 46.14469994845923
+        },
+        "tti": {
+          "n": 3,
+          "median": 359.476,
+          "min": 287.481,
+          "max": 370.18,
+          "stdev": 44.975882874417636
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 46.974999999999994,
+          "min": 46.559,
+          "max": 47.168,
+          "stdev": 0.3112303541323268
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 426931,
+          "min": 426931,
+          "max": 426931,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144582,
+          "min": 144582,
+          "max": 144582,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 22072,
+          "min": 22072,
+          "max": 22072,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 20086,
+          "min": 20086,
+          "max": 20086,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 25,
+          "min": 14,
+          "max": 112,
+          "stdev": 53.687366608293736
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nothrottle",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\" data-rocket-lazy-bg-f5317b7a-412c-4f10-9b71-f7fe79c42a31=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.99,
+          "min": 0.99,
+          "max": 0.99,
+          "stdev": 1.3597399555105182e-16
+        },
+        "fcp": {
+          "n": 3,
+          "median": 353.45,
+          "min": 345.855,
+          "max": 360.238,
+          "stdev": 7.195272267259931
+        },
+        "lcp": {
+          "n": 3,
+          "median": 839.984,
+          "min": 839.334,
+          "max": 878.285,
+          "stdev": 22.303099567847802
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 643,
+          "min": 638,
+          "max": 663,
+          "stdev": 13.228756555322953
+        },
+        "tti": {
+          "n": 3,
+          "median": 393.41,
+          "min": 377.645,
+          "max": 408.553,
+          "stdev": 15.455043071222208
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 50.788000000000004,
+          "min": 49.797999999999995,
+          "max": 141.893,
+          "stdev": 52.88760117771777
+        },
+        "requests": {
+          "n": 3,
+          "median": 32,
+          "min": 32,
+          "max": 32,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2466529,
+          "min": 2465672,
+          "max": 2466529,
+          "stdev": 494.78918069550934
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144513,
+          "min": 144513,
+          "max": 144536,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2066513,
+          "min": 2065633,
+          "max": 2066513,
+          "stdev": 508.0682368868707
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 16923,
+          "min": 16923,
+          "max": 16923,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1902140.35,
+          "min": 1902140.35,
+          "max": 1902140.35,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "desktop-nothrottle",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p style=\"font-weight: 200;\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 351.276,
+          "min": 343.371,
+          "max": 383.45,
+          "stdev": 21.2288386477766
+        },
+        "lcp": {
+          "n": 3,
+          "median": 351.276,
+          "min": 343.371,
+          "max": 383.45,
+          "stdev": 21.2288386477766
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00005848601260835304,
+          "min": 0.00005848601260835304,
+          "max": 0.00005848601260835304,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 359,
+          "min": 353,
+          "max": 392,
+          "stdev": 21
+        },
+        "tti": {
+          "n": 3,
+          "median": 405.963,
+          "min": 393.77,
+          "max": 449.328,
+          "stdev": 29.20012510817946
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 58.632000000000005,
+          "min": 49.589999999999996,
+          "max": 96.404,
+          "stdev": 24.832882582038945
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 436267,
+          "min": 436267,
+          "max": 450830,
+          "stdev": 8407.95197020852
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144582,
+          "min": 144582,
+          "max": 144582,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 39949,
+          "min": 39949,
+          "max": 54512,
+          "stdev": 8407.95197020852
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19824,
+          "min": 19824,
+          "max": 19824,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 4,
+          "min": 0,
+          "max": 13,
+          "stdev": 6.6583281184793925
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 10134.5,
+          "min": 10134.5,
+          "max": 10134.5,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nothrottle",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\" data-rocket-lazy-bg-492bc042-3878-42f9-896a-5bb64108e55c=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 306.913,
+          "min": 305.851,
+          "max": 329.867,
+          "stdev": 13.569464592729279
+        },
+        "lcp": {
+          "n": 3,
+          "median": 765.172,
+          "min": 756.483,
+          "max": 812.83,
+          "stdev": 30.33635908169165
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 579,
+          "min": 575,
+          "max": 617,
+          "stdev": 23.180451534284945
+        },
+        "tti": {
+          "n": 3,
+          "median": 352.569,
+          "min": 333.419,
+          "max": 407.268,
+          "stdev": 38.324008797793226
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 50.54700000000001,
+          "min": 48.144000000000005,
+          "max": 130.40300000000002,
+          "stdev": 46.81399047649467
+        },
+        "requests": {
+          "n": 3,
+          "median": 34,
+          "min": 34,
+          "max": 34,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2619740,
+          "min": 2619740,
+          "max": 2673358,
+          "stdev": 30956.36673340935
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144513,
+          "min": 144513,
+          "max": 144536,
+          "stdev": 13.279056191361391
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2112431,
+          "min": 2112431,
+          "max": 2166026,
+          "stdev": 30943.087677217994
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 307853,
+          "min": 307853,
+          "max": 307853,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 307853,
+          "min": 307853,
+          "max": 307853,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19335,
+          "min": 19335,
+          "max": 19335,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 3,
+          "stdev": 1.7320508075688772
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2277454.4,
+          "min": 2277454.4,
+          "max": 2277454.4,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nothrottle",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\" data-rocket-lazy-bg-9adb69e2-e82c-40ea-94ba-126cd80f8940=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 262.842,
+          "min": 252.176,
+          "max": 320.081,
+          "stdev": 36.51747458865871
+        },
+        "lcp": {
+          "n": 3,
+          "median": 723.176,
+          "min": 713.138,
+          "max": 754.364,
+          "stdev": 21.49820094798632
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00006758383679187461,
+          "min": 0.00006758383679187461,
+          "max": 0.00006758383679187461,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 495,
+          "min": 495,
+          "max": 543,
+          "stdev": 27.712812921102035
+        },
+        "tti": {
+          "n": 3,
+          "median": 347.406,
+          "min": 288.489,
+          "max": 387.874,
+          "stdev": 49.97707830929431
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 43.751000000000005,
+          "min": 41.775000000000006,
+          "max": 47.77700000000001,
+          "stdev": 3.0587921363396604
+        },
+        "requests": {
+          "n": 3,
+          "median": 30,
+          "min": 30,
+          "max": 30,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 1999122,
+          "min": 1999009,
+          "max": 1999122,
+          "stdev": 65.24058041842771
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 144536,
+          "min": 144536,
+          "max": 144536,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1606804,
+          "min": 1606691,
+          "max": 1606804,
+          "stdev": 65.24058041842771
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 199140,
+          "min": 199140,
+          "max": 199140,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31842,
+          "min": 31842,
+          "max": 31842,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 19457,
+          "min": 19457,
+          "max": 19457,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 7,
+          "min": 4,
+          "max": 9,
+          "stdev": 2.516611478423583
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-warm",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\" data-rocket-lazy-bg-60c4c342-89b2-4a55-a1ac-8938bed23169=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.93,
+          "min": 0.75,
+          "max": 0.99,
+          "stdev": 0.12489995996796797
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1589.2074,
+          "min": 1223.2235,
+          "max": 3995.0082,
+          "stdev": 1505.8005693259395
+        },
+        "lcp": {
+          "n": 3,
+          "median": 3251.94508883667,
+          "min": 1895.2074,
+          "max": 4403.50628883667,
+          "stdev": 1255.547269081932
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00005471950380998969,
+          "min": 0.00005471950380998969,
+          "max": 0.00005471950380998969,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1589.2074,
+          "min": 1223.2235,
+          "max": 3995.0082,
+          "stdev": 1505.8005693259395
+        },
+        "tti": {
+          "n": 3,
+          "median": 3259.44508883667,
+          "min": 1895.2074000000002,
+          "max": 4411.00628883667,
+          "stdev": 1259.396794637528
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 124.52600000000001,
+          "min": 23.422,
+          "max": 1455.25,
+          "stdev": 799.0807014496929
+        },
+        "requests": {
+          "n": 3,
+          "median": 34,
+          "min": 34,
+          "max": 34,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 330772,
+          "min": 72287,
+          "max": 330960,
+          "stdev": 149290.6848500602
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 268904,
+          "min": 65536,
+          "max": 268931,
+          "stdev": 117422.36454923454
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 95073,
+          "min": 94528,
+          "max": 95073,
+          "stdev": 314.655896708346
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2092627,
+          "min": 2092627,
+          "max": 2092627,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-warm",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\" data-rocket-lazy-bg-94b8bedd-f119-478d-8815-340fa265a50f=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.98,
+          "min": 0.98,
+          "max": 0.99,
+          "stdev": 0.005773502691896263
+        },
+        "fcp": {
+          "n": 3,
+          "median": 131.7303237915039,
+          "min": 131.7303237915039,
+          "max": 132.7303237915039,
+          "stdev": 0.5773502691896258
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2293.730323791504,
+          "min": 1993.730323791504,
+          "max": 2293.730323791504,
+          "stdev": 173.20508075688772
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 181.84697306862432,
+          "min": 181.17088885645347,
+          "max": 198.33209240433592,
+          "stdev": 9.718737543069851
+        },
+        "tti": {
+          "n": 3,
+          "median": 2293.730323791504,
+          "min": 1993.730323791504,
+          "max": 2293.730323791504,
+          "stdev": 173.20508075688772
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.183,
+          "min": 0.165,
+          "max": 0.193,
+          "stdev": 0.014189197769195172
+        },
+        "requests": {
+          "n": 3,
+          "median": 28,
+          "min": 28,
+          "max": 28,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 181500,
+          "min": 121381,
+          "max": 181500,
+          "stdev": 34709.72083341111
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 181500,
+          "min": 121381,
+          "max": 181500,
+          "stdev": 34709.72083341111
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1623285.15,
+          "min": 1623285.15,
+          "max": 1623285.15,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-warm",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 77.3453598022461,
+          "min": 77.3453598022461,
+          "max": 78.3453598022461,
+          "stdev": 0.5773502691896257
+        },
+        "lcp": {
+          "n": 3,
+          "median": 120.3453598022461,
+          "min": 119.3453598022461,
+          "max": 120.3453598022461,
+          "stdev": 0.5773502691896257
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00570648096943094,
+          "min": 0.00570648096943094,
+          "max": 0.00570648096943094,
+          "stdev": 1.0622968402425924e-18
+        },
+        "si": {
+          "n": 3,
+          "median": 139.24179859469797,
+          "min": 135.13572050408413,
+          "max": 141.34759650162746,
+          "stdev": 3.1591577337401855
+        },
+        "tti": {
+          "n": 3,
+          "median": 120.34535980224611,
+          "min": 119.3453598022461,
+          "max": 120.34535980224611,
+          "stdev": 0.577350269189634
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.196,
+          "min": 0.187,
+          "max": 0.30000000000000004,
+          "stdev": 0.06280392769033905
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 16662,
+          "min": 16662,
+          "max": 16662,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 10275,
+          "min": 10275,
+          "max": 10275,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-warm",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\" data-rocket-lazy-bg-e0098610-d633-4e91-9b7e-92a3f29439a3=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 0.97,
+          "max": 1,
+          "stdev": 0.01732050807568879
+        },
+        "fcp": {
+          "n": 3,
+          "median": 131.42247772216797,
+          "min": 128.42247772216797,
+          "max": 132.42247772216797,
+          "stdev": 2.081665999466133
+        },
+        "lcp": {
+          "n": 3,
+          "median": 1543.422477722168,
+          "min": 138.42247772216797,
+          "max": 2593.422477722168,
+          "stdev": 1231.770406095768
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 191.84101670890567,
+          "min": 190.02709849338015,
+          "max": 197.08837318915704,
+          "stdev": 3.6671207973165703
+        },
+        "tti": {
+          "n": 3,
+          "median": 1543.422477722168,
+          "min": 138.42247772216797,
+          "max": 2593.422477722168,
+          "stdev": 1231.770406095768
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.218,
+          "min": 0.187,
+          "max": 0.267,
+          "stdev": 0.040336088060197416
+        },
+        "requests": {
+          "n": 3,
+          "median": 28,
+          "min": 28,
+          "max": 28,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 24796,
+          "min": 10350,
+          "max": 245561,
+          "stdev": 131826.96149498402
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 24796,
+          "min": 10350,
+          "max": 245561,
+          "stdev": 131826.96149498402
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1841572.05,
+          "min": 1841572.05,
+          "max": 1841572.05,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-warm",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<img fetchpriority=\"high\" decoding=\"async\" width=\"284\" height=\"284\" src=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" class=\"attachment-full size-full wp-post-image\" alt=\"\" srcset=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" sizes=\"(max-width: 284px) 100vw, 284px\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.99,
+          "min": 0.99,
+          "max": 0.99,
+          "stdev": 1.3597399555105182e-16
+        },
+        "fcp": {
+          "n": 3,
+          "median": 101.24039840698242,
+          "min": 100.24039840698242,
+          "max": 106.24039840698242,
+          "stdev": 3.214550253664318
+        },
+        "lcp": {
+          "n": 3,
+          "median": 1992.2403984069824,
+          "min": 1992.2403984069824,
+          "max": 1992.2403984069824,
+          "stdev": 0
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0.0003257906803461174,
+          "stdev": 0.0001880953369973022
+        },
+        "si": {
+          "n": 3,
+          "median": 167.31829539251328,
+          "min": 152.5757893500245,
+          "max": 171.5147753648758,
+          "stdev": 9.946834671073255
+        },
+        "tti": {
+          "n": 3,
+          "median": 1992.2403984069824,
+          "min": 1992.2403984069824,
+          "max": 1992.2403984069824,
+          "stdev": 0
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.173,
+          "min": 0.16,
+          "max": 0.191,
+          "stdev": 0.01556705923844749
+        },
+        "requests": {
+          "n": 3,
+          "median": 28,
+          "min": 28,
+          "max": 28,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 121381,
+          "min": 121381,
+          "max": 121381,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 121381,
+          "min": 121381,
+          "max": 121381,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 10134.5,
+          "min": 10134.5,
+          "max": 10134.5,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-warm",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-3.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\" data-rocket-lazy-bg-d60b7d7a-7778-4047-8291-40dc33c258ef=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.99,
+          "min": 0.97,
+          "max": 1,
+          "stdev": 0.01527525231651948
+        },
+        "fcp": {
+          "n": 3,
+          "median": 67.9029541015625,
+          "min": 48.9029541015625,
+          "max": 133.9029541015625,
+          "stdev": 44.61315202194677
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2142.9029541015625,
+          "min": 137.9029541015625,
+          "max": 2592.9029541015625,
+          "stdev": 1307.003570512848
+        },
+        "tbt": {
+          "n": 3,
+          "median": 13,
+          "min": 0,
+          "max": 14,
+          "stdev": 7.810249675906654
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 195.46605083203198,
+          "min": 194.216031057254,
+          "max": 198.2094771247723,
+          "stdev": 2.042733004058207
+        },
+        "tti": {
+          "n": 3,
+          "median": 2142.9029541015625,
+          "min": 137.9029541015625,
+          "max": 2592.9029541015625,
+          "stdev": 1307.003570512848
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.184,
+          "min": 0.162,
+          "max": 0.196,
+          "stdev": 0.017243356208503417
+        },
+        "requests": {
+          "n": 3,
+          "median": 31,
+          "min": 31,
+          "max": 31,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 140367,
+          "min": 10350,
+          "max": 229909,
+          "stdev": 110399.53542625681
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 140367,
+          "min": 10350,
+          "max": 229909,
+          "stdev": 110399.53542625681
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1687778.7,
+          "min": 1687778.7,
+          "max": 1687778.7,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-warm",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\" data-rocket-lazy-bg-1d0ceaf4-4117-4213-b020-05420cacc204=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 100.96615982055664,
+          "min": 94.96615982055664,
+          "max": 103.96615982055664,
+          "stdev": 4.58257569495584
+        },
+        "lcp": {
+          "n": 3,
+          "median": 115.96615982055664,
+          "min": 105.96615982055664,
+          "max": 1391.9661598205566,
+          "stdev": 739.6025959932807
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 166.65936891616892,
+          "min": 157.6111159620285,
+          "max": 173.23402093238957,
+          "stdev": 7.844022037720169
+        },
+        "tti": {
+          "n": 3,
+          "median": 115.96615982055664,
+          "min": 105.96615982055664,
+          "max": 1391.9661598205566,
+          "stdev": 739.6025959932807
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.182,
+          "min": 0.171,
+          "max": 0.253,
+          "stdev": 0.04450842616853577
+        },
+        "requests": {
+          "n": 3,
+          "median": 28,
+          "min": 28,
+          "max": 28,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 10275,
+          "min": 10275,
+          "max": 10275,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 10275,
+          "min": 10275,
+          "max": 10275,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\" data-rocket-lazy-bg-91703cfc-ae5c-4acc-8852-642fa95667c1=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 0.96,
+          "max": 1,
+          "stdev": 0.023094010767585053
+        },
+        "fcp": {
+          "n": 3,
+          "median": 339.997,
+          "min": 324.8974,
+          "max": 914.8265,
+          "stdev": 336.3215958516541
+        },
+        "lcp": {
+          "n": 3,
+          "median": 370.58503176879884,
+          "min": 358.48543176879883,
+          "max": 939.4145317687988,
+          "stdev": 331.9618501216719
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.000008913405130899222,
+          "min": 0.000008913405130899222,
+          "max": 0.000008913405130899222,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 339.997,
+          "min": 324.8974,
+          "max": 1529.1571213395077,
+          "stdev": 690.9620429209627
+        },
+        "tti": {
+          "n": 3,
+          "median": 370.5850317687989,
+          "min": 358.48543176879883,
+          "max": 939.4145317687988,
+          "stdev": 331.96185012167183
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 53.693,
+          "min": 51.592999999999996,
+          "max": 1720.7060000000001,
+          "stdev": 963.0571944713357
+        },
+        "requests": {
+          "n": 3,
+          "median": 34,
+          "min": 34,
+          "max": 34,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 127332,
+          "min": 127325,
+          "max": 127567,
+          "stdev": 137.7425134081704
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 65536,
+          "min": 65536,
+          "max": 65536,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 96171,
+          "min": 96137,
+          "max": 96915,
+          "stdev": 439.6923166639751
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2092627,
+          "min": 2092627,
+          "max": 2092627,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\" data-rocket-lazy-bg-e5352c84-0604-4ca3-a1fd-034af988f7df=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 43.72746276855469,
+          "min": 43.72746276855469,
+          "max": 45.72746276855469,
+          "stdev": 1.1547005383792517
+        },
+        "lcp": {
+          "n": 3,
+          "median": 55.116764068603516,
+          "min": 55.116764068603516,
+          "max": 55.116764068603516,
+          "stdev": 0
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 87.46789486376659,
+          "min": 82.21788684284687,
+          "max": 87.84399581273206,
+          "stdev": 3.1452911440372997
+        },
+        "tti": {
+          "n": 3,
+          "median": 55.116764068603516,
+          "min": 55.116764068603516,
+          "max": 55.116764068603516,
+          "stdev": 0
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.192,
+          "min": 0.19,
+          "max": 0.211,
+          "stdev": 0.011590225767142467
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 10350,
+          "min": 10350,
+          "max": 10350,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 10350,
+          "min": 10350,
+          "max": 10350,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1728304.15,
+          "min": 1728304.15,
+          "max": 1728304.15,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 34.342002868652344,
+          "min": 34.342002868652344,
+          "max": 35.342002868652344,
+          "stdev": 0.5773502691896258
+        },
+        "lcp": {
+          "n": 3,
+          "median": 46.342002868652344,
+          "min": 45.342002868652344,
+          "max": 46.342002868652344,
+          "stdev": 0.5773502691896258
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.0000409333683565362,
+          "min": 0.0000409333683565362,
+          "max": 0.0000409333683565362,
+          "stdev": 8.299194064395253e-21
+        },
+        "si": {
+          "n": 3,
+          "median": 66.053867910105,
+          "min": 65.76056490936102,
+          "max": 68.00835365334844,
+          "stdev": 1.2219243981239722
+        },
+        "tti": {
+          "n": 3,
+          "median": 46.342002868652344,
+          "min": 45.342002868652344,
+          "max": 46.342002868652344,
+          "stdev": 0.5773502691896258
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.189,
+          "min": 0.174,
+          "max": 0.193,
+          "stdev": 0.010016652800877822
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 16737,
+          "min": 16662,
+          "max": 16737,
+          "stdev": 43.30127018922193
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 10350,
+          "min": 10275,
+          "max": 10350,
+          "stdev": 43.30127018922193
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\" data-rocket-lazy-bg-f5317b7a-412c-4f10-9b71-f7fe79c42a31=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 43.32783508300781,
+          "min": 43.32783508300781,
+          "max": 43.32783508300781,
+          "stdev": 0
+        },
+        "lcp": {
+          "n": 3,
+          "median": 58.60835647583008,
+          "min": 58.60835647583008,
+          "max": 58.60835647583008,
+          "stdev": 0
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 81.30245776620507,
+          "min": 81.07709224115311,
+          "max": 83.22968527898192,
+          "stdev": 1.183121034411037
+        },
+        "tti": {
+          "n": 3,
+          "median": 58.60835647583008,
+          "min": 58.60835647583008,
+          "max": 58.60835647583008,
+          "stdev": 0
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.198,
+          "min": 0.19699999999999998,
+          "max": 0.209,
+          "stdev": 0.006658328118479392
+        },
+        "requests": {
+          "n": 3,
+          "median": 31,
+          "min": 31,
+          "max": 31,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 10350,
+          "min": 10350,
+          "max": 10350,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 10350,
+          "min": 10350,
+          "max": 10350,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1902140.35,
+          "min": 1902140.35,
+          "max": 1902140.35,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p style=\"font-weight: 200;\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 36.248390197753906,
+          "min": 35.248390197753906,
+          "max": 39.248390197753906,
+          "stdev": 2.0816659994661326
+        },
+        "lcp": {
+          "n": 3,
+          "median": 482.2483901977539,
+          "min": 482.2483901977539,
+          "max": 602.2483901977539,
+          "stdev": 69.2820323027551
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00005848601260835304,
+          "min": 0,
+          "max": 0.00005848601260835304,
+          "stdev": 0.00003376691512326047
+        },
+        "si": {
+          "n": 3,
+          "median": 68.70387273784434,
+          "min": 66.35038577479855,
+          "max": 75.00328043850263,
+          "stdev": 4.473887651798637
+        },
+        "tti": {
+          "n": 3,
+          "median": 482.2483901977539,
+          "min": 482.2483901977539,
+          "max": 602.2483901977539,
+          "stdev": 69.2820323027551
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.197,
+          "min": 0.174,
+          "max": 0.204,
+          "stdev": 0.015695009822658073
+        },
+        "requests": {
+          "n": 3,
+          "median": 28,
+          "min": 28,
+          "max": 28,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 140286,
+          "min": 140286,
+          "max": 245499,
+          "stdev": 60744.7538722481
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 140286,
+          "min": 140286,
+          "max": 245499,
+          "stdev": 60744.7538722481
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 10134.5,
+          "min": 10134.5,
+          "max": 10134.5,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\" data-rocket-lazy-bg-492bc042-3878-42f9-896a-5bb64108e55c=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 40.85689163208008,
+          "min": 39.85689163208008,
+          "max": 41.85689163208008,
+          "stdev": 1
+        },
+        "lcp": {
+          "n": 3,
+          "median": 55.01622772216797,
+          "min": 55.01622772216797,
+          "max": 55.01622772216797,
+          "stdev": 0
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 77.87033497755189,
+          "min": 76.03530853311307,
+          "max": 79.87191361654399,
+          "stdev": 1.9189049683811545
+        },
+        "tti": {
+          "n": 3,
+          "median": 55.01622772216797,
+          "min": 55.01622772216797,
+          "max": 55.01622772216797,
+          "stdev": 0
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.192,
+          "min": 0.17,
+          "max": 0.204,
+          "stdev": 0.017243356208503407
+        },
+        "requests": {
+          "n": 3,
+          "median": 33,
+          "min": 33,
+          "max": 33,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 10275,
+          "min": 10275,
+          "max": 10275,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 10275,
+          "min": 10275,
+          "max": 10275,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2277454.4,
+          "min": 2277454.4,
+          "max": 2277454.4,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-warm",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\" data-rocket-lazy-bg-9adb69e2-e82c-40ea-94ba-126cd80f8940=\"excluded\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 1,
+          "min": 1,
+          "max": 1,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 36.96329879760742,
+          "min": 35.96329879760742,
+          "max": 37.96329879760742,
+          "stdev": 1
+        },
+        "lcp": {
+          "n": 3,
+          "median": 49.9445686340332,
+          "min": 49.9445686340332,
+          "max": 49.9445686340332,
+          "stdev": 0
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0.00006758383679187461,
+          "stdev": 0.00003901954636465654
+        },
+        "si": {
+          "n": 3,
+          "median": 71.01636916695038,
+          "min": 69.66857348783314,
+          "max": 73.41834120989651,
+          "stdev": 1.8994201245454798
+        },
+        "tti": {
+          "n": 3,
+          "median": 49.9445686340332,
+          "min": 49.9445686340332,
+          "max": 49.9445686340332,
+          "stdev": 0
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 0.179,
+          "min": 0.175,
+          "max": 0.199,
+          "stdev": 0.012858201014657285
+        },
+        "requests": {
+          "n": 3,
+          "median": 29,
+          "min": 29,
+          "max": 29,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 10275,
+          "min": 10275,
+          "max": 10275,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 10275,
+          "min": 10275,
+          "max": 10275,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-nocache",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.67,
+          "min": 0.66,
+          "max": 0.67,
+          "stdev": 0.005773502691896263
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3133.0705000000007,
+          "min": 3125.3825000000015,
+          "max": 3134.646700000001,
+          "stdev": 4.956731989257671
+        },
+        "lcp": {
+          "n": 3,
+          "median": 32824.48800000001,
+          "min": 31691.669700000013,
+          "max": 32903.41899999998,
+          "stdev": 677.9680141946585
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 4,
+          "stdev": 2.3094010767585034
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.00005477325577836885,
+          "min": 0,
+          "max": 0.00005884227978467162,
+          "stdev": 0.000032861021477286376
+        },
+        "si": {
+          "n": 3,
+          "median": 4371.45501852639,
+          "min": 4353.413521645598,
+          "max": 4668.585089265944,
+          "stdev": 176.98629494194276
+        },
+        "tti": {
+          "n": 3,
+          "median": 33334.98645000002,
+          "min": 32132.805420000015,
+          "max": 33415.23414999999,
+          "stdev": 718.3664767810022
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1538.982,
+          "min": 1532.327,
+          "max": 1569.691,
+          "stdev": 19.9307141618157
+        },
+        "requests": {
+          "n": 3,
+          "median": 92,
+          "min": 92,
+          "max": 92,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 8808996,
+          "min": 8808977,
+          "max": 8810167,
+          "stdev": 681.628197773537
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 8021397,
+          "min": 8021397,
+          "max": 8021397,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 338961,
+          "min": 338961,
+          "max": 340131,
+          "stdev": 675.4998149518622
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164219,
+          "max": 164237,
+          "stdev": 10.392304845413264
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 341813,
+          "min": 341795,
+          "max": 342983,
+          "stdev": 680.7554627030179
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107190,
+          "min": 107190,
+          "max": 107190,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 1924,
+          "min": 1911,
+          "max": 1940,
+          "stdev": 14.52583904633395
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 7145381.45,
+          "min": 7145381.45,
+          "max": 7145381.45,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-nocache",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.67,
+          "min": 0.65,
+          "max": 0.68,
+          "stdev": 0.01527525231651948
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3115.599999999998,
+          "min": 3107.7324999999996,
+          "max": 3764.4439999999995,
+          "stdev": 376.9019386446342
+        },
+        "lcp": {
+          "n": 3,
+          "median": 26631.472499999996,
+          "min": 26142.987999999998,
+          "max": 29940.659,
+          "stdev": 2066.060559888615
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.01820385661916144,
+          "min": 0,
+          "max": 0.01820385661916144,
+          "stdev": 0.010510001519362207
+        },
+        "si": {
+          "n": 3,
+          "median": 4501.672696402398,
+          "min": 4125.803302029132,
+          "max": 4601.0997459901355,
+          "stdev": 250.6891333432116
+        },
+        "tti": {
+          "n": 3,
+          "median": 27425.130749999997,
+          "min": 26857.288399999998,
+          "max": 31029.447500000002,
+          "stdev": 2262.758483374403
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1304.897,
+          "min": 1297.746,
+          "max": 1362.36,
+          "stdev": 35.421514568596976
+        },
+        "requests": {
+          "n": 3,
+          "median": 101,
+          "min": 101,
+          "max": 101,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 6550790,
+          "min": 6550789,
+          "max": 6550790,
+          "stdev": 0.5773502691896258
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 5907375,
+          "min": 5907375,
+          "max": 5907375,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107393,
+          "min": 107393,
+          "max": 107393,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 1924,
+          "min": 1889,
+          "max": 2590,
+          "stdev": 395.00675099716125
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 5928530.750000002,
+          "min": 5928530.750000002,
+          "max": 5928530.750000002,
+          "stdev": 1.1406325468715177e-9
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-nocache",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.8,
+          "min": 0.8,
+          "max": 0.82,
+          "stdev": 0.011547005383792462
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3125.2650000000012,
+          "min": 3122.2600000000007,
+          "max": 3146.2249999999985,
+          "stdev": 13.055476820092201
+        },
+        "lcp": {
+          "n": 3,
+          "median": 3770.480000000002,
+          "min": 3575.7560000000008,
+          "max": 3928.536999999999,
+          "stdev": 176.70780278282288
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.07892011680962087,
+          "min": 0.07892011680962087,
+          "max": 0.07892011680962087,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 3714.855972747017,
+          "min": 3529.521111474395,
+          "max": 3856.0410088072535,
+          "stdev": 163.75666325605025
+        },
+        "tti": {
+          "n": 3,
+          "median": 3770.480000000002,
+          "min": 3575.756000000001,
+          "max": 3928.5369999999994,
+          "stdev": 176.70780278282288
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1203.519,
+          "min": 1031.766,
+          "max": 1242.626,
+          "stdev": 112.16831850541989
+        },
+        "requests": {
+          "n": 3,
+          "median": 76,
+          "min": 76,
+          "max": 76,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 681242,
+          "min": 681242,
+          "max": 681242,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 33731,
+          "min": 33731,
+          "max": 33731,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107227,
+          "min": 107227,
+          "max": 107227,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 1944,
+          "min": 1933,
+          "max": 1975,
+          "stdev": 21.77919496522618
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-nocache",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.64,
+          "min": 0.64,
+          "max": 0.66,
+          "stdev": 0.011547005383792525
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3616.1510000000007,
+          "min": 3124.984999999999,
+          "max": 3760.5699999999997,
+          "stdev": 333.18392801924534
+        },
+        "lcp": {
+          "n": 3,
+          "median": 18603.072499999995,
+          "min": 18561.355000000003,
+          "max": 18794.373500000016,
+          "stdev": 124.25380192004417
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 7,
+          "stdev": 4.041451884327381
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.01820385661916144,
+          "min": 0.01820385661916144,
+          "max": 0.01820385661916144,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 5128.28022297529,
+          "min": 4709.992374025823,
+          "max": 5201.702121503254,
+          "stdev": 265.2464186143838
+        },
+        "tti": {
+          "n": 3,
+          "median": 18822.559549999994,
+          "min": 18780.244000000002,
+          "max": 19046.777050000015,
+          "stdev": 143.2387050930313
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1732.69,
+          "min": 1707.4,
+          "max": 1735.0430000000001,
+          "stdev": 15.325665608166366
+        },
+        "requests": {
+          "n": 3,
+          "median": 126,
+          "min": 126,
+          "max": 126,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 3383597,
+          "min": 3383597,
+          "max": 3383598,
+          "stdev": 0.5773502691896257
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2741951,
+          "min": 2741951,
+          "max": 2741951,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107393,
+          "min": 107393,
+          "max": 107393,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 2443,
+          "min": 1909,
+          "max": 2627,
+          "stdev": 372.94682373407244
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2107557.8000000003,
+          "min": 2107557.8000000003,
+          "max": 2107557.8000000003,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-nocache",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<img fetchpriority=\"high\" decoding=\"async\" width=\"284\" height=\"284\" src=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" class=\"attachment-full size-full wp-post-image\" alt=\"\" srcset=\"https://absolwent.wsiz.edu.pl/wp-content/uploads/2023/12/Aleksander-Sliwka…\" sizes=\"(max-width: 284px) 100vw, 284px\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.79,
+          "min": 0.77,
+          "max": 0.79,
+          "stdev": 0.011547005383792525
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3128.820999999999,
+          "min": 3127.2115000000003,
+          "max": 3142.397500000001,
+          "stdev": 8.341926620991767
+        },
+        "lcp": {
+          "n": 3,
+          "median": 4227.031999999999,
+          "min": 4205.892000000002,
+          "max": 4241.437500000002,
+          "stdev": 17.878761145094224
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 7,
+          "stdev": 4.041451884327381
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.018534791362881442,
+          "min": 0.018529647299507554,
+          "max": 0.018534791362881442,
+          "stdev": 0.000002969926373642768
+        },
+        "si": {
+          "n": 3,
+          "median": 3956.945841256793,
+          "min": 3842.3130075444087,
+          "max": 5066.8357605389765,
+          "stdev": 676.3199800009039
+        },
+        "tti": {
+          "n": 3,
+          "median": 4227.031999999999,
+          "min": 4205.892000000002,
+          "max": 4241.437500000002,
+          "stdev": 17.878761145094224
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1247.4479999999999,
+          "min": 1221.076,
+          "max": 2097.197,
+          "stdev": 498.3902172705641
+        },
+        "requests": {
+          "n": 3,
+          "median": 79,
+          "min": 79,
+          "max": 79,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 738844,
+          "min": 738844,
+          "max": 738844,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 100205,
+          "min": 100205,
+          "max": 100205,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107391,
+          "min": 107391,
+          "max": 107391,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 2073,
+          "min": 2066,
+          "max": 2122,
+          "stdev": 30.512292604784715
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 19361.1,
+          "min": 19361.1,
+          "max": 19361.1,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-nocache",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.67,
+          "min": 0.67,
+          "max": 0.67,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3124.7879999999996,
+          "min": 3116.0395000000017,
+          "max": 3124.861,
+          "stdev": 5.072153446350163
+        },
+        "lcp": {
+          "n": 3,
+          "median": 17051.884000000002,
+          "min": 16937.852499999994,
+          "max": 17057.067999999992,
+          "stdev": 67.38248077022865
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.01820385661916144,
+          "min": 0,
+          "max": 0.01820385661916144,
+          "stdev": 0.010510001519362206
+        },
+        "si": {
+          "n": 3,
+          "median": 4253.834536662956,
+          "min": 4149.973295432563,
+          "max": 4557.625028130015,
+          "stdev": 211.8394656758393
+        },
+        "tti": {
+          "n": 3,
+          "median": 17084.36,
+          "min": 16978.366499999993,
+          "max": 17089.545599999994,
+          "stdev": 62.74592253209479
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1233.894,
+          "min": 1191.7359999999999,
+          "max": 1368.485,
+          "stdev": 92.31489880295595
+        },
+        "requests": {
+          "n": 3,
+          "median": 83,
+          "min": 83,
+          "max": 83,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2792536,
+          "min": 2792536,
+          "max": 2792536,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2048741,
+          "min": 2048741,
+          "max": 2048741,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 303221,
+          "min": 303221,
+          "max": 303221,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 306073,
+          "min": 306073,
+          "max": 306073,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 106987,
+          "min": 106987,
+          "max": 106987,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 2078,
+          "min": 2064,
+          "max": 2129,
+          "stdev": 34.210134950527944
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1891297.9,
+          "min": 1891297.9,
+          "max": 1891297.9,
+          "stdev": 2.8515813671787943e-10
+        }
+      }
+    },
+    {
+      "profile": "mobile-4g-nocache",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.67,
+          "min": 0.67,
+          "max": 0.67,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 3130.4879999999994,
+          "min": 3109.782,
+          "max": 3144.2180000000003,
+          "stdev": 17.335365739820258
+        },
+        "lcp": {
+          "n": 3,
+          "median": 13821.472,
+          "min": 13782.605999999992,
+          "max": 13939.420499999997,
+          "stdev": 81.66313123486947
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 7,
+          "stdev": 4.041451884327381
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.01820385661916144,
+          "min": 0.01820385661916144,
+          "max": 0.01820385661916144,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 4254.598086613627,
+          "min": 4177.64925171052,
+          "max": 4337.574980017258,
+          "stdev": 79.98179647718162
+        },
+        "tti": {
+          "n": 3,
+          "median": 13821.472000000002,
+          "min": 13782.605999999992,
+          "max": 13947.478449999995,
+          "stdev": 86.18885868313153
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1293.5929999999998,
+          "min": 1286.236,
+          "max": 1360.789,
+          "stdev": 41.084420554917564
+        },
+        "requests": {
+          "n": 3,
+          "median": 75,
+          "min": 75,
+          "max": 75,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2241173,
+          "min": 2241173,
+          "max": 2241173,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1606119,
+          "min": 1606119,
+          "max": 1606119,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107432,
+          "min": 107432,
+          "max": 107432,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 2110,
+          "min": 2078,
+          "max": 2141,
+          "stdev": 31.50132272355136
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nocache",
+      "page": "home",
+      "url": "https://absolwent.wsiz.edu.pl/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_1 Margin_Left_Right_0px ddl-frontend-editor-row ddl-fronten…\" data-id=\"1464\" data-name=\"Row 2\" data-type=\"row\" data-layout_slug=\"\" data-kind=\"Row\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.74,
+          "min": 0.72,
+          "max": 0.74,
+          "stdev": 0.011547005383792525
+        },
+        "fcp": {
+          "n": 3,
+          "median": 917.0520000000004,
+          "min": 829.42,
+          "max": 1132.5059999999999,
+          "stdev": 155.97057251075697
+        },
+        "lcp": {
+          "n": 3,
+          "median": 5589.8425,
+          "min": 4733.210000000002,
+          "max": 5616.061500000002,
+          "stdev": 502.3168732764701
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.000009584975045967953,
+          "min": 0.000009584975045967953,
+          "max": 0.0032375536292793983,
+          "stdev": 0.0018636685714573452
+        },
+        "si": {
+          "n": 3,
+          "median": 1648.4959829874751,
+          "min": 1589.960255487136,
+          "max": 1770.4289002768035,
+          "stdev": 92.0715296792837
+        },
+        "tti": {
+          "n": 3,
+          "median": 5660.8525,
+          "min": 4733.210000000003,
+          "max": 5686.623300000001,
+          "stdev": 543.1668961678618
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1308.873,
+          "min": 1288.915,
+          "max": 1500.599,
+          "stdev": 116.88120514436866
+        },
+        "requests": {
+          "n": 3,
+          "median": 92,
+          "min": 92,
+          "max": 92,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 8808987,
+          "min": 8808986,
+          "max": 8808988,
+          "stdev": 1
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 8021397,
+          "min": 8021397,
+          "max": 8021397,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 338961,
+          "min": 338961,
+          "max": 338961,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 341813,
+          "min": 341813,
+          "max": 341813,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107103,
+          "min": 107103,
+          "max": 107103,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 564,
+          "min": 466,
+          "max": 776,
+          "stdev": 158.45504094221806
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 7524801.45,
+          "min": 7524801.45,
+          "max": 7524801.45,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nocache",
+      "page": "news-list",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_4\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.77,
+          "min": 0.76,
+          "max": 0.77,
+          "stdev": 0.005773502691896263
+        },
+        "fcp": {
+          "n": 3,
+          "median": 933.7120000000002,
+          "min": 900.1639999999999,
+          "max": 951.6520000000003,
+          "stdev": 26.13530832673195
+        },
+        "lcp": {
+          "n": 3,
+          "median": 3523.9260000000013,
+          "min": 3461.7929999999997,
+          "max": 3614.385,
+          "stdev": 76.73293386154363
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.06659574468085105,
+          "min": 0.06659574468085105,
+          "max": 0.06731694247438927,
+          "stdev": 0.0004163837402382521
+        },
+        "si": {
+          "n": 3,
+          "median": 1657.8992941561373,
+          "min": 1611.0379441598398,
+          "max": 1667.3376655771067,
+          "stdev": 30.151637905254656
+        },
+        "tti": {
+          "n": 3,
+          "median": 3565.4788000000017,
+          "min": 3501.2778,
+          "max": 3657.1210000000005,
+          "stdev": 78.32322368246454
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1325.655,
+          "min": 1284.0430000000001,
+          "max": 1439.705,
+          "stdev": 80.59116916883627
+        },
+        "requests": {
+          "n": 3,
+          "median": 101,
+          "min": 101,
+          "max": 101,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 3473400,
+          "min": 3473399,
+          "max": 3473400,
+          "stdev": 0.5773502691896257
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2829995,
+          "min": 2829995,
+          "max": 2829995,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107373,
+          "min": 107373,
+          "max": 107373,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 563,
+          "min": 552,
+          "max": 590,
+          "stdev": 19.553345834749955
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2259390.3,
+          "min": 2259390.3,
+          "max": 2259390.3,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nocache",
+      "page": "news-post",
+      "url": "https://absolwent.wsiz.edu.pl/aktualnosci/absolwenci-ucza-absolwentow-wsiiz-rusza-z-programem-mentoringowym/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<p>",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.96,
+          "min": 0.96,
+          "max": 0.96,
+          "stdev": 0
+        },
+        "fcp": {
+          "n": 3,
+          "median": 831.5269999999998,
+          "min": 822.5930000000002,
+          "max": 832.0219999999999,
+          "stdev": 5.306716216267657
+        },
+        "lcp": {
+          "n": 3,
+          "median": 1058.3360000000002,
+          "min": 1015.4409999999997,
+          "max": 1095.7350000000006,
+          "stdev": 40.17833716071431
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.06663667804920759,
+          "min": 0.06663437965151912,
+          "max": 0.06663667804920759,
+          "stdev": 0.0000013269805241390964
+        },
+        "si": {
+          "n": 3,
+          "median": 1319.163761641452,
+          "min": 1246.0097354485004,
+          "max": 1322.553316097658,
+          "stdev": 43.24719714664512
+        },
+        "tti": {
+          "n": 3,
+          "median": 1058.3360000000002,
+          "min": 1015.4409999999997,
+          "max": 1095.7350000000006,
+          "stdev": 40.17833716071431
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1073.401,
+          "min": 1037.607,
+          "max": 1168.038,
+          "stdev": 67.3914163253254
+        },
+        "requests": {
+          "n": 3,
+          "median": 76,
+          "min": 76,
+          "max": 76,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 681233,
+          "min": 681233,
+          "max": 681235,
+          "stdev": 1.1547005383792515
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 33731,
+          "min": 33731,
+          "max": 33731,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107197,
+          "min": 107197,
+          "max": 107197,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 462,
+          "min": 459,
+          "max": 463,
+          "stdev": 2.0816659994661326
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nocache",
+      "page": "success-list",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_3\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.74,
+          "min": 0.74,
+          "max": 0.77,
+          "stdev": 0.01732050807568879
+        },
+        "fcp": {
+          "n": 3,
+          "median": 1114.518,
+          "min": 828.488,
+          "max": 1128.637,
+          "stdev": 169.36249548527556
+        },
+        "lcp": {
+          "n": 3,
+          "median": 3499.7840000000015,
+          "min": 3491.8325,
+          "max": 3509.5685000000003,
+          "stdev": 8.883772551681078
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.06659574468085105,
+          "min": 0.06659574468085105,
+          "max": 0.06659574468085105,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1985.1872529111697,
+          "min": 1790.2466330816849,
+          "max": 2061.9804762469294,
+          "stdev": 140.0823126660139
+        },
+        "tti": {
+          "n": 3,
+          "median": 3543.7987000000016,
+          "min": 3535.8378500000003,
+          "max": 3554.5836500000005,
+          "stdev": 9.408287985113633
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1698.273,
+          "min": 1675.2269999999999,
+          "max": 1872.8039999999999,
+          "stdev": 108.03460788562153
+        },
+        "requests": {
+          "n": 3,
+          "median": 126,
+          "min": 126,
+          "max": 126,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 3383589,
+          "min": 3383588,
+          "max": 3383590,
+          "stdev": 1
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2741951,
+          "min": 2741951,
+          "max": 2741951,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107373,
+          "min": 107373,
+          "max": 107373,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 750,
+          "min": 464,
+          "max": 763,
+          "stdev": 169
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2107557.8000000003,
+          "min": 2107557.8000000003,
+          "max": 2107557.8000000003,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nocache",
+      "page": "success-item",
+      "url": "https://absolwent.wsiz.edu.pl/sukcesy-absolwentow/aleksander-sliwka/",
+      "runs": 3,
+      "medianRun": "run-2.json",
+      "lcpElement": "<p style=\"font-weight: 200;\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.96,
+          "min": 0.96,
+          "max": 0.97,
+          "stdev": 0.005773502691896262
+        },
+        "fcp": {
+          "n": 3,
+          "median": 825.7510000000002,
+          "min": 815.3220000000003,
+          "max": 826.8,
+          "stdev": 6.345719370830329
+        },
+        "lcp": {
+          "n": 3,
+          "median": 990.7830000000005,
+          "min": 936.9425,
+          "max": 1054.7165000000005,
+          "stdev": 58.95903512680105
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.06665515415681639,
+          "min": 0.06665423069345941,
+          "max": 0.06665515415681639,
+          "stdev": 5.331618177378207e-7
+        },
+        "si": {
+          "n": 3,
+          "median": 1336.856254437806,
+          "min": 1314.4399431310712,
+          "max": 1336.9526710294074,
+          "stdev": 12.969986033043778
+        },
+        "tti": {
+          "n": 3,
+          "median": 990.7830000000006,
+          "min": 936.9425000000001,
+          "max": 1054.7165000000005,
+          "stdev": 58.959035126800984
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1165.948,
+          "min": 1141.781,
+          "max": 1193.627,
+          "stdev": 25.942817393901787
+        },
+        "requests": {
+          "n": 3,
+          "median": 79,
+          "min": 79,
+          "max": 79,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 738834,
+          "min": 738833,
+          "max": 738834,
+          "stdev": 0.5773502691896258
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 100205,
+          "min": 100205,
+          "max": 100205,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107350,
+          "min": 107350,
+          "max": 107350,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 505,
+          "min": 502,
+          "max": 514,
+          "stdev": 6.244997998398398
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 19361.1,
+          "min": 19361.1,
+          "max": 19361.1,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nocache",
+      "page": "discounts",
+      "url": "https://absolwent.wsiz.edu.pl/programy-rabatowe/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_5\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.78,
+          "min": 0.78,
+          "max": 0.78,
+          "stdev": 1.3597399555105182e-16
+        },
+        "fcp": {
+          "n": 3,
+          "median": 824.918,
+          "min": 822.5029999999999,
+          "max": 834.4549999999997,
+          "stdev": 6.319769220469857
+        },
+        "lcp": {
+          "n": 3,
+          "median": 3485.9450000000006,
+          "min": 3469.7824999999993,
+          "max": 3487.1940000000004,
+          "stdev": 9.712077871565194
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.06659574468085105,
+          "min": 0.06659574468085105,
+          "max": 0.06659574468085105,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1536.7233205861407,
+          "min": 1469.6975888211239,
+          "max": 1565.413593463029,
+          "stdev": 49.12082725449478
+        },
+        "tti": {
+          "n": 3,
+          "median": 3491.1600000000008,
+          "min": 3475.2495,
+          "max": 3494.9569500000007,
+          "stdev": 10.455815168723559
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1144.335,
+          "min": 1082.0739999999998,
+          "max": 1277.289,
+          "stdev": 99.71801447247807
+        },
+        "requests": {
+          "n": 3,
+          "median": 83,
+          "min": 83,
+          "max": 83,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 3034934,
+          "min": 3034934,
+          "max": 3034935,
+          "stdev": 0.5773502691896257
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 2291148,
+          "min": 2291148,
+          "max": 2291148,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 303221,
+          "min": 303221,
+          "max": 303221,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 306073,
+          "min": 306073,
+          "max": 306073,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 106968,
+          "min": 106968,
+          "max": 106968,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 515,
+          "min": 508,
+          "max": 522,
+          "stdev": 7
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 2524134.2,
+          "min": 2524134.2,
+          "max": 2524134.2,
+          "stdev": 0
+        }
+      }
+    },
+    {
+      "profile": "desktop-nocache",
+      "page": "gallery",
+      "url": "https://absolwent.wsiz.edu.pl/galeria-zdjec/",
+      "runs": 3,
+      "medianRun": "run-1.json",
+      "lcpElement": "<div class=\"full-bg Img_Bg_6\">",
+      "metrics": {
+        "score": {
+          "n": 3,
+          "median": 0.82,
+          "min": 0.81,
+          "max": 0.82,
+          "stdev": 0.005773502691896198
+        },
+        "fcp": {
+          "n": 3,
+          "median": 861.4990000000001,
+          "min": 832.7279999999998,
+          "max": 1120.7109999999998,
+          "stdev": 158.61527862199563
+        },
+        "lcp": {
+          "n": 3,
+          "median": 2684.4585,
+          "min": 2658.945499999999,
+          "max": 2722.464,
+          "stdev": 31.963341089181576
+        },
+        "tbt": {
+          "n": 3,
+          "median": 0,
+          "min": 0,
+          "max": 0,
+          "stdev": 0
+        },
+        "cls": {
+          "n": 3,
+          "median": 0.06666564716312055,
+          "min": 0.06666564716312055,
+          "max": 0.06666564716312055,
+          "stdev": 0
+        },
+        "si": {
+          "n": 3,
+          "median": 1497.7532681535909,
+          "min": 1487.7210419951139,
+          "max": 1594.3785701657453,
+          "stdev": 58.89669326612475
+        },
+        "tti": {
+          "n": 3,
+          "median": 2684.4585,
+          "min": 2658.945499999999,
+          "max": 2722.464,
+          "stdev": 31.963341089181576
+        },
+        "ttfb": {
+          "n": 3,
+          "median": 1168.456,
+          "min": 1054.3899999999999,
+          "max": 1180.3339999999998,
+          "stdev": 69.53899430775033
+        },
+        "requests": {
+          "n": 3,
+          "median": 75,
+          "min": 75,
+          "max": 75,
+          "stdev": 0
+        },
+        "bytesTotal": {
+          "n": 3,
+          "median": 2241163,
+          "min": 2241163,
+          "max": 2241163,
+          "stdev": 0
+        },
+        "bytesScript": {
+          "n": 3,
+          "median": 247569,
+          "min": 247569,
+          "max": 247569,
+          "stdev": 0
+        },
+        "bytesImage": {
+          "n": 3,
+          "median": 1606119,
+          "min": 1606119,
+          "max": 1606119,
+          "stdev": 0
+        },
+        "bytesFont": {
+          "n": 3,
+          "median": 199420,
+          "min": 199420,
+          "max": 199420,
+          "stdev": 0
+        },
+        "bytesStylesheet": {
+          "n": 3,
+          "median": 164237,
+          "min": 164237,
+          "max": 164237,
+          "stdev": 0
+        },
+        "bytesThirdParty": {
+          "n": 3,
+          "median": 202272,
+          "min": 202272,
+          "max": 202272,
+          "stdev": 0
+        },
+        "unusedJsBytes": {
+          "n": 3,
+          "median": 31679,
+          "min": 31679,
+          "max": 31679,
+          "stdev": 0
+        },
+        "unusedCssBytes": {
+          "n": 3,
+          "median": 107427,
+          "min": 107427,
+          "max": 107427,
+          "stdev": 0
+        },
+        "renderBlockingMs": {
+          "n": 3,
+          "median": 543,
+          "min": 523,
+          "max": 809,
+          "stdev": 159.66214329013624
+        },
+        "imageSavingsBytes": {
+          "n": 3,
+          "median": 1502763.25,
+          "min": 1502763.25,
+          "max": 1502763.25,
+          "stdev": 0
+        }
+      }
+    }
+  ]
+}
