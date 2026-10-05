@@ -1,6 +1,6 @@
 # Podsumowanie wyników testów wydajnościowych: absolwent.wsiz.edu.pl
 
-Data wygenerowania: **5.10.2026, 00:08:43**
+Data wygenerowania: **5.10.2026, 11:56:03**
 
 ## 1. Środowisko testowe
 - **Lighthouse**: v12.8.2
@@ -139,8 +139,25 @@ Szczegółowy wykaz naruszeń znajduje się w pliku: `results/lhci/budget-assert
 
 ## 8. Kluczowe obserwacje techniczne (do wykorzystania w raporcie PDF i rekomendacjach)
 
-1. **Ograniczenie protokołu serwera do HTTP/1.1**: Serwer WWW uczelni nie negocjuje protokołu HTTP/2 w handshake ALPN. Wszystkie zasoby pobierane są po pojedynczych połączeniach TCP z ograniczeniem do 6 równoległych połączeń w przeglądarce, co powoduje zjawisko Head-of-Line blocking.
-2. **Wydajność wtyczki WP Rocket vs PHP Backend**: Strony serwowane z pamięci podręcznej serwera (statyczny plik HTML w cache) odpowiadają z medianą TTFB poniżej 150 ms. W przypadku ominięcia cache (np. wyszukiwanie `?s=`, dynamiczne filtry, żądania bez cache), czas TTFB drastycznie rośnie do ponad 1200–1300 ms (narzut ponad 8–10x).
-3. **Mechanizm Delay JS w WP Rocket**: Witryna stosuje skrypt `RocketLazyLoadScripts`, który opóźnia wykonywanie całego kodu JavaScript do pierwszego fizycznego zdarzenia użytkownika (scroll, touch, click). Zwykły pomiar Lighthouse wykazuje niski TBT (Total Blocking Time = 0 ms na zimnym starcie), lecz realny koszt wykonania skryptów i blokowania wątku głównego ujawnia się dopiero w teście interaktywności (User Flows / INP).
-4. **Waga zasobów graficznych i LCP**: Na stronie głównej elementem determinującym LCP jest wielki plik graficzny tła hero (`Tlo_1.png`, ~2.2 MB pobierany z RocketCDN w formacie PNG bez kompresji nowoczesnej WebP/AVIF). Na łączu mobilnym 4G skutkuje to opóźnieniem LCP przekraczającym kilkanaście sekund.
-5. **Zasoby Third-Party**: Odwołania do zewnętrznych fontów Google Fonts (Inter, Cormorant, Montserrat), skryptów społecznościowych i osadzeń YouTube bez pełnego odroczenia obciążają transfer i wątek renderowania.
+1. **HTTP/1.1 na origin, HTTP/2–3 tylko na zasobach zewnętrznych**: Dokumenty HTML i zasoby z domeny `absolwent.wsiz.edu.pl` (skrypty, obrazy podstron) są serwowane po HTTP/1.1 (limit ~6 równoległych połączeń TCP, ryzyko Head-of-Line blocking przy 30–85 żądaniach). Zasoby z RocketCDN (obrazy strony głównej) działają po HTTP/2, a Google Fonts po HTTP/3. Włączenie HTTP/2 na serwerze uczelni lub przeniesienie całych zasobów statycznych na CDN poprawiłoby ładowanie podstron.
+2. **WP Rocket vs PHP Backend**: Strony z cache WP Rocket odpowiadają z medianą TTFB ok. 100–130 ms. Po ominięciu cache (`?nocache=`, wyszukiwarka `?s=`, REST API `/wp-json/`) mediana TTFB rośnie do ok. 1100–1700 ms, czyli ok. 11–17x wolniej. Uwaga: pierwsze żądanie do strony głównej po wygaśnięciu cache bywa wolne (p95 = ok. 1650 ms; w części przebiegów Lighthouse TTFB strony głównej wynosił ok. 1450–1560 ms), co wskazuje na okresowe wygasanie/przebudowę cache.
+3. **Mechanizm Delay JS w WP Rocket**: Witryna stosuje `RocketLazyLoadScripts`, który odracza wykonanie JavaScriptu do pierwszej interakcji. W Lighthouse TBT wynosi 0 ms (także w User Flows), a INP w testach interakcji jest bardzo dobry (ok. 12–40 ms, próg "good" to 200 ms). Zgodnie z danymi, Delay JS nie powoduje więc w testowanych scenariuszach problemów z interaktywnością; zaletą jest brak blokowania wątku głównego przy ładowaniu (czas wykonania skryptów ok. 20–120 ms).
+4. **Waga obrazów tła i LCP**: Elementem LCP na stronie głównej oraz na listach (aktualności, sukcesy, rabaty, galeria) jest kontener `div.full-bg` z obrazem tła w CSS (`Tlo_1.png` ok. 2,3 MB na stronie głównej, `Tlo_4.png` ok. 1,7 MB na liście aktualności itd.), wszystko w PNG bez WebP/AVIF. Przy profilu mobile-4g daje to LCP ok. 12–16 s (30–39 s przy 3G). Strony z tekstowym LCP (news-post, success-item) osiągają 2–4 s. Po ciepłym cache LCP spada do ok. 0,1–3 s.
+5. **Zasoby Third-Party**: Jedynym zewnętrznym dostawcą poza RocketCDN są Google Fonts (ok. 200–340 KB fontów woff2, łącznie 33 żądania we wszystkich podstronach). W zarejestrowanych HAR nie stwierdzono skryptów społecznościowych, analitycznych ani osadzeń YouTube; blocking time third-party wynosi 0 ms.
+6. **Zachowanie przy przewijaniu (lazy load)**: Po scrollu strona główna pobiera ok. 6,9 MB w 55 żądaniach wobec ok. 2,9 MB w 44 żądaniach przy załadowaniu, a profile nocache (omijające optymalizacje) pobierają do 8,6 MB i ok. 90–125 żądań.
+7. **Uwaga metodologiczna**: W User Flows profil "desktop" daje LCP ok. 12–16 s, wyraźnie więcej niż w macierzy Lighthouse (ok. 2–4 s), co wymaga weryfikacji konfiguracji throttlingu we flows (wyniki INP/TBT z flows pozostają miarodajne).
+
+## 9. Rekomendacje (wg priorytetu wpływu na wydajność)
+
+| # | Rekomendacja | Problem w danych | Oczekiwany efekt |
+| --- | --- | --- | --- |
+| 1 | **Konwersja obrazów tła (`Tlo_1..6.png`) do WebP/AVIF** i zmniejszenie wymiarów (docelowo < 200 KB) | LCP 12–16 s (4G), 30–39 s (3G); tła 1,7–2,5 MB w PNG | Największy zysk: LCP strony głównej i list poniżej ok. 2,5–4 s na 4G |
+| 2 | **Priorytetyzacja elementu LCP**: preload obrazu tła (`<link rel="preload" as="image" fetchpriority="high">`) i wyłączenie lazy-load tła dla pierwszego ekranu | LCP to `div.full-bg` z tłem CSS, wykrywane późno (resource load delay ok. 110 ms) | Skrócenie opóźnienia startu pobierania LCP |
+| 3 | **Włączenie HTTP/2 (lub HTTP/3)** na serwerze uczelni albo serwowanie wszystkich zasobów statycznych przez RocketCDN | Origin działa po HTTP/1.1 przy 30–126 żądaniach na stronę | Lepsze równoległe pobieranie, krótsze ładowanie podstron |
+| 4 | **Cache preload i dłuższy czas życia cache w WP Rocket**; wyłączenie z unieważniania często odwiedzanych stron | TTFB bez cache 1100–1700 ms (11–17x); p95 strony głównej ok. 1650 ms | Stabilny TTFB ok. 100–130 ms także po wygaśnięciu cache |
+| 5 | **Cache dla wyszukiwarki i REST API** (np. cache obiektowy Redis/Memcached, cache zapytań Toolset) | `?s=` i `/wp-json/` zawsze omijają cache: ok. 1100–1150 ms | Szybsze dynamiczne odpowiedzi |
+| 6 | **Responsywne obrazy** (`srcset`/`sizes`) i lazy-load poza pierwszym ekranem | Strona główna: ok. 6,9 MB po scrollu; listy 2–3,4 MB | Mniejszy transfer, szczególnie na mobile |
+| 7 | **Optymalizacja fontów Google Fonts**: hosting lokalny, `font-display: swap`, ograniczenie liczby krojów/wag | 33 żądania fontów, ok. 200–340 KB na stronę | Mniej zewnętrznych połączeń, szybszy tekst |
+| 8 | **Wydłużenie cache-control dla zasobów z origin** | Krótki cache dla 12–80 zasobów na podstronę (sekcja 5) | Szybsze ponowne odwiedziny |
+| 9 | **Zachowanie Delay JS** w obecnej konfiguracji | TBT 0 ms, INP 12–40 ms | Brak zmian; nie jest wąskim gardłem |
+| 10 | **Monitoring ciągły** (CrUX/RUM, Lighthouse CI z budżetami z `config/budgets.js`) | Brak danych CrUX dla origin; 8 naruszeń budżetów krytycznych | Wykrywanie regresji po wdrożeniu poprawek |

@@ -147,7 +147,7 @@ Pojedynczy wynik testu Lighthouse jest podatny na losowe fluktuacje sieciowe, op
 8. `desktop-nocache` — wymuszenie ominięcia cache serwera na desktopie.
 
 ### Wpływ mechanizmu "Delay JS" w WP Rocket
-Portal stosuje technikę opóźniania ładowania skryptów (`RocketLazyLoadScripts`), która blokuje wstrzykiwanie znaczników `<script>` aż do momentu wykrycia fizycznego zdarzenia w oknie przeglądarki (np. `mousemove`, `scroll`, `touchstart`). W standardowym teście Lighthouse strona notuje sztucznie zaniżony wskaźnik TBT (często 0 ms). Zastosowany w projekcie test **User Flows** celowo generuje pierwsze interakcje, dzięki czemu raportuje realny koszt wykonania odroczonego kodu (tzw. Long Tasks i metryka INP).
+Portal stosuje technikę opóźniania ładowania skryptów (`RocketLazyLoadScripts`), która blokuje wstrzykiwanie znaczników `<script>` aż do momentu wykrycia fizycznego zdarzenia w oknie przeglądarki (np. `mousemove`, `scroll`, `touchstart`). W standardowym teście Lighthouse strona notuje TBT = 0 ms. Test **User Flows** celowo generuje pierwsze interakcje, aby zmierzyć koszt wykonania odroczonego kodu (Long Tasks, INP). Wynik: TBT nadal 0 ms, a INP wynosi ok. 12–40 ms (próg "good" to 200 ms), więc w badanych scenariuszach Delay JS nie pogarsza interaktywności.
 
 ---
 
@@ -155,10 +155,12 @@ Portal stosuje technikę opóźniania ładowania skryptów (`RocketLazyLoadScrip
 
 Podczas badań zidentyfikowano następujące fakty inżynierskie, które warto omówić w dokumentacji:
 
-1. **Brak wsparcia dla protokołu HTTP/2**: Serwer uczelniany obsługuje wyłącznie protokół **HTTP/1.1**. Przeglądarka może otworzyć maksymalnie 6 równoległych połączeń TCP do domeny głównej, co powoduje zjawisko blokowania kolejki (Head-of-Line blocking) przy pobieraniu ponad 50 zasobów.
-2. **Krytyczny element LCP**: Głównym elementem wpływającym na czas Largest Contentful Paint strony głównej jest nieskompresowany plik tła graficznego `Tlo_1.png` o wadze **~2.2 MB** serwowany z RocketCDN w formacie PNG. Na łączu mobilnym skutkuje to LCP przekraczającym 15 sekund.
-3. **Drastyczna różnica TTFB przy braku cache**: Serwowanie strony z pliku statycznego WP Rocket daje odpowiedź w ~100–150 ms. Wszelkie operacje dynamiczne (np. wyszukiwarka `?s=`, żądania bez nagłówka cache) wymagają pełnego uruchomienia silnika PHP i zapytań do bazy MySQL, co wydłuża TTFB do **1200–1400 ms** (spadek wydajności ponad 8-krotny).
-4. **Brak nowoczesnych formatów WebP/AVIF**: Mimo wdrożenia RocketCDN, duża część zasobów graficznych nie jest konwertowana do formatów następnej generacji, generując zbędny transfer.
+1. **HTTP/1.1 na serwerze uczelni**: Dokumenty HTML i zasoby z domeny `absolwent.wsiz.edu.pl` są serwowane po **HTTP/1.1** (limit ~6 połączeń TCP, ryzyko Head-of-Line blocking przy 30–85 żądaniach). Zasoby z RocketCDN (obrazy strony głównej) idą po HTTP/2, a Google Fonts po HTTP/3 — problem dotyczy więc głównie podstron i zasobów z origin.
+2. **Krytyczny element LCP**: Elementem LCP strony głównej oraz list (aktualności, sukcesy, rabaty, galeria) jest kontener `div.full-bg` z obrazem tła w PNG (`Tlo_1.png` **~2.3 MB** na stronie głównej, `Tlo_4.png` ~1.7 MB na liście aktualności). Przy mobile-4g LCP wynosi ok. **12–16 s** (30–39 s przy 3G); strony z tekstowym LCP (news-post, success-item) mają 2–4 s.
+3. **Drastyczna różnica TTFB przy braku cache**: Strona z cache WP Rocket odpowiada w ~100–130 ms (mediana). Bez cache (`?nocache=`, `?s=`, `/wp-json/`) TTFB wynosi ok. **1100–1700 ms**, czyli **11–17x** wolniej. Strona główna ma ponadto p95 ≈ 1650 ms z cache, co wskazuje na okresowe wygasanie cache.
+4. **Brak nowoczesnych formatów WebP/AVIF**: Mimo RocketCDN obrazy (głównie PNG, w tym tła 1.7–2.5 MB) nie są konwertowane do WebP/AVIF, co generuje zbędny transfer (do 6 MB "starszych formatów" na stronie głównej).
+5. **Interaktywność dobra**: TBT = 0 ms, INP ok. 12–40 ms, brak third-party poza Google Fonts (~200–340 KB). Wąskim gardłem są obrazy i cache, nie JavaScript.
+6. **Uwaga metodologiczna**: W User Flows profil `desktop` daje LCP ok. 12–16 s, znacznie więcej niż macierz Lighthouse (2–4 s) — konfigurację throttlingu we flows warto zweryfikować.
 
 ---
 
