@@ -1,6 +1,6 @@
 # Podsumowanie wyników testów wydajnościowych: absolwent.wsiz.edu.pl
 
-Data wygenerowania: **5.10.2026, 11:56:03**
+Data wygenerowania: **6.10.2026, 21:35:10**
 
 ## 1. Środowisko testowe
 - **Lighthouse**: v12.8.2
@@ -111,15 +111,17 @@ Data wygenerowania: **5.10.2026, 11:56:03**
 
 ## 5. Audyt HTTP i struktury zasobów
 
-| Podstrona | Protokół | Rozmiar całkowity | Liczba żądań | Brak kompresji | Krótki cache | Starsze formaty obrazów |
-| --- | --- | ---: | ---: | ---: | ---: | ---: |
-| **home** | `http/1.1` | 6759 KB | 55 | 0 | 12 | 6197 KB |
-| **news-list** | `http/1.1` | 3180 KB | 73 | 0 | 67 | 2763 KB |
-| **news-post** | `http/1.1` | 451 KB | 34 | 0 | 27 | 32 KB |
-| **success-list** | `http/1.1` | 3077 KB | 85 | 0 | 80 | 2677 KB |
-| **success-item** | `http/1.1` | 493 KB | 40 | 0 | 35 | 97 KB |
-| **discounts** | `http/1.1` | 2741 KB | 45 | 0 | 38 | 2237 KB |
-| **gallery** | `http/1.1` | 1960 KB | 33 | 0 | 28 | 1568 KB |
+| Podstrona | Protokół dokumentu HTML | Żądania wg protokołu (wszystkie zasoby) | Rozmiar całkowity | Liczba żądań | Brak kompresji | Krótki cache | Starsze formaty obrazów |
+| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |
+| **home** | `http/1.1` | h2 ×33, data ×9, h3 ×7, http/1.1 ×6 | 6759 KB | 55 | 0 | 12 | 6197 KB |
+| **news-list** | `http/1.1` | http/1.1 ×53, data ×16, h3 ×4 | 3180 KB | 73 | 0 | 67 | 2763 KB |
+| **news-post** | `http/1.1` | http/1.1 ×27, h3 ×4, data ×3 | 451 KB | 34 | 0 | 27 | 32 KB |
+| **success-list** | `http/1.1` | http/1.1 ×77, h3 ×4, data ×4 | 3077 KB | 85 | 0 | 80 | 2677 KB |
+| **success-item** | `http/1.1` | http/1.1 ×30, data ×6, h3 ×4 | 493 KB | 40 | 0 | 35 | 97 KB |
+| **discounts** | `http/1.1` | http/1.1 ×32, data ×7, h3 ×6 | 2741 KB | 45 | 0 | 38 | 2237 KB |
+| **gallery** | `http/1.1` | http/1.1 ×26, h3 ×4, data ×3 | 1960 KB | 33 | 0 | 28 | 1568 KB |
+
+> „Protokół dokumentu HTML” dotyczy tylko dokumentu głównego. Starsze formaty obrazów (PNG/JPEG/GIF) na stronie głównej idą z RocketCDN po HTTP/2, a na pozostałych podstronach z origin po HTTP/1.1.
 
 ## 6. Asercje Budżetów Wydajności (Lighthouse CI)
 
@@ -153,7 +155,7 @@ Szczegółowy wykaz naruszeń znajduje się w pliku: `results/lhci/budget-assert
 | --- | --- | --- | --- |
 | 1 | **Konwersja obrazów tła (`Tlo_1..6.png`) do WebP/AVIF** i zmniejszenie wymiarów (docelowo < 200 KB) | LCP 12–16 s (4G), 30–39 s (3G); tła 1,7–2,5 MB w PNG | Największy zysk: LCP strony głównej i list poniżej ok. 2,5–4 s na 4G |
 | 2 | **Priorytetyzacja elementu LCP**: preload obrazu tła (`<link rel="preload" as="image" fetchpriority="high">`) i wyłączenie lazy-load tła dla pierwszego ekranu | LCP to `div.full-bg` z tłem CSS, wykrywane późno (resource load delay ok. 110 ms) | Skrócenie opóźnienia startu pobierania LCP |
-| 3 | **Włączenie HTTP/2 (lub HTTP/3)** na serwerze uczelni albo serwowanie wszystkich zasobów statycznych przez RocketCDN | Origin działa po HTTP/1.1 przy 30–126 żądaniach na stronę | Lepsze równoległe pobieranie, krótsze ładowanie podstron |
+| 3 | **Włączenie HTTP/2 (lub HTTP/3)** na serwerze uczelni albo **objęcie RocketCDN wszystkich podstron** (obecnie CDN obsługuje obrazy tylko strony głównej) | Dokument i zasoby z origin po HTTP/1.1 (podstrony: 30–85 żądań); obrazy podstron (do ok. 2,8 MB) nie idą przez CDN | Lepsze równoległe pobieranie, krótsze ładowanie podstron |
 | 4 | **Cache preload i dłuższy czas życia cache w WP Rocket**; wyłączenie z unieważniania często odwiedzanych stron | TTFB bez cache 1100–1700 ms (11–17x); p95 strony głównej ok. 1650 ms | Stabilny TTFB ok. 100–130 ms także po wygaśnięciu cache |
 | 5 | **Cache dla wyszukiwarki i REST API** (np. cache obiektowy Redis/Memcached, cache zapytań Toolset) | `?s=` i `/wp-json/` zawsze omijają cache: ok. 1100–1150 ms | Szybsze dynamiczne odpowiedzi |
 | 6 | **Responsywne obrazy** (`srcset`/`sizes`) i lazy-load poza pierwszym ekranem | Strona główna: ok. 6,9 MB po scrollu; listy 2–3,4 MB | Mniejszy transfer, szczególnie na mobile |

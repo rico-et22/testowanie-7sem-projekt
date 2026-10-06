@@ -121,6 +121,10 @@ if (exists(httpFile)) {
   httpRows = (httpData.pages ?? []).map((p) => ({
     page: p.page,
     protocol: p.documentProtocol,
+    protocol_mix: Object.entries(Object.values(p.protocols ?? {}).reduce((acc, byProto) => {
+      for (const [k, v] of Object.entries(byProto)) acc[k] = (acc[k] ?? 0) + v;
+      return acc;
+    }, {})).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ×${v}`).join(', '),
     requests_total: p.totals.requests,
     bytes_total_kb: round(p.totals.bytes / 1024),
     uncompressed_text_count: p.uncompressedText.length,
@@ -192,11 +196,12 @@ if (srvRows.length) {
 
 if (httpRows.length) {
   md += `## 5. Audyt HTTP i struktury zasobów\n\n`;
-  md += `| Podstrona | Protokół | Rozmiar całkowity | Liczba żądań | Brak kompresji | Krótki cache | Starsze formaty obrazów |\n`;
-  md += `| --- | --- | ---: | ---: | ---: | ---: | ---: |\n`;
+  md += `| Podstrona | Protokół dokumentu HTML | Żądania wg protokołu (wszystkie zasoby) | Rozmiar całkowity | Liczba żądań | Brak kompresji | Krótki cache | Starsze formaty obrazów |\n`;
+  md += `| --- | --- | --- | ---: | ---: | ---: | ---: | ---: |\n`;
   for (const h of httpRows) {
-    md += `| **${h.page}** | \`${h.protocol}\` | ${h.bytes_total_kb} KB | ${h.requests_total} | ${h.uncompressed_text_count} | ${h.weak_cache_count} | ${h.legacy_image_kb} KB |\n`;
+    md += `| **${h.page}** | \`${h.protocol}\` | ${h.protocol_mix} | ${h.bytes_total_kb} KB | ${h.requests_total} | ${h.uncompressed_text_count} | ${h.weak_cache_count} | ${h.legacy_image_kb} KB |\n`;
   }
+  md += `\n> „Protokół dokumentu HTML” dotyczy tylko dokumentu głównego. Starsze formaty obrazów (PNG/JPEG/GIF) na stronie głównej idą z RocketCDN po HTTP/2, a na pozostałych podstronach z origin po HTTP/1.1.\n`;
   md += `\n`;
 }
 
@@ -241,7 +246,7 @@ md += `| # | Rekomendacja | Problem w danych | Oczekiwany efekt |\n`;
 md += `| --- | --- | --- | --- |\n`;
 md += `| 1 | **Konwersja obrazów tła (\`Tlo_1..6.png\`) do WebP/AVIF** i zmniejszenie wymiarów (docelowo < 200 KB) | LCP 12–16 s (4G), 30–39 s (3G); tła 1,7–2,5 MB w PNG | Największy zysk: LCP strony głównej i list poniżej ok. 2,5–4 s na 4G |\n`;
 md += `| 2 | **Priorytetyzacja elementu LCP**: preload obrazu tła (\`<link rel="preload" as="image" fetchpriority="high">\`) i wyłączenie lazy-load tła dla pierwszego ekranu | LCP to \`div.full-bg\` z tłem CSS, wykrywane późno (resource load delay ok. 110 ms) | Skrócenie opóźnienia startu pobierania LCP |\n`;
-md += `| 3 | **Włączenie HTTP/2 (lub HTTP/3)** na serwerze uczelni albo serwowanie wszystkich zasobów statycznych przez RocketCDN | Origin działa po HTTP/1.1 przy 30–126 żądaniach na stronę | Lepsze równoległe pobieranie, krótsze ładowanie podstron |\n`;
+md += `| 3 | **Włączenie HTTP/2 (lub HTTP/3)** na serwerze uczelni albo **objęcie RocketCDN wszystkich podstron** (obecnie CDN obsługuje obrazy tylko strony głównej) | Dokument i zasoby z origin po HTTP/1.1 (podstrony: 30–85 żądań); obrazy podstron (do ok. 2,8 MB) nie idą przez CDN | Lepsze równoległe pobieranie, krótsze ładowanie podstron |\n`;
 md += `| 4 | **Cache preload i dłuższy czas życia cache w WP Rocket**; wyłączenie z unieważniania często odwiedzanych stron | TTFB bez cache 1100–1700 ms (11–17x); p95 strony głównej ok. 1650 ms | Stabilny TTFB ok. 100–130 ms także po wygaśnięciu cache |\n`;
 md += `| 5 | **Cache dla wyszukiwarki i REST API** (np. cache obiektowy Redis/Memcached, cache zapytań Toolset) | \`?s=\` i \`/wp-json/\` zawsze omijają cache: ok. 1100–1150 ms | Szybsze dynamiczne odpowiedzi |\n`;
 md += `| 6 | **Responsywne obrazy** (\`srcset\`/\`sizes\`) i lazy-load poza pierwszym ekranem | Strona główna: ok. 6,9 MB po scrollu; listy 2–3,4 MB | Mniejszy transfer, szczególnie na mobile |\n`;
