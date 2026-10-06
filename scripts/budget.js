@@ -14,7 +14,7 @@ const PROFILES = args.profile ? [args.profile] : ['mobile-4g', 'desktop'];
 const LH_DIR = path.join(RESULTS, 'lighthouse');
 
 if (!exists(LH_DIR)) {
-  console.error('Brak katalogu results/lighthouse. Uruchom najpierw: pnpm test:lh (lub pnpm test:lh:quick)');
+  console.error('Brak katalogu results/lighthouse. Uruchom najpierw: pnpm test:lh');
   process.exit(1);
 }
 

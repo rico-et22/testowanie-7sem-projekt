@@ -33,5 +33,5 @@ export const profiles = {
   'desktop-nocache': { settings: desktop, bustServerCache: true },
 };
 
-// Wszystkie 8 profili; w trybie --quick zmniejszana jest liczba stron i przebiegów.
+// Wszystkie 8 profili.
 export const profileNames = Object.keys(profiles);

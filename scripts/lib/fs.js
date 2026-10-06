@@ -30,7 +30,7 @@ export const writeCsv = (file, rows) => {
   fs.writeFileSync(file, [cols.join(','), ...rows.map((r) => cols.map((c) => esc(r[c])).join(','))].join('\n'));
 };
 
-// Prosty parser argumentów: --quick, --runs=3
+// Prosty parser argumentów: --resume, --runs=3
 export const args = Object.fromEntries(
   process.argv.slice(2).map((a) => {
     const [k, v] = a.replace(/^--/, '').split('=');

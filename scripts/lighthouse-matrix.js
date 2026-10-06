@@ -1,23 +1,22 @@
 // Macierz Lighthouse headless: profil × strona × N przebiegów.
-// Użycie: node scripts/lighthouse-matrix.js [--quick] [--runs=3] [--resume] [--profiles=a,b] [--pages=x,y]
+// Użycie: node scripts/lighthouse-matrix.js [--runs=3] [--resume] [--profiles=a,b] [--pages=x,y]
 import path from 'node:path';
 import fs from 'node:fs';
 import lighthouse from 'lighthouse';
 import * as constants from 'lighthouse/core/config/constants.js';
 import { ReportGenerator } from 'lighthouse/report/generator/report-generator.js';
-import { pages, quickPageIds, url } from '../config/pages.js';
+import { pages, url } from '../config/pages.js';
 import { profiles, profileNames } from '../config/profiles.js';
 import { launchChrome } from './lib/chrome.js';
 import { extractMetrics, METRIC_KEYS } from './lib/metrics.js';
 import { summarize } from './lib/stats.js';
 import { RESULTS, args, ensureDir, exists, readJson, sleep, writeJson } from './lib/fs.js';
 
-const quick = !!args.quick;
-const runs = Number(args.runs ?? (quick ? 1 : 3));
+const runs = Number(args.runs ?? 3);
 const resume = !!args.resume;
 const PAUSE_MS = 3000;
 
-const selPages = (args.pages ? args.pages.split(',') : quick ? quickPageIds : pages.map((p) => p.id)).map((id) => {
+const selPages = (args.pages ? args.pages.split(',') : pages.map((p) => p.id)).map((id) => {
   const p = pages.find((x) => x.id === id);
   if (!p) throw new Error(`Nieznana strona: ${id}`);
   return p;
@@ -138,7 +137,7 @@ for (const profileName of selProfiles) {
   }
 }
 
-// Przy --pages/--profiles/--quick dopisujemy do istniejącego pliku zamiast nadpisywać.
+// Przy --pages/--profiles dopisujemy do istniejącego pliku zamiast nadpisywać.
 const summaryFile = path.join(OUT, 'summary.json');
 let merged = summaryRows;
 if (exists(summaryFile)) {

@@ -15,7 +15,4 @@ export const pages = [
   { id: 'gallery', path: '/galeria-zdjec/', type: 'galeria (dużo obrazów)' },
 ];
 
-// Tryb --quick: 4 strony, 1 przebieg.
-export const quickPageIds = ['home', 'news-list', 'gallery', 'discounts'];
-
 export const url = (p) => BASE_URL + p.path;

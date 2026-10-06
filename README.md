@@ -72,13 +72,7 @@ CRUX_API_KEY=twoj_klucz_api
 
 Każdy moduł testowy można uruchomić niezależnie:
 
-### A. Szybki test weryfikacyjny (Smoke / Quick)
-Wykonuje po 1 przebiegu dla 4 kluczowych stron na wszystkich 8 profilach (zajmuje ~5-6 minut):
-```bash
-pnpm test:lh:quick
-```
-
-### B. Pełna macierz Lighthouse
+### A. Pełna macierz Lighthouse
 Wykonuje 3 powtórzenia z kalkulacją mediany dla wszystkich 7 stron i 8 profili urządzeń/sieci:
 ```bash
 pnpm test:lh
@@ -89,42 +83,42 @@ pnpm test:lh
 - `pnpm test:lh --profiles=mobile-4g,desktop` (ograniczenie do profili)
 - `pnpm test:lh --resume` (wznawia przerwane testy, pomijając już zapisane pliki JSON)
 
-### C. Testy interakcji i opóźnionego JavaScriptu (User Flows / INP)
+### B. Testy interakcji i opóźnionego JavaScriptu (User Flows / INP)
 Mierzy rzeczywisty koszt wykonania skryptów po zdarzeniach użytkownika (akceptacja cookie, rozwinięcie menu, scroll, filtrowanie, wyszukiwarka):
 ```bash
 pnpm test:flows
 ```
 
-### D. Badanie czasu serwera (TTFB: Cache vs PHP)
+### C. Badanie czasu serwera (TTFB: Cache vs PHP)
 Wykonuje lekkie zapytania HTTP po sam dokument HTML, porównując czas generowania statycznego pliku przez WP Rocket z zapytaniem z ominięciem cache:
 ```bash
 pnpm test:server
 ```
 
-### E. Audyt HTTP i rejestracja plików HAR
+### D. Audyt HTTP i rejestracja plików HAR
 Uruchamia bezgłowy Chrome z przechwytywaniem zdarzeń CDP, zapisuje pełne archiwa HAR dla każdej strony oraz analizuje nagłówki bezpieczeństwa, kompresję i formaty grafik:
 ```bash
 pnpm test:http
 ```
 
-### F. Weryfikacja budżetów wydajności (LHCI Assert)
+### E. Weryfikacja budżetów wydajności (LHCI Assert)
 Sprawdza zebrane raporty Lighthouse pod kątem przekroczenia progów Core Web Vitals i rozmiarów zasobów bez wykonywania dodatkowych zapytań do serwera:
 ```bash
 pnpm test:budget
 ```
 
-### G. Pobranie danych terenowych (CrUX)
+### F. Pobranie danych terenowych (CrUX)
 ```bash
 pnpm test:crux
 ```
 
-### H. Zbiorcza agregacja wyników
+### G. Zbiorcza agregacja wyników
 Zbiera dane ze wszystkich testów i tworzy zestawienia CSV oraz dokument `results/summary/summary.md`:
 ```bash
 pnpm summarize
 ```
 
-### I. Uruchomienie całego zestawu po kolei
+### H. Uruchomienie całego zestawu po kolei
 ```bash
 pnpm test:all
 ```
